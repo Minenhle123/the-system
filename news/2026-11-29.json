@@ -1,0 +1,212 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T05:14:55+02:00",
+  "lead": "Thabo Mbeki used Phumzile Mlambo-Ngcuka's funeral to warn about the ANC's slide to around 30%, and Ramaphosa pushed back from the podium. The Springboks meet France at Twickenham today in the first Nations Championship final.",
+  "ticker": [
+    {
+      "label": "USD/ZAR (Fri a.m.)",
+      "value": "R17.37",
+      "change": "rand +0.9%"
+    },
+    {
+      "label": "Rand in November",
+      "value": "about -5%",
+      "change": "worst Nov since 2001"
+    },
+    {
+      "label": "Gold (Fri)",
+      "value": "$3,647/oz",
+      "change": "+2.3%"
+    },
+    {
+      "label": "Petrol 93 Dec (projected)",
+      "value": "cut of up to R3.21/l"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sa",
+      "label": "South Africa",
+      "items": [
+        {
+          "title": "Mbeki raises ANC's falling support at Mlambo-Ngcuka funeral; Ramaphosa pushes back",
+          "summary": "At Saturday's funeral in eXesi, Eastern Cape, Thabo Mbeki traced ANC support falling from 70% in 2004 to about 30% in this year's local polls. In his eulogy Ramaphosa said such matters belonged inside the party, not at a funeral.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/2026-11-28-mbeki-raises-ancs-waning-support-at-funeral/",
+          "tag": "Politics"
+        },
+        {
+          "title": "Key witness in Dlamini-Zuma's case against Mbalula shot dead in Hillbrow",
+          "summary": "Mandla Sibiya, 44, who had filed an affidavit claiming Fikile Mbalula paid him R5,000 for his vote at the 2022 ANC conference, was shot on 22 November. A man arrested by JMPD was released pending investigation; Mbalula dismisses the affidavit.",
+          "source": "Sunday Times",
+          "url": "https://www.sundaytimes.timeslive.co.za/politics/2026-11-28-star-witness-in-mbalula-case-gunned-down/",
+          "tag": "Crime"
+        },
+        {
+          "title": "DA to review its place in the GNU after losing out on Gauteng metros",
+          "summary": "Geordin Hill-Lewis says ActionSA and ANC figures engineered coalitions that kept the DA out of Tshwane, Johannesburg and Ekurhuleni despite it topping the vote. Herman Mashaba rejects that, saying the DA turned down an offer of two mayoralties.",
+          "source": "Sunday Times",
+          "url": "https://www.sundaytimes.timeslive.co.za/politics/2026-11-28-da-to-rethink-gnu-role-after-coalition-snubs/",
+          "tag": "Coalitions"
+        },
+        {
+          "title": "eThekwini activates disaster teams under Level 4 storm warning",
+          "summary": "The city put emergency crews on standby as a SAWS Level 4 thunderstorm warning covered parts of eThekwini, Msunduzi, KwaDukuza and Ray Nkonyeni on Saturday. Residents were urged to avoid flooded roads; the city's emergency line is 031 361 0000.",
+          "source": "The Witness",
+          "url": "https://witness.co.za/news/2026/11/28/ethekwini-on-high-alert-as-level-4-storm-warning-takes-effect/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Musgrave residents angered as old homes make way for new developments",
+          "summary": "A historic house on Stephen Dlamini Road in Durban's Musgrave was demolished and mature trees cut to clear space for a proposed 16-unit complex. Amafa approved the demolition; the municipality says the building application is still being assessed.",
+          "source": "Sunday Times",
+          "url": "https://www.timeslive.co.za/news/2026-11-28-bulldozing-musgraves-character/",
+          "tag": "KZN"
+        },
+        {
+          "title": "ConCourt throws out two NHI challenges over public participation",
+          "summary": "The Constitutional Court dismissed cases by the Board of Healthcare Funders and Western Cape Premier Alan Winde, the latter on a 6-5 split. Both say they will still challenge the substance of the NHI Act, which has not yet been implemented.",
+          "source": "Daily Maverick",
+          "url": "https://www.dailymaverick.co.za/article/2026-11-27-concourt-dismisses-nhi-challenges-but-fight-over-universal-healthcare-plan-continues/",
+          "tag": "Health"
+        },
+        {
+          "title": "Judgment due this week in Mapisa-Nqakula corruption trial",
+          "summary": "The former Speaker and defence minister faces 12 corruption counts and one of money laundering over alleged bribes of R4.5m from a defence contractor. She denies the charges; the Pretoria High Court is set to rule on Thursday.",
+          "source": "Sunday Times",
+          "url": "https://www.timeslive.co.za/news/2026-11-28-from-speakers-chair-to-the-witness-box-the-many-faces-of-mapisa-nqakula-in-the-dock/",
+          "tag": "Courts"
+        },
+        {
+          "title": "Eskom study puts new 5,200MW nuclear programme at up to R1.66 trillion",
+          "summary": "A feasibility study given to Minister Kgosientsho Ramokgopa gives an indicative range of R471bn to R1.66tn for large reactors plus small modular units. The minister plans a ministerial determination after consulting the finance minister.",
+          "source": "Sunday Times",
+          "url": "https://www.timeslive.co.za/news/business/2026-11-29-eskoms-new-nuclear-build-might-fetch-r16-trillion-bill/",
+          "tag": "Energy"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World",
+      "items": [
+        {
+          "title": "Netanyahu offers to serve under rival Eisenkot in a unity government",
+          "summary": "Facing the loss of power after October's inconclusive election, Netanyahu said he would take second place in a rotation deal led first by Gadi Eisenkot, who has been signing coalition partners this week.",
+          "source": "TimesLIVE / Reuters",
+          "url": "https://www.timeslive.co.za/news/world/2026-11-28-at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot/",
+          "tag": "Israel"
+        },
+        {
+          "title": "Russian convoy bound for Libya turns back after warship sunk in Benghazi",
+          "summary": "Sources told Reuters a flotilla carrying military vehicles reversed course near Sicily after Ukrainian sea drones sank the corvette Merkury at Benghazi on 22 November. The cargo may have been destined for Russia's forces in West Africa.",
+          "source": "TimesLIVE / Reuters",
+          "url": "https://www.timeslive.co.za/news/2026-11-28-russian-military-flotilla-bound-for-libya-turns-around-after-warship-sunk-on-november-22-sources-say/",
+          "tag": "Ukraine war"
+        },
+        {
+          "title": "Taiwan holds local elections as Chinese warplanes circle",
+          "summary": "Voters chose mayors and county heads in all 22 jurisdictions, with Taipei the headline race. Taiwan reported 33 Chinese military aircraft and eight warships nearby, while Beijing's media attacked the DPP's Taipei candidate.",
+          "source": "TimesLIVE / Reuters",
+          "url": "https://www.timeslive.co.za/news/world/2026-11-28-taiwan-votes-in-local-elections-as-china-sends-warplanes-lambastes-taipei-candidate/",
+          "tag": "Asia"
+        },
+        {
+          "title": "Algeria votes in local polls; South Sudan extends voter registration",
+          "summary": "Algerian turnout in municipal and provincial elections passed 21% by late afternoon. South Sudan pushed its registration deadline to 5 December ahead of a February 2027 election, and Nigeria ran a nationwide mock accreditation.",
+          "source": "DNE Africa",
+          "url": "https://africa.dailynewsegypt.com/africa-news-today-algeria-south-sudan/",
+          "tag": "Africa"
+        },
+        {
+          "title": "US Black Friday shoppers struggle to find deep discounts",
+          "summary": "With US inflation at 3.8%, shoppers found fewer big bargains. Adobe estimated Black Friday online spending at $9.7bn, up nearly 13%, while store visits trailed last year.",
+          "source": "TimesLIVE / Reuters",
+          "url": "https://www.timeslive.co.za/news/world/2026-11-28-us-shoppers-confront-uphill-battle-in-black-friday-discount-quest/",
+          "tag": "US"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "label": "Business & Markets",
+      "items": [
+        {
+          "title": "Rand on track for its worst November in 25 years",
+          "summary": "The rand is down about 5% against the dollar this month, though it firmed 0.9% to about R17.37 on Friday. Analysts are debating whether the Reserve Bank, which held rates in a 4-3 vote, will need to hike.",
+          "source": "BusinessTech / Bloomberg",
+          "url": "https://businesstech.co.za/news/finance/886585/rand-heading-for-its-worst-november-in-25-years/",
+          "tag": "Rand"
+        },
+        {
+          "title": "Big December petrol cut still expected as fuel relief tapers",
+          "summary": "Late-month data point to petrol falling by roughly R2.20 to R3.40 a litre in December, depending on how much of Treasury's temporary relief is removed. Diesel cuts look much smaller.",
+          "source": "IOL",
+          "url": "https://iol.co.za/business/economy/2026-11-26-massive-petrol-price-cut-for-december-the-tax-decision-that-could-change-everything/",
+          "tag": "Fuel"
+        },
+        {
+          "title": "Oando sets rand price and timetable for JSE rights offer",
+          "summary": "The Nigerian energy group will offer one new share for every two held, priced at about 63 cents on the South African register. Shares go ex-rights on 2 December and the offer runs from 7 December to 15 January.",
+          "source": "EBNewsDaily",
+          "url": "https://www.ebnewsdaily.co.za/2026/11/27/oando-rights-issue-jse-rand-price-december-2026/",
+          "tag": "JSE"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "items": [
+        {
+          "title": "Springboks face France in first Nations Championship final today",
+          "summary": "South Africa meet France at Twickenham on Sunday, with the winner ending 2026 as world No 1. France won 21-19 in Paris two weeks ago; Siya Kolisi leads the Boks with Rassie Erasmus suspended.",
+          "source": "Sunday Times",
+          "url": "https://www.sundaytimes.timeslive.co.za/sport/2026-11-28-befitting-nations-final/",
+          "tag": "Rugby"
+        },
+        {
+          "title": "Mosimane leaves Ouaddou's fitness claims to Safa after Kenya win",
+          "summary": "After Bafana Bafana's 2-1 Afcon qualifier win in Nairobi, coach Pitso Mosimane said he would answer Pirates coach Abdeslam Ouaddou's claims about players' fitness only through proper channels.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/sport/2026-11-28-mosimane-to-respond-to-ouaddous-allegations-in-proper-channel/",
+          "tag": "Football"
+        },
+        {
+          "title": "Sharks host Stormers and Lions face Bulls as URC returns",
+          "summary": "Saturday's round six had the Lions, sitting 13th, at home to the Bulls at Ellis Park, and the Sharks hosting third-placed Stormers in Durban, two points behind them.",
+          "source": "The National",
+          "url": "https://thenational.co.za/sport/2026-11-28-butch-james-backs-lions-to-bounce-back-in-jukskei-derby-as-urc-returns/",
+          "tag": "Rugby"
+        },
+        {
+          "title": "Le Clos targets rare relay medal at short-course worlds in Beijing",
+          "summary": "Chad le Clos, recovering from a shoulder injury, believes SA's medley relay team could challenge for bronze at the championships starting Tuesday. SA's only world relay medal came in 2014.",
+          "source": "Sunday Times",
+          "url": "https://www.timeslive.co.za/sport/2026-11-28-le-clos-eyes-rare-relay-medal-for-sa/",
+          "tag": "Swimming"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech & Science",
+      "items": [
+        {
+          "title": "US chip curbs slow Chinese AI labs; Nvidia pauses some Asian shipments",
+          "summary": "Reuters reported that Chinese developers such as Z.AI and Moonshot face delays to new models under tighter US export controls, while Nvidia reportedly halted server shipments to four Southeast Asian countries.",
+          "source": "The Neuron (citing Reuters)",
+          "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026",
+          "tag": "AI"
+        },
+        {
+          "title": "SAP reportedly preparing at least 10,000 job cuts in AI overhaul",
+          "summary": "Bloomberg reported the German software group plans to cut at least 10,000 roles as it reorganises around AI, with the final number subject to labour talks.",
+          "source": "AI.info (citing Bloomberg)",
+          "url": "https://ai.info/daily/2026-11-28",
+          "tag": "AI"
+        }
+      ]
+    }
+  ]
+}

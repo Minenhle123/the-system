@@ -1,21 +1,26 @@
 {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T05:14:25+02:00",
-  "lead": "MK Party's Mxolisi Phakathi is eThekwini's new mayor and Herman Mashaba is back in charge of Johannesburg, as coalition deals settle the metros. S&P has also upgraded South Africa to BB+, one notch below investment grade.",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T05:14:55+02:00",
+  "lead": "Thabo Mbeki used Phumzile Mlambo-Ngcuka's funeral to warn about the ANC's slide to around 30%, and Ramaphosa pushed back from the podium. The Springboks meet France at Twickenham today in the first Nations Championship final.",
   "ticker": [
     {
-      "label": "S&P SA rating",
-      "value": "BB+",
-      "change": "up from BB"
+      "label": "USD/ZAR (Fri a.m.)",
+      "value": "R17.37",
+      "change": "rand +0.9%"
+    },
+    {
+      "label": "Rand in November",
+      "value": "about -5%",
+      "change": "worst Nov since 2001"
+    },
+    {
+      "label": "Gold (Fri)",
+      "value": "$3,647/oz",
+      "change": "+2.3%"
     },
     {
       "label": "Petrol 93 Dec (projected)",
-      "value": "R27.31/l",
-      "change": "-R3.06"
-    },
-    {
-      "label": "Vaal Dam",
-      "value": "111.6% full"
+      "value": "cut of up to R3.21/l"
     }
   ],
   "sections": [
@@ -24,51 +29,60 @@
       "label": "South Africa",
       "items": [
         {
-          "title": "MK Party wins eThekwini mayoralty as Mxolisi Phakathi elected",
-          "summary": "Councillors elected MK's Mxolisi Phakathi mayor of Durban's metro by 139 votes to 75 for the DA's Haniff Hoosen, the party's first metro mayoralty. The ANC's Thabani Nyawose was returned as Speaker under a deal involving MK, the ANC and ActionSA.",
+          "title": "Mbeki raises ANC's falling support at Mlambo-Ngcuka funeral; Ramaphosa pushes back",
+          "summary": "At Saturday's funeral in eXesi, Eastern Cape, Thabo Mbeki traced ANC support falling from 70% in 2004 to about 30% in this year's local polls. In his eulogy Ramaphosa said such matters belonged inside the party, not at a funeral.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/2026-11-28-mbeki-raises-ancs-waning-support-at-funeral/",
+          "tag": "Politics"
+        },
+        {
+          "title": "Key witness in Dlamini-Zuma's case against Mbalula shot dead in Hillbrow",
+          "summary": "Mandla Sibiya, 44, who had filed an affidavit claiming Fikile Mbalula paid him R5,000 for his vote at the 2022 ANC conference, was shot on 22 November. A man arrested by JMPD was released pending investigation; Mbalula dismisses the affidavit.",
+          "source": "Sunday Times",
+          "url": "https://www.sundaytimes.timeslive.co.za/politics/2026-11-28-star-witness-in-mbalula-case-gunned-down/",
+          "tag": "Crime"
+        },
+        {
+          "title": "DA to review its place in the GNU after losing out on Gauteng metros",
+          "summary": "Geordin Hill-Lewis says ActionSA and ANC figures engineered coalitions that kept the DA out of Tshwane, Johannesburg and Ekurhuleni despite it topping the vote. Herman Mashaba rejects that, saying the DA turned down an offer of two mayoralties.",
+          "source": "Sunday Times",
+          "url": "https://www.sundaytimes.timeslive.co.za/politics/2026-11-28-da-to-rethink-gnu-role-after-coalition-snubs/",
+          "tag": "Coalitions"
+        },
+        {
+          "title": "eThekwini activates disaster teams under Level 4 storm warning",
+          "summary": "The city put emergency crews on standby as a SAWS Level 4 thunderstorm warning covered parts of eThekwini, Msunduzi, KwaDukuza and Ray Nkonyeni on Saturday. Residents were urged to avoid flooded roads; the city's emergency line is 031 361 0000.",
           "source": "The Witness",
-          "url": "https://witness.co.za/news/2026/11/27/mk-party-takes-ethekwini-mayoralty-as-phakathi-elected/",
+          "url": "https://witness.co.za/news/2026/11/28/ethekwini-on-high-alert-as-level-4-storm-warning-takes-effect/",
           "tag": "KZN"
         },
         {
-          "title": "Herman Mashaba returns as Johannesburg mayor in ANC-backed deal",
-          "summary": "The ActionSA leader was elected Joburg mayor on Friday with backing from the ANC, EFF and MK, leaving the DA out despite its large vote share. A similar grouping is set to run Tshwane and Ekurhuleni; the city has had seven mayors since 2021.",
-          "source": "TimesLIVE (Reuters)",
-          "url": "https://www.timeslive.co.za/politics/2026-11-27-herman-mashaba-returns-as-joburg-mayor-in-anc-backed-deal/",
-          "tag": "Elections"
-        },
-        {
-          "title": "New eThekwini council faces water outages in Durban suburbs",
-          "summary": "An overrunning N2 watermain relocation left thousands of residents dry, with Sherwood, Musgrave and Morningside reservoirs still closed. The city says full supply may take up to two weeks to return.",
-          "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/news/south-africa/2026-11-27-baptism-of-fire-for-new-ethekwini-councillors-amid-water-outages/",
+          "title": "Musgrave residents angered as old homes make way for new developments",
+          "summary": "A historic house on Stephen Dlamini Road in Durban's Musgrave was demolished and mature trees cut to clear space for a proposed 16-unit complex. Amafa approved the demolition; the municipality says the building application is still being assessed.",
+          "source": "Sunday Times",
+          "url": "https://www.timeslive.co.za/news/2026-11-28-bulldozing-musgraves-character/",
           "tag": "KZN"
         },
         {
-          "title": "DA made last-minute offer to hand eThekwini mayoralty to the ANC",
-          "summary": "Before Friday's vote, DA KZN chair Dean Macpherson wrote to the ANC proposing it take the mayor's post, with the DA as deputy and the IFP as Speaker. The ANC instead backed the MK-led arrangement.",
-          "source": "eNCA",
-          "url": "https://www.enca.com/news-top-stories/da-proposes-donate-ethekwini-mayorship-anc",
-          "tag": "KZN"
+          "title": "ConCourt throws out two NHI challenges over public participation",
+          "summary": "The Constitutional Court dismissed cases by the Board of Healthcare Funders and Western Cape Premier Alan Winde, the latter on a 6-5 split. Both say they will still challenge the substance of the NHI Act, which has not yet been implemented.",
+          "source": "Daily Maverick",
+          "url": "https://www.dailymaverick.co.za/article/2026-11-27-concourt-dismisses-nhi-challenges-but-fight-over-universal-healthcare-plan-continues/",
+          "tag": "Health"
         },
         {
-          "title": "Joburg brings in Level 2 water restrictions and higher tariffs from 1 December",
-          "summary": "The city is using about 185 million litres a day more than its bulk allocation, and storage is down to around eight hours. Garden watering with municipal water is banned and a typical 10kl monthly bill rises to about R197 before VAT.",
-          "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/news/south-africa/2026-11-26-joburg-introduces-water-restrictions-and-higher-tariffs-from-december-1/"
+          "title": "Judgment due this week in Mapisa-Nqakula corruption trial",
+          "summary": "The former Speaker and defence minister faces 12 corruption counts and one of money laundering over alleged bribes of R4.5m from a defence contractor. She denies the charges; the Pretoria High Court is set to rule on Thursday.",
+          "source": "Sunday Times",
+          "url": "https://www.timeslive.co.za/news/2026-11-28-from-speakers-chair-to-the-witness-box-the-many-faces-of-mapisa-nqakula-in-the-dock/",
+          "tag": "Courts"
         },
         {
-          "title": "Vaal Dam sluice gate opened after heavy rain",
-          "summary": "Water and Sanitation opened a sluice gate with the dam above 111% of capacity. Residents downstream, including Vereeniging, Vanderbijlpark and Parys, were urged to be cautious as outflows rise.",
-          "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/news/south-africa/2026-11-26-vaal-dam-sluice-gate-opened-as-water-levels-rise/"
-        },
-        {
-          "title": "Severe storms forecast for much of SA today; hot and humid in KZN",
-          "summary": "An orange level 5 warning covers parts of Gauteng and Mpumalanga for flooding, hail and damaging winds, with a yellow level 4 for eastern KZN. Northeastern KZN will be hot and humid with very high UV.",
-          "source": "The Citizen",
-          "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-28-november-2026/",
-          "tag": "Weather"
+          "title": "Eskom study puts new 5,200MW nuclear programme at up to R1.66 trillion",
+          "summary": "A feasibility study given to Minister Kgosientsho Ramokgopa gives an indicative range of R471bn to R1.66tn for large reactors plus small modular units. The minister plans a ministerial determination after consulting the finance minister.",
+          "source": "Sunday Times",
+          "url": "https://www.timeslive.co.za/news/business/2026-11-29-eskoms-new-nuclear-build-might-fetch-r16-trillion-bill/",
+          "tag": "Energy"
         }
       ]
     },
@@ -77,44 +91,39 @@
       "label": "World",
       "items": [
         {
-          "title": "Italy says drone that killed two Italians in Kuwait was Iranian-made",
-          "summary": "Foreign Minister Antonio Tajani said Kuwaiti investigators confirmed the drone's Iranian origin. Tehran denies launching it and has offered a joint inquiry, while tanker incidents continue around the Strait of Hormuz.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran",
-          "tag": "Middle East"
+          "title": "Netanyahu offers to serve under rival Eisenkot in a unity government",
+          "summary": "Facing the loss of power after October's inconclusive election, Netanyahu said he would take second place in a rotation deal led first by Gadi Eisenkot, who has been signing coalition partners this week.",
+          "source": "TimesLIVE / Reuters",
+          "url": "https://www.timeslive.co.za/news/world/2026-11-28-at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot/",
+          "tag": "Israel"
         },
         {
-          "title": "EU leaders fail to agree long-term budget and Ukraine loan",
-          "summary": "A Brussels summit ended without a deal on the 2028-2034 budget or a proposed loan for Ukraine, both needing unanimity. Leaders signalled agreement before Christmas looks unlikely.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/11/26/eu-leaders-struggle-to-agree-on-long-term-budget-more-money-for-ukraine",
-          "tag": "Europe"
+          "title": "Russian convoy bound for Libya turns back after warship sunk in Benghazi",
+          "summary": "Sources told Reuters a flotilla carrying military vehicles reversed course near Sicily after Ukrainian sea drones sank the corvette Merkury at Benghazi on 22 November. The cargo may have been destined for Russia's forces in West Africa.",
+          "source": "TimesLIVE / Reuters",
+          "url": "https://www.timeslive.co.za/news/2026-11-28-russian-military-flotilla-bound-for-libya-turns-around-after-warship-sunk-on-november-22-sources-say/",
+          "tag": "Ukraine war"
         },
         {
-          "title": "Argentina bars its central bank from funding government spending",
-          "summary": "Congress gave final approval to a law making currency stability the bank's main mission and banning money-printing for state expenses, a key Milei reform.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/27/argentina-bars-central-bank-from-printing-money-to-fund-government-spending"
+          "title": "Taiwan holds local elections as Chinese warplanes circle",
+          "summary": "Voters chose mayors and county heads in all 22 jurisdictions, with Taipei the headline race. Taiwan reported 33 Chinese military aircraft and eight warships nearby, while Beijing's media attacked the DPP's Taipei candidate.",
+          "source": "TimesLIVE / Reuters",
+          "url": "https://www.timeslive.co.za/news/world/2026-11-28-taiwan-votes-in-local-elections-as-china-sends-warplanes-lambastes-taipei-candidate/",
+          "tag": "Asia"
         },
         {
-          "title": "Thanksgiving storms cut power to nearly a million in the US",
-          "summary": "Over 900,000 homes and businesses lost power, Macy's parade was postponed, and more than 2,000 flights were delayed.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/27/thanksgiving-storms-leave-nearly-a-million-without-power-across-the-us"
-        },
-        {
-          "title": "UN warns of rising famine risk, adding Southern Africa to hunger hotspots",
-          "summary": "FAO and WFP now list 16 hotspots for December to May, with El Nino behind several new ones including parts of Southern Africa. Sudan, South Sudan, Somalia, northern Nigeria and Yemen face the gravest threat.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/27/famine-expect-to-rise-due-to-global-conflict-el-nino-warns-un",
+          "title": "Algeria votes in local polls; South Sudan extends voter registration",
+          "summary": "Algerian turnout in municipal and provincial elections passed 21% by late afternoon. South Sudan pushed its registration deadline to 5 December ahead of a February 2027 election, and Nigeria ran a nationwide mock accreditation.",
+          "source": "DNE Africa",
+          "url": "https://africa.dailynewsegypt.com/africa-news-today-algeria-south-sudan/",
           "tag": "Africa"
         },
         {
-          "title": "Guinea-Bissau's military rulers push elections back to 2028",
-          "summary": "A decree moved presidential and legislative polls from 6 December to November 2028, citing a lack of resources. The army seized power a year ago.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/26/guinea-bissau-presidential-election-delayed-by-two-years",
-          "tag": "Africa"
+          "title": "US Black Friday shoppers struggle to find deep discounts",
+          "summary": "With US inflation at 3.8%, shoppers found fewer big bargains. Adobe estimated Black Friday online spending at $9.7bn, up nearly 13%, while store visits trailed last year.",
+          "source": "TimesLIVE / Reuters",
+          "url": "https://www.timeslive.co.za/news/world/2026-11-28-us-shoppers-confront-uphill-battle-in-black-friday-discount-quest/",
+          "tag": "US"
         }
       ]
     },
@@ -123,18 +132,25 @@
       "label": "Business & Markets",
       "items": [
         {
-          "title": "S&P upgrades South Africa to BB+, one step from investment grade",
-          "summary": "S&P lifted SA's foreign-currency rating from BB with a stable outlook, citing improving public finances and a fourth straight primary surplus. Treasury says debt peaked at 74.6% of GDP; Fitch reviews SA on 11 December.",
-          "source": "Reuters",
-          "url": "https://kfgo.com/2026/11/27/sp-lifts-south-africa-ratings-on-improving-fiscal-position/",
-          "tag": "Ratings"
+          "title": "Rand on track for its worst November in 25 years",
+          "summary": "The rand is down about 5% against the dollar this month, though it firmed 0.9% to about R17.37 on Friday. Analysts are debating whether the Reserve Bank, which held rates in a 4-3 vote, will need to hike.",
+          "source": "BusinessTech / Bloomberg",
+          "url": "https://businesstech.co.za/news/finance/886585/rand-heading-for-its-worst-november-in-25-years/",
+          "tag": "Rand"
         },
         {
-          "title": "Big petrol price cut expected next week, diesel roughly flat",
-          "summary": "Mid-month data pointed to petrol 93 falling about R3 a litre to around R27.31 in December, partly offset by the end of fuel tax relief; diesel 0.05% may edge higher. Final prices are announced only days before the change.",
-          "source": "BusinessTech",
-          "url": "https://businesstech.co.za/news/energy/884434/here-is-the-expected-petrol-price-for-december-9/",
+          "title": "Big December petrol cut still expected as fuel relief tapers",
+          "summary": "Late-month data point to petrol falling by roughly R2.20 to R3.40 a litre in December, depending on how much of Treasury's temporary relief is removed. Diesel cuts look much smaller.",
+          "source": "IOL",
+          "url": "https://iol.co.za/business/economy/2026-11-26-massive-petrol-price-cut-for-december-the-tax-decision-that-could-change-everything/",
           "tag": "Fuel"
+        },
+        {
+          "title": "Oando sets rand price and timetable for JSE rights offer",
+          "summary": "The Nigerian energy group will offer one new share for every two held, priced at about 63 cents on the South African register. Shares go ex-rights on 2 December and the offer runs from 7 December to 15 January.",
+          "source": "EBNewsDaily",
+          "url": "https://www.ebnewsdaily.co.za/2026/11/27/oando-rights-issue-jse-rand-price-december-2026/",
+          "tag": "JSE"
         }
       ]
     },
@@ -143,25 +159,32 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Proteas crush Bangladesh by an innings to sweep Test series 2-0",
-          "summary": "South Africa won the Centurion Test by an innings and 219 runs, with Wiaan Mulder scoring a century and taking 7/31. An ODI series follows next week.",
-          "source": "The Citizen",
-          "url": "https://www.citizen.co.za/sport/cricket/proteas-thump-bangladesh-test-series-victory/",
-          "tag": "Cricket"
+          "title": "Springboks face France in first Nations Championship final today",
+          "summary": "South Africa meet France at Twickenham on Sunday, with the winner ending 2026 as world No 1. France won 21-19 in Paris two weeks ago; Siya Kolisi leads the Boks with Rassie Erasmus suspended.",
+          "source": "Sunday Times",
+          "url": "https://www.sundaytimes.timeslive.co.za/sport/2026-11-28-befitting-nations-final/",
+          "tag": "Rugby"
         },
         {
-          "title": "Proteas turn focus to home Tests against England from 17 December",
-          "summary": "The three-Test series opens in Johannesburg, with Temba Bavuma expected back from injury. SA have not beaten England in a home series since 2000.",
-          "source": "ICC",
-          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/mace-defence-on-track-as-proteas-turn-attention-to-england",
-          "tag": "Cricket"
-        },
-        {
-          "title": "Pirates lead the Premiership; AmaZulu host Milford at Moses Mabhida today",
-          "summary": "Unbeaten Pirates top the log on 28 points, two clear of Sundowns, with third-placed AmaZulu in action in Durban. Stellenbosch beat TS Galaxy 1-0 on Friday, and Chiefs meet Pirates in the Carling Knockout final on 12 December.",
-          "source": "The National",
-          "url": "https://thenational.co.za/sport/2026-11-27-title-tension-top-four-clashes-and-relegation-scraps-five-betway-premiership-talking-points/",
+          "title": "Mosimane leaves Ouaddou's fitness claims to Safa after Kenya win",
+          "summary": "After Bafana Bafana's 2-1 Afcon qualifier win in Nairobi, coach Pitso Mosimane said he would answer Pirates coach Abdeslam Ouaddou's claims about players' fitness only through proper channels.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/sport/2026-11-28-mosimane-to-respond-to-ouaddous-allegations-in-proper-channel/",
           "tag": "Football"
+        },
+        {
+          "title": "Sharks host Stormers and Lions face Bulls as URC returns",
+          "summary": "Saturday's round six had the Lions, sitting 13th, at home to the Bulls at Ellis Park, and the Sharks hosting third-placed Stormers in Durban, two points behind them.",
+          "source": "The National",
+          "url": "https://thenational.co.za/sport/2026-11-28-butch-james-backs-lions-to-bounce-back-in-jukskei-derby-as-urc-returns/",
+          "tag": "Rugby"
+        },
+        {
+          "title": "Le Clos targets rare relay medal at short-course worlds in Beijing",
+          "summary": "Chad le Clos, recovering from a shoulder injury, believes SA's medley relay team could challenge for bronze at the championships starting Tuesday. SA's only world relay medal came in 2014.",
+          "source": "Sunday Times",
+          "url": "https://www.timeslive.co.za/sport/2026-11-28-le-clos-eyes-rare-relay-medal-for-sa/",
+          "tag": "Swimming"
         }
       ]
     },
@@ -170,17 +193,17 @@
       "label": "Tech & Science",
       "items": [
         {
-          "title": "Nvidia halts AI server shipments to four Southeast Asian countries",
-          "summary": "Under tighter US export controls, Nvidia reportedly told partners to stop shipping AI servers to Malaysia, Singapore, Thailand and Indonesia, putting data-centre investments in doubt.",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/",
+          "title": "US chip curbs slow Chinese AI labs; Nvidia pauses some Asian shipments",
+          "summary": "Reuters reported that Chinese developers such as Z.AI and Moonshot face delays to new models under tighter US export controls, while Nvidia reportedly halted server shipments to four Southeast Asian countries.",
+          "source": "The Neuron (citing Reuters)",
+          "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026",
           "tag": "AI"
         },
         {
-          "title": "Google to require AI agents to use MCP for Workspace from February",
-          "summary": "Agents working with Gmail, Drive, Docs and other Workspace apps must switch to Google's MCP servers instead of direct API calls from 1 February 2027.",
-          "source": "AI Tools Recap",
-          "url": "https://aitoolsrecap.com/Blog/google-workspace-agents-must-use-mcp",
+          "title": "SAP reportedly preparing at least 10,000 job cuts in AI overhaul",
+          "summary": "Bloomberg reported the German software group plans to cut at least 10,000 roles as it reorganises around AI, with the final number subject to labour talks.",
+          "source": "AI.info (citing Bloomberg)",
+          "url": "https://ai.info/daily/2026-11-28",
           "tag": "AI"
         }
       ]
