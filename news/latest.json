@@ -1,26 +1,28 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T05:14:55+02:00",
-  "lead": "Thabo Mbeki used Phumzile Mlambo-Ngcuka's funeral to warn about the ANC's slide to around 30%, and Ramaphosa pushed back from the podium. The Springboks meet France at Twickenham today in the first Nations Championship final.",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T05:15:00+02:00",
+  "lead": "S&P has lifted South Africa's local-currency rating back to investment grade for the first time in over a decade, while the Springboks lost the Nations Championship final to France 40-34 with the last play at Twickenham.",
   "ticker": [
     {
-      "label": "USD/ZAR (Fri a.m.)",
-      "value": "R17.37",
-      "change": "rand +0.9%"
+      "label": "USD/ZAR",
+      "value": "17.34",
+      "change": "-1.3% wk"
     },
     {
-      "label": "Rand in November",
-      "value": "about -5%",
-      "change": "worst Nov since 2001"
+      "label": "EUR/ZAR",
+      "value": "18.99"
     },
     {
-      "label": "Gold (Fri)",
-      "value": "$3,647/oz",
-      "change": "+2.3%"
+      "label": "GBP/ZAR",
+      "value": "22.72"
     },
     {
-      "label": "Petrol 93 Dec (projected)",
-      "value": "cut of up to R3.21/l"
+      "label": "JSE All Share (week)",
+      "value": "+3.9%"
+    },
+    {
+      "label": "Brent",
+      "value": "$95.44"
     }
   ],
   "sections": [
@@ -29,60 +31,52 @@
       "label": "South Africa",
       "items": [
         {
-          "title": "Mbeki raises ANC's falling support at Mlambo-Ngcuka funeral; Ramaphosa pushes back",
-          "summary": "At Saturday's funeral in eXesi, Eastern Cape, Thabo Mbeki traced ANC support falling from 70% in 2004 to about 30% in this year's local polls. In his eulogy Ramaphosa said such matters belonged inside the party, not at a funeral.",
-          "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/news/2026-11-28-mbeki-raises-ancs-waning-support-at-funeral/",
-          "tag": "Politics"
-        },
-        {
-          "title": "Key witness in Dlamini-Zuma's case against Mbalula shot dead in Hillbrow",
-          "summary": "Mandla Sibiya, 44, who had filed an affidavit claiming Fikile Mbalula paid him R5,000 for his vote at the 2022 ANC conference, was shot on 22 November. A man arrested by JMPD was released pending investigation; Mbalula dismisses the affidavit.",
-          "source": "Sunday Times",
-          "url": "https://www.sundaytimes.timeslive.co.za/politics/2026-11-28-star-witness-in-mbalula-case-gunned-down/",
-          "tag": "Crime"
-        },
-        {
-          "title": "DA to review its place in the GNU after losing out on Gauteng metros",
-          "summary": "Geordin Hill-Lewis says ActionSA and ANC figures engineered coalitions that kept the DA out of Tshwane, Johannesburg and Ekurhuleni despite it topping the vote. Herman Mashaba rejects that, saying the DA turned down an offer of two mayoralties.",
-          "source": "Sunday Times",
-          "url": "https://www.sundaytimes.timeslive.co.za/politics/2026-11-28-da-to-rethink-gnu-role-after-coalition-snubs/",
-          "tag": "Coalitions"
-        },
-        {
-          "title": "eThekwini activates disaster teams under Level 4 storm warning",
-          "summary": "The city put emergency crews on standby as a SAWS Level 4 thunderstorm warning covered parts of eThekwini, Msunduzi, KwaDukuza and Ray Nkonyeni on Saturday. Residents were urged to avoid flooded roads; the city's emergency line is 031 361 0000.",
+          "title": "MK Party's Mxolisi Phakathi elected eThekwini mayor",
+          "summary": "Phakathi won 139 votes to 75 for the DA's Haniff Hoosen at Friday's council sitting, after the November elections left no party with a majority. The ANC's Thabani Nyawose was re-elected Speaker.",
           "source": "The Witness",
-          "url": "https://witness.co.za/news/2026/11/28/ethekwini-on-high-alert-as-level-4-storm-warning-takes-effect/",
+          "url": "https://witness.co.za/news/2026/11/27/mk-party-takes-ethekwini-mayoralty-as-phakathi-elected/",
           "tag": "KZN"
         },
         {
-          "title": "Musgrave residents angered as old homes make way for new developments",
-          "summary": "A historic house on Stephen Dlamini Road in Durban's Musgrave was demolished and mature trees cut to clear space for a proposed 16-unit complex. Amafa approved the demolition; the municipality says the building application is still being assessed.",
-          "source": "Sunday Times",
-          "url": "https://www.timeslive.co.za/news/2026-11-28-bulldozing-musgraves-character/",
+          "title": "Police uncover R41m drug lab in Gillitts, 19 arrested",
+          "summary": "A drug lab was found at a house in Gillitts on Saturday night and 19 men were arrested. Police say heroin and mandrax worth an estimated R41 million were seized and point to a syndicate.",
+          "source": "Jacaranda FM",
+          "url": "https://www.jacarandafm.com/news/news/drug-lab-found-in-kzn-19-held/",
           "tag": "KZN"
         },
         {
-          "title": "ConCourt throws out two NHI challenges over public participation",
-          "summary": "The Constitutional Court dismissed cases by the Board of Healthcare Funders and Western Cape Premier Alan Winde, the latter on a 6-5 split. Both say they will still challenge the substance of the NHI Act, which has not yet been implemented.",
-          "source": "Daily Maverick",
-          "url": "https://www.dailymaverick.co.za/article/2026-11-27-concourt-dismisses-nhi-challenges-but-fight-over-universal-healthcare-plan-continues/",
-          "tag": "Health"
+          "title": "Road deaths down 9.35% this year as festive safety campaign launches",
+          "summary": "Transport Minister Barbara Creecy said 933 fewer people died on the roads from January to mid-November than a year earlier. Pedestrians make up 44% of deaths nationally and over 60% in metros including eThekwini.",
+          "source": "eNCA",
+          "url": "https://www.enca.com/news-top-stories/road-fatalities-fall-935-saving-more-933-lives",
+          "tag": "Transport"
         },
         {
-          "title": "Judgment due this week in Mapisa-Nqakula corruption trial",
-          "summary": "The former Speaker and defence minister faces 12 corruption counts and one of money laundering over alleged bribes of R4.5m from a defence contractor. She denies the charges; the Pretoria High Court is set to rule on Thursday.",
-          "source": "Sunday Times",
-          "url": "https://www.timeslive.co.za/news/2026-11-28-from-speakers-chair-to-the-witness-box-the-many-faces-of-mapisa-nqakula-in-the-dock/",
-          "tag": "Courts"
+          "title": "New Joburg mayor Mashaba makes water crisis his first stop",
+          "summary": "Elected on Friday, Herman Mashaba toured Brixton Reservoir on Sunday. Officials said Crosby's levels remain low, Hursthill 1 needs structural repairs from January, and Hursthill 2 runs at about 40% capacity.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-11-29-mashaba-vows-to-tackle-joburgs-water-crisis/",
+          "tag": "Water"
         },
         {
-          "title": "Eskom study puts new 5,200MW nuclear programme at up to R1.66 trillion",
-          "summary": "A feasibility study given to Minister Kgosientsho Ramokgopa gives an indicative range of R471bn to R1.66tn for large reactors plus small modular units. The minister plans a ministerial determination after consulting the finance minister.",
-          "source": "Sunday Times",
-          "url": "https://www.timeslive.co.za/news/business/2026-11-29-eskoms-new-nuclear-build-might-fetch-r16-trillion-bill/",
-          "tag": "Energy"
+          "title": "Ramaphosa urges business to back an AI fund of up to R1bn",
+          "summary": "The President told a Cape Town audience the IDC and possibly the World Bank would put money into the fund, and that a government plan on AI is due within 90 days.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/business/2026-11-28-ramaphosa-bullish-on-ai-fund-plans/"
+        },
+        {
+          "title": "Police and NPA face end-November deadline to audit unresolved GBV cases",
+          "summary": "Ramaphosa told the NCOP that open murder, rape and serious sexual cases involving women and children must be audited this month, with recovery plans for stalled cases due by end-December.",
+          "source": "Cape Times / IOL",
+          "url": "https://iol.co.za/capetimes/news/2026-11-27-ramaphosa-gives-police-and-npa-deadlines-to-audit-unresolved-gbvf-cases",
+          "tag": "GBV"
+        },
+        {
+          "title": "Matric exams wrap up in Gauteng; marking starts Tuesday",
+          "summary": "MEC Lebogang Maile said protests and water problems did not affect candidates. Some 45 suspected cheating cases were logged, and 9,851 markers will work through about 2.2 million scripts.",
+          "source": "eNCA",
+          "url": "https://www.enca.com/news-top-stories/no-major-incidents-reported-matric-exams-conclude-gauteng-education",
+          "tag": "Education"
         }
       ]
     },
@@ -91,39 +85,36 @@
       "label": "World",
       "items": [
         {
-          "title": "Netanyahu offers to serve under rival Eisenkot in a unity government",
-          "summary": "Facing the loss of power after October's inconclusive election, Netanyahu said he would take second place in a rotation deal led first by Gadi Eisenkot, who has been signing coalition partners this week.",
-          "source": "TimesLIVE / Reuters",
-          "url": "https://www.timeslive.co.za/news/world/2026-11-28-at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot/",
-          "tag": "Israel"
+          "title": "Spain's right-wing bloc wins election, ending Sánchez era",
+          "summary": "With nearly all votes counted, the PP and far-right Vox together cleared the 176-seat majority. Pedro Sánchez conceded, and PP leader Alberto Núñez Feijóo is expected to become prime minister.",
+          "source": "Business Standard (AP)",
+          "url": "https://www.business-standard.com/world-news/conservative-far-right-parties-win-spain-s-election-defeating-sanchez-126113000045_1.html",
+          "tag": "Elections"
         },
         {
-          "title": "Russian convoy bound for Libya turns back after warship sunk in Benghazi",
-          "summary": "Sources told Reuters a flotilla carrying military vehicles reversed course near Sicily after Ukrainian sea drones sank the corvette Merkury at Benghazi on 22 November. The cargo may have been destined for Russia's forces in West Africa.",
-          "source": "TimesLIVE / Reuters",
-          "url": "https://www.timeslive.co.za/news/2026-11-28-russian-military-flotilla-bound-for-libya-turns-around-after-warship-sunk-on-november-22-sources-say/",
-          "tag": "Ukraine war"
-        },
-        {
-          "title": "Taiwan holds local elections as Chinese warplanes circle",
-          "summary": "Voters chose mayors and county heads in all 22 jurisdictions, with Taipei the headline race. Taiwan reported 33 Chinese military aircraft and eight warships nearby, while Beijing's media attacked the DPP's Taipei candidate.",
-          "source": "TimesLIVE / Reuters",
-          "url": "https://www.timeslive.co.za/news/world/2026-11-28-taiwan-votes-in-local-elections-as-china-sends-warplanes-lambastes-taipei-candidate/",
-          "tag": "Asia"
-        },
-        {
-          "title": "Algeria votes in local polls; South Sudan extends voter registration",
-          "summary": "Algerian turnout in municipal and provincial elections passed 21% by late afternoon. South Sudan pushed its registration deadline to 5 December ahead of a February 2027 election, and Nigeria ran a nationwide mock accreditation.",
-          "source": "DNE Africa",
-          "url": "https://africa.dailynewsegypt.com/africa-news-today-algeria-south-sudan/",
+          "title": "DR Congo Ebola deaths pass 6,000 in worst outbreak on record",
+          "summary": "Official figures show 6,025 deaths and more than 12,000 confirmed cases across eight provinces, mostly in Ituri and North Kivu, with conflict hampering containment.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak",
           "tag": "Africa"
         },
         {
-          "title": "US Black Friday shoppers struggle to find deep discounts",
-          "summary": "With US inflation at 3.8%, shoppers found fewer big bargains. Adobe estimated Black Friday online spending at $9.7bn, up nearly 13%, while store visits trailed last year.",
-          "source": "TimesLIVE / Reuters",
-          "url": "https://www.timeslive.co.za/news/world/2026-11-28-us-shoppers-confront-uphill-battle-in-black-friday-discount-quest/",
-          "tag": "US"
+          "title": "Russian strikes kill at least three in Ukraine",
+          "summary": "Attacks killed at least three people, including a woman in Zaporizhzhia, while Moscow claimed another village in its slow advance.",
+          "source": "Plain News",
+          "url": "https://plain.news/"
+        },
+        {
+          "title": "Saudi-led coalition says it intercepted three Houthi missiles",
+          "summary": "The coalition said it shot down three ballistic missiles fired from Yemen and promised a response.",
+          "source": "Plain News",
+          "url": "https://plain.news/"
+        },
+        {
+          "title": "Swiss voters approve looser arms export rules",
+          "summary": "A Sunday referendum backed easing Switzerland's restrictions on exporting weapons.",
+          "source": "Plain News",
+          "url": "https://plain.news/"
         }
       ]
     },
@@ -132,25 +123,25 @@
       "label": "Business & Markets",
       "items": [
         {
-          "title": "Rand on track for its worst November in 25 years",
-          "summary": "The rand is down about 5% against the dollar this month, though it firmed 0.9% to about R17.37 on Friday. Analysts are debating whether the Reserve Bank, which held rates in a 4-3 vote, will need to hike.",
-          "source": "BusinessTech / Bloomberg",
-          "url": "https://businesstech.co.za/news/finance/886585/rand-heading-for-its-worst-november-in-25-years/",
+          "title": "S&P lifts SA's local-currency rating to investment grade",
+          "summary": "S&P raised the foreign-currency rating to BB+ and the local-currency rating to BBB-, with a stable outlook. Treasury called it the first return to investment grade in more than a decade.",
+          "source": "SAnews via EBNewsDaily",
+          "url": "https://www.ebnewsdaily.co.za/2026/11/29/sp-upgrades-south-africa-moving-country-closer-to-investment-grade/",
+          "tag": "Ratings"
+        },
+        {
+          "title": "Rand recovers to R17.34 and JSE gains 3.9% over the week",
+          "summary": "The rand firmed about 22c against the dollar last week but is still over R1 weaker than at the start of November. Brent rose to about $95 a barrel.",
+          "source": "The National",
+          "url": "https://thenational.co.za/thought/2026-11-30-markets-rebound-as-rand-recovers-and-fuel-prices-diverge/",
           "tag": "Rand"
         },
         {
-          "title": "Big December petrol cut still expected as fuel relief tapers",
-          "summary": "Late-month data point to petrol falling by roughly R2.20 to R3.40 a litre in December, depending on how much of Treasury's temporary relief is removed. Diesel cuts look much smaller.",
-          "source": "IOL",
-          "url": "https://iol.co.za/business/economy/2026-11-26-massive-petrol-price-cut-for-december-the-tax-decision-that-could-change-everything/",
+          "title": "Big petrol cut expected on Wednesday, diesel roughly flat",
+          "summary": "Late-month data pointed to petrol falling by around R3 a litre from 2 December, with diesel changing little as fuel levy relief is scaled back. Official prices are still to be announced.",
+          "source": "AutoTrader",
+          "url": "https://www.autotrader.co.za/cars/news-and-advice/automotive-news/petrol-and-diesel-price-south-africa-december-2026/17981",
           "tag": "Fuel"
-        },
-        {
-          "title": "Oando sets rand price and timetable for JSE rights offer",
-          "summary": "The Nigerian energy group will offer one new share for every two held, priced at about 63 cents on the South African register. Shares go ex-rights on 2 December and the offer runs from 7 December to 15 January.",
-          "source": "EBNewsDaily",
-          "url": "https://www.ebnewsdaily.co.za/2026/11/27/oando-rights-issue-jse-rand-price-december-2026/",
-          "tag": "JSE"
         }
       ]
     },
@@ -159,32 +150,32 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Springboks face France in first Nations Championship final today",
-          "summary": "South Africa meet France at Twickenham on Sunday, with the winner ending 2026 as world No 1. France won 21-19 in Paris two weeks ago; Siya Kolisi leads the Boks with Rassie Erasmus suspended.",
-          "source": "Sunday Times",
-          "url": "https://www.sundaytimes.timeslive.co.za/sport/2026-11-28-befitting-nations-final/",
+          "title": "France snatch Nations Championship final from Boks, 40-34",
+          "summary": "France led 20-3 at the break before four Springbok tries put South Africa 31-23 up, but Théo Attissogbe scored the winner with the final play. Kurt-Lee Arendse received a 20-minute red card.",
+          "source": "ABC News (Reuters)",
+          "url": "https://www.abc.net.au/news/2026-11-30/france-defeat-south-africa-springboks-nations-championship-final/107439860",
           "tag": "Rugby"
         },
         {
-          "title": "Mosimane leaves Ouaddou's fitness claims to Safa after Kenya win",
-          "summary": "After Bafana Bafana's 2-1 Afcon qualifier win in Nairobi, coach Pitso Mosimane said he would answer Pirates coach Abdeslam Ouaddou's claims about players' fitness only through proper channels.",
-          "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/sport/2026-11-28-mosimane-to-respond-to-ouaddous-allegations-in-proper-channel/",
+          "title": "Pirates fight back from 2-0 down to draw with Simba",
+          "summary": "Goals from Tshepang Moremi and Simphiwe Selepe earned Orlando Pirates a 2-2 draw in Dar es Salaam in their CAF Champions League group opener.",
+          "source": "CAF",
+          "url": "https://www.cafonline.com/caf-champions-league/news/orlando-pirates-fight-back-from-two-goals-down-to-deny-simba-in-thrilling-totalenergies-caf-champions-league-opener/",
           "tag": "Football"
         },
         {
-          "title": "Sharks host Stormers and Lions face Bulls as URC returns",
-          "summary": "Saturday's round six had the Lions, sitting 13th, at home to the Bulls at Ellis Park, and the Sharks hosting third-placed Stormers in Durban, two points behind them.",
-          "source": "The National",
-          "url": "https://thenational.co.za/sport/2026-11-28-butch-james-backs-lions-to-bounce-back-in-jukskei-derby-as-urc-returns/",
-          "tag": "Rugby"
+          "title": "Sundowns hit Kruger United for five; Chiefs lose at Chippa",
+          "summary": "Mamelodi Sundowns won 5-1, Kaizer Chiefs fell 1-0 to Chippa United, and Richards Bay won 1-0 at Marumo Gallants. AmaZulu's home game against Milford was postponed.",
+          "source": "SuperSport",
+          "url": "https://supersport.com/football/tour/882fc52f-14b7-4e7c-a259-5ff5d18bde67/results",
+          "tag": "Football"
         },
         {
-          "title": "Le Clos targets rare relay medal at short-course worlds in Beijing",
-          "summary": "Chad le Clos, recovering from a shoulder injury, believes SA's medley relay team could challenge for bronze at the championships starting Tuesday. SA's only world relay medal came in 2014.",
-          "source": "Sunday Times",
-          "url": "https://www.timeslive.co.za/sport/2026-11-28-le-clos-eyes-rare-relay-medal-for-sa/",
-          "tag": "Swimming"
+          "title": "Banyana beat Chinese Taipei in World Cup play-off opener",
+          "summary": "South Africa won 1-0 in Morocco and still face Ecuador and Uzbekistan, needing a top-two finish to advance.",
+          "source": "eNCA",
+          "url": "https://www.enca.com/sport/banyana-edge-chinese-taipei",
+          "tag": "Football"
         }
       ]
     },
@@ -193,18 +184,11 @@
       "label": "Tech & Science",
       "items": [
         {
-          "title": "US chip curbs slow Chinese AI labs; Nvidia pauses some Asian shipments",
-          "summary": "Reuters reported that Chinese developers such as Z.AI and Moonshot face delays to new models under tighter US export controls, while Nvidia reportedly halted server shipments to four Southeast Asian countries.",
-          "source": "The Neuron (citing Reuters)",
-          "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026",
-          "tag": "AI"
-        },
-        {
-          "title": "SAP reportedly preparing at least 10,000 job cuts in AI overhaul",
-          "summary": "Bloomberg reported the German software group plans to cut at least 10,000 roles as it reorganises around AI, with the final number subject to labour talks.",
-          "source": "AI.info (citing Bloomberg)",
-          "url": "https://ai.info/daily/2026-11-28",
-          "tag": "AI"
+          "title": "Uganda begins Africa's first mRNA Ebola vaccine trial",
+          "summary": "The Uganda Virus Research Institute and Moderna started testing a vaccine against the Bundibugyo strain, aiming to enrol 224 volunteers including young children.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
+          "tag": "Health"
         }
       ]
     }
