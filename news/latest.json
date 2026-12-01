@@ -1,29 +1,14 @@
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T05:15:00+02:00",
-  "lead": "S&P has lifted South Africa's local-currency rating back to investment grade for the first time in over a decade, while the Springboks lost the Nations Championship final to France 40-34 with the last play at Twickenham.",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T05:14:56+02:00",
+  "lead": "eThekwini's new MK Party mayor Mxolisi Phakathi starts work with Durban's water crisis at the top of his list, while motorists brace for a sizeable petrol price cut expected from Wednesday. Abroad, Spain's Pedro Sánchez steps aside as the right prepares to govern.",
   "ticker": [
-    {
-      "label": "USD/ZAR",
-      "value": "17.34",
-      "change": "-1.3% wk"
-    },
-    {
-      "label": "EUR/ZAR",
-      "value": "18.99"
-    },
-    {
-      "label": "GBP/ZAR",
-      "value": "22.72"
-    },
-    {
-      "label": "JSE All Share (week)",
-      "value": "+3.9%"
-    },
-    {
-      "label": "Brent",
-      "value": "$95.44"
-    }
+    { "label": "USD/ZAR", "value": "17.36" },
+    { "label": "GBP/ZAR", "value": "22.75" },
+    { "label": "EUR/ZAR", "value": "18.99" },
+    { "label": "SA 2035 bond", "value": "8.565%", "change": "-5bp" },
+    { "label": "Gold", "value": "$3,675.7" },
+    { "label": "S&P 500 (Nov)", "value": "-3.1%" }
   ],
   "sections": [
     {
@@ -31,52 +16,59 @@
       "label": "South Africa",
       "items": [
         {
-          "title": "MK Party's Mxolisi Phakathi elected eThekwini mayor",
-          "summary": "Phakathi won 139 votes to 75 for the DA's Haniff Hoosen at Friday's council sitting, after the November elections left no party with a majority. The ANC's Thabani Nyawose was re-elected Speaker.",
-          "source": "The Witness",
-          "url": "https://witness.co.za/news/2026/11/27/mk-party-takes-ethekwini-mayoralty-as-phakathi-elected/",
+          "title": "MK Party's Mxolisi Phakathi takes over as eThekwini mayor",
+          "summary": "Phakathi beat the DA's Hanif Hoosen in Friday's council vote, with ANC and ActionSA backing. He has promised visible progress on Durban's water supply within 100 days, plus an internal audit, and named billing, crime and homelessness as further priorities.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/news/south-africa/elections/just-in-mk-partys-mxolisi-phakathi-elected-mayor-of-ethekwini-metro/",
           "tag": "KZN"
         },
         {
-          "title": "Police uncover R41m drug lab in Gillitts, 19 arrested",
-          "summary": "A drug lab was found at a house in Gillitts on Saturday night and 19 men were arrested. Police say heroin and mandrax worth an estimated R41 million were seized and point to a syndicate.",
-          "source": "Jacaranda FM",
-          "url": "https://www.jacarandafm.com/news/news/drug-lab-found-in-kzn-19-held/",
+          "title": "Durban water: full supply recovery could take up to two weeks",
+          "summary": "eThekwini has warned residents that restoring normal water supply to affected areas may take as long as two weeks, as the new council leadership settles in.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/south-africa/kwazulu-natal/",
           "tag": "KZN"
         },
         {
-          "title": "Road deaths down 9.35% this year as festive safety campaign launches",
-          "summary": "Transport Minister Barbara Creecy said 933 fewer people died on the roads from January to mid-November than a year earlier. Pedestrians make up 44% of deaths nationally and over 60% in metros including eThekwini.",
-          "source": "eNCA",
-          "url": "https://www.enca.com/news-top-stories/road-fatalities-fall-935-saving-more-933-lives",
-          "tag": "Transport"
+          "title": "Petrol could drop by more than R3 a litre from Wednesday",
+          "summary": "Lower global oil prices point to petrol cuts of up to about R3.57 a litre and smaller diesel reductions. The relief is partly offset by a reduced fuel levy discount running from 2 December to 5 January. The official figures are due early this week.",
+          "source": "allAfrica / SA News Briefs",
+          "url": "https://allafrica.com/stories/202611300131.html",
+          "tag": "Fuel"
         },
         {
-          "title": "New Joburg mayor Mashaba makes water crisis his first stop",
-          "summary": "Elected on Friday, Herman Mashaba toured Brixton Reservoir on Sunday. Officials said Crosby's levels remain low, Hursthill 1 needs structural repairs from January, and Hursthill 2 runs at about 40% capacity.",
+          "title": "Tourist dies after hippo attack in St Lucia",
+          "summary": "A 42-year-old Russian doctor died after a hippo attacked her on Saturday night while she walked with her husband near Bhangazi Lodge. iSimangaliso and Ezemvelo have warned residents and visitors about hippos moving through town and advise staying at least 30m away.",
+          "source": "Sunday Times",
+          "url": "https://www.sundaytimes.timeslive.co.za/news/2026-12-01-patrol-found-russian-doctor-moments-after-fatal-kzn-hippo-attack/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Home Affairs fires four more officials, bringing the total to 102",
+          "summary": "The department's crackdown on corruption and misconduct has now led to 102 dismissals, 44 arrests and nine convictions. Minister Leon Schreiber reiterated a zero-tolerance stance after the latest disciplinary appeals were concluded.",
           "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/news/south-africa/2026-11-29-mashaba-vows-to-tackle-joburgs-water-crisis/",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-11-30-home-affairs-dismisses-four-more-officials-bringing-total-to-102/"
+        },
+        {
+          "title": "Water tests fail at 327 supply systems in 90 municipalities",
+          "summary": "Water and Sanitation Minister Pemmy Majodina says testing found 327 water supply systems across 90 municipalities falling short of minimum safety standards.",
+          "source": "BusinessTech",
+          "url": "https://businesstech.co.za/news/5-things/886681/warning-from-webuycars-to-anyone-selling-their-cars-and-a-businessman-files-to-liquidate-luxury-car-dealership-in-south-africa/",
           "tag": "Water"
         },
         {
-          "title": "Ramaphosa urges business to back an AI fund of up to R1bn",
-          "summary": "The President told a Cape Town audience the IDC and possibly the World Bank would put money into the fund, and that a government plan on AI is due within 90 days.",
+          "title": "Ex-JMPD chief Manyama denies wrongdoing at police infiltration inquiry",
+          "summary": "Former Johannesburg metro police head Phineas Manyama told the commission probing criminal infiltration of law enforcement that he never sanctioned bribes over a 2025 cocaine bust. He will return for further cross-examination on a date still to be set.",
+          "source": "Sunday Times",
+          "url": "https://www.sundaytimes.timeslive.co.za/news/2026-12-01-ex-jmpd-boss-manyama-testifies-on-drug-bust-and-alleged-proposed-talks-with-drug-dealers/",
+          "tag": "Courts"
+        },
+        {
+          "title": "Week ahead: new mayoral committees, Mashatile in Parliament",
+          "summary": "Newly elected mayors, including Joburg's Herman Mashaba, are naming their committees. Parliament launches an e-Petitions system, the NCOP marks World Aids Day today, and Deputy President Paul Mashatile answers questions in the National Assembly on Thursday.",
           "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/news/business/2026-11-28-ramaphosa-bullish-on-ai-fund-plans/"
-        },
-        {
-          "title": "Police and NPA face end-November deadline to audit unresolved GBV cases",
-          "summary": "Ramaphosa told the NCOP that open murder, rape and serious sexual cases involving women and children must be audited this month, with recovery plans for stalled cases due by end-December.",
-          "source": "Cape Times / IOL",
-          "url": "https://iol.co.za/capetimes/news/2026-11-27-ramaphosa-gives-police-and-npa-deadlines-to-audit-unresolved-gbvf-cases",
-          "tag": "GBV"
-        },
-        {
-          "title": "Matric exams wrap up in Gauteng; marking starts Tuesday",
-          "summary": "MEC Lebogang Maile said protests and water problems did not affect candidates. Some 45 suspected cheating cases were logged, and 9,851 markers will work through about 2.2 million scripts.",
-          "source": "eNCA",
-          "url": "https://www.enca.com/news-top-stories/no-major-incidents-reported-matric-exams-conclude-gauteng-education",
-          "tag": "Education"
+          "url": "https://www.timeslive.co.za/politics/2026-11-30-political-week-ahead-new-mayors-to-announce-their-committees/",
+          "tag": "Politics"
         }
       ]
     },
@@ -85,36 +77,35 @@
       "label": "World",
       "items": [
         {
-          "title": "Spain's right-wing bloc wins election, ending Sánchez era",
-          "summary": "With nearly all votes counted, the PP and far-right Vox together cleared the 176-seat majority. Pedro Sánchez conceded, and PP leader Alberto Núñez Feijóo is expected to become prime minister.",
-          "source": "Business Standard (AP)",
-          "url": "https://www.business-standard.com/world-news/conservative-far-right-parties-win-spain-s-election-defeating-sanchez-126113000045_1.html",
-          "tag": "Elections"
+          "title": "Sánchez steps down as Spain's right prepares to govern",
+          "summary": "Projections give the People's Party 134 seats and Vox 52, enough together for a majority, against 116 for the Socialists. Caretaker PM Pedro Sánchez says he will quit as party leader and MP. Turnout was the highest since 1982.",
+          "source": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/1130/1601086-spain-election/"
         },
         {
-          "title": "DR Congo Ebola deaths pass 6,000 in worst outbreak on record",
-          "summary": "Official figures show 6,025 deaths and more than 12,000 confirmed cases across eight provinces, mostly in Ituri and North Kivu, with conflict hampering containment.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak",
+          "title": "Russian strikes hit energy sites across six Ukrainian regions",
+          "summary": "Overnight attacks damaged energy infrastructure and caused power cuts in nine regions, Ukrainian officials said. A separate strike on Zaporizhzhia injured at least 10 people. US Secretary of State Marco Rubio heads to a NATO meeting in Brussels on Wednesday.",
+          "source": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/1130/1601162-energy_facilities_struck_ukraine/"
+        },
+        {
+          "title": "Estonia closes its Narva border crossings with Russia",
+          "summary": "Tallinn shut the crossings for at least six months, citing a foiled Russian sabotage plot earlier this month. Local leaders in largely Russian-speaking Narva opposed the decision.",
+          "source": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/1130/1601108-estonia-closes-border-last-people-cross/"
+        },
+        {
+          "title": "DRC begins vaccine trial against Bundibugyo Ebola strain",
+          "summary": "First doses of an Oxford and Serum Institute candidate vaccine were given in Ituri province. The outbreak has caused more than 12,000 cases and over 6,000 deaths; early treatment-trial results could come within weeks.",
+          "source": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/1130/1601223-ebola-vaccine-trial/",
           "tag": "Africa"
         },
         {
-          "title": "Russian strikes kill at least three in Ukraine",
-          "summary": "Attacks killed at least three people, including a woman in Zaporizhzhia, while Moscow claimed another village in its slow advance.",
-          "source": "Plain News",
-          "url": "https://plain.news/"
-        },
-        {
-          "title": "Saudi-led coalition says it intercepted three Houthi missiles",
-          "summary": "The coalition said it shot down three ballistic missiles fired from Yemen and promised a response.",
-          "source": "Plain News",
-          "url": "https://plain.news/"
-        },
-        {
-          "title": "Swiss voters approve looser arms export rules",
-          "summary": "A Sunday referendum backed easing Switzerland's restrictions on exporting weapons.",
-          "source": "Plain News",
-          "url": "https://plain.news/"
+          "title": "SpaceX rejects report that Iran used Starlink against US forces",
+          "summary": "SpaceX said it has no evidence, from its own data or the Pentagon, supporting a Washington Post report that Iranian forces used Starlink in attacks. The newspaper says it stands by its reporting.",
+          "source": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/1130/1601129-spacex-deny-starlink-iran/"
         }
       ]
     },
@@ -123,25 +114,22 @@
       "label": "Business & Markets",
       "items": [
         {
-          "title": "S&P lifts SA's local-currency rating to investment grade",
-          "summary": "S&P raised the foreign-currency rating to BB+ and the local-currency rating to BBB-, with a stable outlook. Treasury called it the first return to investment grade in more than a decade.",
-          "source": "SAnews via EBNewsDaily",
-          "url": "https://www.ebnewsdaily.co.za/2026/11/29/sp-upgrades-south-africa-moving-country-closer-to-investment-grade/",
-          "tag": "Ratings"
+          "title": "Rand steady near R17.36 after S&P ratings upgrade",
+          "summary": "The rand held around R17.36/$ on Monday after S&P lifted South Africa's local-currency rating back to investment grade. Reserve Bank data showed private-sector credit growth slowing to 5.58% in October, below forecasts.",
+          "source": "Wisevoter",
+          "url": "https://wisevoter.com/world/za/2026/11/30/rand-trades-17-36-sp-restores-local-currency-grade"
         },
         {
-          "title": "Rand recovers to R17.34 and JSE gains 3.9% over the week",
-          "summary": "The rand firmed about 22c against the dollar last week but is still over R1 weaker than at the start of November. Brent rose to about $95 a barrel.",
-          "source": "The National",
-          "url": "https://thenational.co.za/thought/2026-11-30-markets-rebound-as-rand-recovers-and-fuel-prices-diverge/",
-          "tag": "Rand"
+          "title": "Wall Street ends November with a third straight monthly loss",
+          "summary": "The S&P 500 fell 3.1% for the month and the Nasdaq 3.8% as doubts over the AI boom weighed, though both rallied on Monday, led by chip stocks.",
+          "source": "ANI / Punjab Kesari",
+          "url": "https://english.punjabkesari.com/business/wall-street-posts-third-straight-monthly-loss-as-doubts-over-ai-boom-deepen"
         },
         {
-          "title": "Big petrol cut expected on Wednesday, diesel roughly flat",
-          "summary": "Late-month data pointed to petrol falling by around R3 a litre from 2 December, with diesel changing little as fuel levy relief is scaled back. Official prices are still to be announced.",
-          "source": "AutoTrader",
-          "url": "https://www.autotrader.co.za/cars/news-and-advice/automotive-news/petrol-and-diesel-price-south-africa-december-2026/17981",
-          "tag": "Fuel"
+          "title": "State weighs sale of diamond miner co-owned with Trans Hex",
+          "summary": "Government is considering options, including a possible sale, for distressed West Coast Resources, which it co-owns with Christo Wiese's Trans Hex. WeBuyCars' co-founder separately warned sellers that used cars are holding less value.",
+          "source": "BusinessTech",
+          "url": "https://businesstech.co.za/news/5-things/886681/warning-from-webuycars-to-anyone-selling-their-cars-and-a-businessman-files-to-liquidate-luxury-car-dealership-in-south-africa/"
         }
       ]
     },
@@ -150,31 +138,17 @@
       "label": "Sport",
       "items": [
         {
-          "title": "France snatch Nations Championship final from Boks, 40-34",
-          "summary": "France led 20-3 at the break before four Springbok tries put South Africa 31-23 up, but Théo Attissogbe scored the winner with the final play. Kurt-Lee Arendse received a 20-minute red card.",
-          "source": "ABC News (Reuters)",
-          "url": "https://www.abc.net.au/news/2026-11-30/france-defeat-south-africa-springboks-nations-championship-final/107439860",
+          "title": "France beat Springboks 40-34 in Nations Championship final",
+          "summary": "France led 20-3 at half-time at Twickenham before four second-half Bok tries put SA 31-23 ahead, but Attissogbe scored with the last play to win it. It is the Boks' third straight Test defeat; Kurt-Lee Arendse saw a 20-minute red card.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/11/30/france-stun-springboks-with-dramatic-last-gasp-nations-championship-triumph",
           "tag": "Rugby"
         },
         {
-          "title": "Pirates fight back from 2-0 down to draw with Simba",
-          "summary": "Goals from Tshepang Moremi and Simphiwe Selepe earned Orlando Pirates a 2-2 draw in Dar es Salaam in their CAF Champions League group opener.",
-          "source": "CAF",
-          "url": "https://www.cafonline.com/caf-champions-league/news/orlando-pirates-fight-back-from-two-goals-down-to-deny-simba-in-thrilling-totalenergies-caf-champions-league-opener/",
-          "tag": "Football"
-        },
-        {
-          "title": "Sundowns hit Kruger United for five; Chiefs lose at Chippa",
-          "summary": "Mamelodi Sundowns won 5-1, Kaizer Chiefs fell 1-0 to Chippa United, and Richards Bay won 1-0 at Marumo Gallants. AmaZulu's home game against Milford was postponed.",
-          "source": "SuperSport",
-          "url": "https://supersport.com/football/tour/882fc52f-14b7-4e7c-a259-5ff5d18bde67/results",
-          "tag": "Football"
-        },
-        {
-          "title": "Banyana beat Chinese Taipei in World Cup play-off opener",
-          "summary": "South Africa won 1-0 in Morocco and still face Ecuador and Uzbekistan, needing a top-two finish to advance.",
-          "source": "eNCA",
-          "url": "https://www.enca.com/sport/banyana-edge-chinese-taipei",
+          "title": "Brentford thrash Manchester United 4-0 at the weekend",
+          "summary": "Callum Wilson scored twice as Brentford routed United on Saturday. In Spain, Alavés beat Real Madrid 2-1 despite a Mbappé goal.",
+          "source": "Sports News 2 Community",
+          "url": "https://sportsnews2community.com/big-book-of-football-29-november-2026/",
           "tag": "Football"
         }
       ]
@@ -184,11 +158,18 @@
       "label": "Tech & Science",
       "items": [
         {
-          "title": "Uganda begins Africa's first mRNA Ebola vaccine trial",
-          "summary": "The Uganda Virus Research Institute and Moderna started testing a vaccine against the Bundibugyo strain, aiming to enrol 224 volunteers including young children.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
-          "tag": "Health"
+          "title": "Anthropic delays next AI model by about six weeks for safety work",
+          "summary": "CEO Dario Amodei said the company held back its next-generation models to strengthen safeguards, and called for US authorities to have power to pause advanced AI development on safety grounds.",
+          "source": "NewsLantern",
+          "url": "https://newslantern.com/news/26135/2026-12-01/anthropic-ceo-says-company-delayed-its-next-generation-ai-model-to",
+          "tag": "AI"
+        },
+        {
+          "title": "XPeng chief says humanoid robots could outearn its cars",
+          "summary": "He Xiaopeng told Bloomberg robot profits could overtake car profits within three to five years, with mass production of its IRON humanoid planned from January.",
+          "source": "WorldAttention",
+          "url": "https://worldattention.com/daily-briefing/2026-12-01",
+          "tag": "Robotics"
         }
       ]
     }

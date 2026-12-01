@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T05:14:56+02:00",
+  "lead": "eThekwini's new MK Party mayor Mxolisi Phakathi starts work with Durban's water crisis at the top of his list, while motorists brace for a sizeable petrol price cut expected from Wednesday. Abroad, Spain's Pedro Sánchez steps aside as the right prepares to govern.",
+  "ticker": [
+    { "label": "USD/ZAR", "value": "17.36" },
+    { "label": "GBP/ZAR", "value": "22.75" },
+    { "label": "EUR/ZAR", "value": "18.99" },
+    { "label": "SA 2035 bond", "value": "8.565%", "change": "-5bp" },
+    { "label": "Gold", "value": "$3,675.7" },
+    { "label": "S&P 500 (Nov)", "value": "-3.1%" }
+  ],
+  "sections": [
+    {
+      "id": "sa",
+      "label": "South Africa",
+      "items": [
+        {
+          "title": "MK Party's Mxolisi Phakathi takes over as eThekwini mayor",
+          "summary": "Phakathi beat the DA's Hanif Hoosen in Friday's council vote, with ANC and ActionSA backing. He has promised visible progress on Durban's water supply within 100 days, plus an internal audit, and named billing, crime and homelessness as further priorities.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/news/south-africa/elections/just-in-mk-partys-mxolisi-phakathi-elected-mayor-of-ethekwini-metro/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Durban water: full supply recovery could take up to two weeks",
+          "summary": "eThekwini has warned residents that restoring normal water supply to affected areas may take as long as two weeks, as the new council leadership settles in.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/south-africa/kwazulu-natal/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Petrol could drop by more than R3 a litre from Wednesday",
+          "summary": "Lower global oil prices point to petrol cuts of up to about R3.57 a litre and smaller diesel reductions. The relief is partly offset by a reduced fuel levy discount running from 2 December to 5 January. The official figures are due early this week.",
+          "source": "allAfrica / SA News Briefs",
+          "url": "https://allafrica.com/stories/202611300131.html",
+          "tag": "Fuel"
+        },
+        {
+          "title": "Tourist dies after hippo attack in St Lucia",
+          "summary": "A 42-year-old Russian doctor died after a hippo attacked her on Saturday night while she walked with her husband near Bhangazi Lodge. iSimangaliso and Ezemvelo have warned residents and visitors about hippos moving through town and advise staying at least 30m away.",
+          "source": "Sunday Times",
+          "url": "https://www.sundaytimes.timeslive.co.za/news/2026-12-01-patrol-found-russian-doctor-moments-after-fatal-kzn-hippo-attack/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Home Affairs fires four more officials, bringing the total to 102",
+          "summary": "The department's crackdown on corruption and misconduct has now led to 102 dismissals, 44 arrests and nine convictions. Minister Leon Schreiber reiterated a zero-tolerance stance after the latest disciplinary appeals were concluded.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-11-30-home-affairs-dismisses-four-more-officials-bringing-total-to-102/"
+        },
+        {
+          "title": "Water tests fail at 327 supply systems in 90 municipalities",
+          "summary": "Water and Sanitation Minister Pemmy Majodina says testing found 327 water supply systems across 90 municipalities falling short of minimum safety standards.",
+          "source": "BusinessTech",
+          "url": "https://businesstech.co.za/news/5-things/886681/warning-from-webuycars-to-anyone-selling-their-cars-and-a-businessman-files-to-liquidate-luxury-car-dealership-in-south-africa/",
+          "tag": "Water"
+        },
+        {
+          "title": "Ex-JMPD chief Manyama denies wrongdoing at police infiltration inquiry",
+          "summary": "Former Johannesburg metro police head Phineas Manyama told the commission probing criminal infiltration of law enforcement that he never sanctioned bribes over a 2025 cocaine bust. He will return for further cross-examination on a date still to be set.",
+          "source": "Sunday Times",
+          "url": "https://www.sundaytimes.timeslive.co.za/news/2026-12-01-ex-jmpd-boss-manyama-testifies-on-drug-bust-and-alleged-proposed-talks-with-drug-dealers/",
+          "tag": "Courts"
+        },
+        {
+          "title": "Week ahead: new mayoral committees, Mashatile in Parliament",
+          "summary": "Newly elected mayors, including Joburg's Herman Mashaba, are naming their committees. Parliament launches an e-Petitions system, the NCOP marks World Aids Day today, and Deputy President Paul Mashatile answers questions in the National Assembly on Thursday.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/politics/2026-11-30-political-week-ahead-new-mayors-to-announce-their-committees/",
+          "tag": "Politics"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World",
+      "items": [
+        {
+          "title": "Sánchez steps down as Spain's right prepares to govern",
+          "summary": "Projections give the People's Party 134 seats and Vox 52, enough together for a majority, against 116 for the Socialists. Caretaker PM Pedro Sánchez says he will quit as party leader and MP. Turnout was the highest since 1982.",
+          "source": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/1130/1601086-spain-election/"
+        },
+        {
+          "title": "Russian strikes hit energy sites across six Ukrainian regions",
+          "summary": "Overnight attacks damaged energy infrastructure and caused power cuts in nine regions, Ukrainian officials said. A separate strike on Zaporizhzhia injured at least 10 people. US Secretary of State Marco Rubio heads to a NATO meeting in Brussels on Wednesday.",
+          "source": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/1130/1601162-energy_facilities_struck_ukraine/"
+        },
+        {
+          "title": "Estonia closes its Narva border crossings with Russia",
+          "summary": "Tallinn shut the crossings for at least six months, citing a foiled Russian sabotage plot earlier this month. Local leaders in largely Russian-speaking Narva opposed the decision.",
+          "source": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/1130/1601108-estonia-closes-border-last-people-cross/"
+        },
+        {
+          "title": "DRC begins vaccine trial against Bundibugyo Ebola strain",
+          "summary": "First doses of an Oxford and Serum Institute candidate vaccine were given in Ituri province. The outbreak has caused more than 12,000 cases and over 6,000 deaths; early treatment-trial results could come within weeks.",
+          "source": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/1130/1601223-ebola-vaccine-trial/",
+          "tag": "Africa"
+        },
+        {
+          "title": "SpaceX rejects report that Iran used Starlink against US forces",
+          "summary": "SpaceX said it has no evidence, from its own data or the Pentagon, supporting a Washington Post report that Iranian forces used Starlink in attacks. The newspaper says it stands by its reporting.",
+          "source": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/1130/1601129-spacex-deny-starlink-iran/"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "label": "Business & Markets",
+      "items": [
+        {
+          "title": "Rand steady near R17.36 after S&P ratings upgrade",
+          "summary": "The rand held around R17.36/$ on Monday after S&P lifted South Africa's local-currency rating back to investment grade. Reserve Bank data showed private-sector credit growth slowing to 5.58% in October, below forecasts.",
+          "source": "Wisevoter",
+          "url": "https://wisevoter.com/world/za/2026/11/30/rand-trades-17-36-sp-restores-local-currency-grade"
+        },
+        {
+          "title": "Wall Street ends November with a third straight monthly loss",
+          "summary": "The S&P 500 fell 3.1% for the month and the Nasdaq 3.8% as doubts over the AI boom weighed, though both rallied on Monday, led by chip stocks.",
+          "source": "ANI / Punjab Kesari",
+          "url": "https://english.punjabkesari.com/business/wall-street-posts-third-straight-monthly-loss-as-doubts-over-ai-boom-deepen"
+        },
+        {
+          "title": "State weighs sale of diamond miner co-owned with Trans Hex",
+          "summary": "Government is considering options, including a possible sale, for distressed West Coast Resources, which it co-owns with Christo Wiese's Trans Hex. WeBuyCars' co-founder separately warned sellers that used cars are holding less value.",
+          "source": "BusinessTech",
+          "url": "https://businesstech.co.za/news/5-things/886681/warning-from-webuycars-to-anyone-selling-their-cars-and-a-businessman-files-to-liquidate-luxury-car-dealership-in-south-africa/"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "items": [
+        {
+          "title": "France beat Springboks 40-34 in Nations Championship final",
+          "summary": "France led 20-3 at half-time at Twickenham before four second-half Bok tries put SA 31-23 ahead, but Attissogbe scored with the last play to win it. It is the Boks' third straight Test defeat; Kurt-Lee Arendse saw a 20-minute red card.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/11/30/france-stun-springboks-with-dramatic-last-gasp-nations-championship-triumph",
+          "tag": "Rugby"
+        },
+        {
+          "title": "Brentford thrash Manchester United 4-0 at the weekend",
+          "summary": "Callum Wilson scored twice as Brentford routed United on Saturday. In Spain, Alavés beat Real Madrid 2-1 despite a Mbappé goal.",
+          "source": "Sports News 2 Community",
+          "url": "https://sportsnews2community.com/big-book-of-football-29-november-2026/",
+          "tag": "Football"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech & Science",
+      "items": [
+        {
+          "title": "Anthropic delays next AI model by about six weeks for safety work",
+          "summary": "CEO Dario Amodei said the company held back its next-generation models to strengthen safeguards, and called for US authorities to have power to pause advanced AI development on safety grounds.",
+          "source": "NewsLantern",
+          "url": "https://newslantern.com/news/26135/2026-12-01/anthropic-ceo-says-company-delayed-its-next-generation-ai-model-to",
+          "tag": "AI"
+        },
+        {
+          "title": "XPeng chief says humanoid robots could outearn its cars",
+          "summary": "He Xiaopeng told Bloomberg robot profits could overtake car profits within three to five years, with mass production of its IRON humanoid planned from January.",
+          "source": "WorldAttention",
+          "url": "https://worldattention.com/daily-briefing/2026-12-01",
+          "tag": "Robotics"
+        }
+      ]
+    }
+  ]
+}
