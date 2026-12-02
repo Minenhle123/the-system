@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T05:15:15+02:00",
+  "lead": "Petrol drops by a record R3.52 a litre from today, while Durban faces new water restrictions and Ramaphosa sets a target of one million extra jobs by 2030 on the back of S&P's credit upgrade.",
+  "ticker": [
+    {
+      "label": "USD/ZAR",
+      "value": "17.31"
+    },
+    {
+      "label": "EUR/ZAR",
+      "value": "18.85"
+    },
+    {
+      "label": "GBP/ZAR",
+      "value": "22.59"
+    },
+    {
+      "label": "JSE Top 40 (Mon)",
+      "value": "+0.2%"
+    },
+    {
+      "label": "Gold",
+      "value": "$3,637.79"
+    },
+    {
+      "label": "Oil",
+      "value": "$91.95"
+    },
+    {
+      "label": "R2035 yield",
+      "value": "8.575%",
+      "change": "-4bp"
+    },
+    {
+      "label": "Petrol (93/95)",
+      "value": "-R3.52/l"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sa",
+      "label": "South Africa",
+      "items": [
+        {
+          "title": "Petrol falls by a record R3.52 a litre from today",
+          "summary": "Both petrol grades drop R3.52 a litre from Wednesday, with diesel down 48c to 94c and paraffin down about R3.26. Lower global oil prices drove the cut, partly offset by a weaker rand. Next adjustment is 6 January.",
+          "source": "The National",
+          "url": "https://thenational.co.za/news/2026-12-01-petrol-prices-plunge-by-r3-52-a-litre-offering-festive-season-relief-to-households-and-businesses/",
+          "tag": "Fuel"
+        },
+        {
+          "title": "eThekwini imposes water restrictions, must cut use by 12%",
+          "summary": "Durban joins Cape Town, Johannesburg and Tshwane in restricting water: no daytime garden watering, no hosepipe car washing or pool filling. A national directive requires a 12% cut in consumption by June 2027, with fines up to R300,000.",
+          "source": "The National",
+          "url": "https://thenational.co.za/news/2026-12-01-ethekwini-is-latest-metro-to-impose-water-restrictions-sa-rescue-plan-faces-scrutiny/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Southern Aqueduct nearly done, but mayor says crisis will persist",
+          "summary": "On an oversight visit, eThekwini mayor Mxolisi Phakathi said the Southern Aqueduct is about 95% complete but will not end the city's water problems on its own, calling for a wider plan on leaks and restrictions.",
+          "source": "Daily News",
+          "url": "https://dailynews.co.za/news/2026-12-01-watch-southern-aqueduct-95-complete-but-ethekwini-water-crisis-persists/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Ramaphosa targets 3% growth and a million extra jobs by 2030",
+          "summary": "At a pre-Davos business breakfast in Sandton, the president set goals of sustained growth above 3% and one million additional jobs by 2030, saying the focus should shift from stabilising the economy to expanding capacity.",
+          "source": "SAnews",
+          "url": "https://www.sanews.gov.za/south-africa/president-ramaphosa-calls-economic-growth-above-3-one-million-jobs-2030",
+          "tag": "Economy"
+        },
+        {
+          "title": "Deadline passes for Ramaphosa, Cele to answer ad hoc committee",
+          "summary": "Parliament's ad hoc committee on political interference in the justice system set Tuesday as the final deadline for outstanding witness responses to its draft report. The Presidency had sought until Friday; a consolidated report is due Thursday.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/politics/2026-12-01-ramaphosa-cele-must-respond-today-to-mps-ad-hoc-report/",
+          "tag": "Parliament"
+        },
+        {
+          "title": "Ex-JMPD top officer denies aiding copper syndicates at Madlanga",
+          "summary": "Retired JMPD superintendent Phineas Manyama rejected claims he arranged police escorts for copper-laden trucks and interfered in drug operations. The commission is in recess until 8 December.",
+          "source": "Daily Maverick",
+          "url": "https://dailymaverick.co.za/article/2026-11-30-former-top-jmpd-officer-denies-helping-joburgs-copper-thieves",
+          "tag": "Courts"
+        },
+        {
+          "title": "Durban TVET students finally receive NSFAS allowances",
+          "summary": "After protests, TVET students in Durban say delayed final allowances began arriving at the weekend once a revised budget was approved. NSFAS says outstanding accommodation payments will reach providers by 4 December.",
+          "source": "GroundUp",
+          "url": "https://groundup.org.za/article/durban-tvet-students-finally-get-paid/",
+          "tag": "KZN"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World",
+      "items": [
+        {
+          "title": "Russian daytime strikes kill four in Kyiv",
+          "summary": "Russian attacks killed four people in Kyiv and wounded at least 20, with Dnipro bridges briefly closed during the alert. Strikes also hit Zaporizhzhia and Izyum as Zelenskyy discussed security guarantees with NATO's top commander.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv",
+          "tag": "Ukraine"
+        },
+        {
+          "title": "Spain's right wins election as Sánchez concedes",
+          "summary": "The conservative Popular Party and far-right Vox won a combined majority in Sunday's snap election. PP leader Alberto Núñez Feijóo is expected to become prime minister if a coalition deal is reached.",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
+          "tag": "Europe"
+        },
+        {
+          "title": "US destroys Iranian mine-laying drone boat in Hormuz",
+          "summary": "US Central Command said it destroyed an IRGC unmanned vessel before it could lay mines, with shipping lanes still clear. In Israel, Netanyahu's unity talks with Gadi Eisenkot ended without a deal.",
+          "source": "Gulf News",
+          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596",
+          "tag": "Middle East"
+        },
+        {
+          "title": "Pentagon reports six killed in latest Caribbean boat strike",
+          "summary": "US Southern Command said a strike killed six alleged drug traffickers, offering no evidence of drugs. Separately, reports say the US has studied strike plans on Cuba as the WHO urges an end to the fuel blockade.",
+          "source": "Democracy Now!",
+          "url": "https://www.democracynow.org/2026/12/1/headlines",
+          "tag": "Americas"
+        },
+        {
+          "title": "UNAIDS warns funding cuts threaten HIV progress",
+          "summary": "Marking World AIDS Day, UNAIDS said international HIV funding for low- and middle-income countries fell by over $1 billion in 2025, with nearly half a million fewer people receiving PrEP.",
+          "source": "Democracy Now!",
+          "url": "https://www.democracynow.org/2026/12/1/headlines",
+          "tag": "Health"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "label": "Business & Markets",
+      "items": [
+        {
+          "title": "S&P lifts SA's local-currency rating back to investment grade",
+          "summary": "S&P raised the foreign-currency rating to BB+ and the local-currency rating to BBB-, outlook stable, citing primary surpluses and reform progress. Treasury says it lowers borrowing costs.",
+          "source": "SAnews",
+          "url": "https://www.sanews.gov.za/south-africa/sp-upgrades-south-africa-moving-country-closer-investment-grade",
+          "tag": "Ratings"
+        },
+        {
+          "title": "Rand firms on upgrade but US rate fears linger",
+          "summary": "The rand gained about 2% after the S&P move, reaching around R17.37 to the dollar on Monday, though possible further US rate hikes weigh on the outlook. The SARB held the repo rate at 7.25%.",
+          "source": "IOL",
+          "url": "https://iol.co.za/business/economy/2026-11-30-rand-gets-a-boost-from-south-africas-credit-rating-upgrade-but-us-rate-fears-linger/",
+          "tag": "Rand"
+        },
+        {
+          "title": "Eskom profit rises despite 9% fall in sales",
+          "summary": "Eskom's interim results to September show sales volumes down 9% year on year while profit rose 4.8% to about R24.8 billion, renewing debate about customers leaving the grid.",
+          "source": "BusinessTech",
+          "url": "https://businesstech.co.za/news/5-things/886941/war-brewing-over-plan-to-come-after-homeowners-for-more-money-and-south-africans-cutting-off-eskom",
+          "tag": "Eskom"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "items": [
+        {
+          "title": "Proteas crush Bangladesh in first ODI in East London",
+          "summary": "South Africa chased 246 with 79 balls to spare for a six-wicket win, led by Quinton de Kock's 70 and Tony de Zorzi's unbeaten 65. Duan Jansen took four wickets. The second ODI is in Gqeberha on Friday.",
+          "source": "The Herald",
+          "url": "https://theherald.co.za/sport/cricket/2026-12-01-proteas-bully-bangladesh-in-buffalo-city/",
+          "tag": "Cricket"
+        },
+        {
+          "title": "Sharks host Stormers at Kings Park on Saturday",
+          "summary": "The Sharks face the Stormers in a URC coastal derby, with Springboks including Ox Nché, Thomas du Toit and Ethan Hooker back from Test duty but their game time still being finalised.",
+          "source": "SA Rugby Magazine",
+          "url": "https://www.sarugbymag.co.za/sharks-coy-boks-derby-duty/",
+          "tag": "Rugby"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech & Science",
+      "items": [
+        {
+          "title": "Anthropic AI finds theoretical weakness in post-quantum cryptography",
+          "summary": "Unreleased Claude models helped produce papers on lattice cryptography behind the ML-KEM and ML-DSA standards. Anthropic and outside experts say there is no practical threat today. Separately, it delayed its next model's pretraining by six weeks.",
+          "source": "Fortune",
+          "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/",
+          "tag": "AI"
+        }
+      ]
+    }
+  ]
+}
