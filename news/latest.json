@@ -1,40 +1,33 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T05:15:15+02:00",
-  "lead": "Petrol drops by a record R3.52 a litre from today, while Durban faces new water restrictions and Ramaphosa sets a target of one million extra jobs by 2030 on the back of S&P's credit upgrade.",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T05:14:53+02:00",
+  "lead": "Motorists are enjoying the year's biggest petrol cut as KwaZulu-Natal braces for severe storms today, while new eThekwini mayor Mxolisi Phakathi opens with a raid on a hijacked Point building. Abroad, tributes pour in for Warren Buffett, who has died at 96.",
   "ticker": [
     {
       "label": "USD/ZAR",
-      "value": "17.31"
+      "value": "17.44",
+      "change": "+0.1%"
     },
     {
-      "label": "EUR/ZAR",
-      "value": "18.85"
-    },
-    {
-      "label": "GBP/ZAR",
-      "value": "22.59"
-    },
-    {
-      "label": "JSE Top 40 (Mon)",
-      "value": "+0.2%"
-    },
-    {
-      "label": "Gold",
-      "value": "$3,637.79"
-    },
-    {
-      "label": "Oil",
-      "value": "$91.95"
-    },
-    {
-      "label": "R2035 yield",
-      "value": "8.575%",
-      "change": "-4bp"
-    },
-    {
-      "label": "Petrol (93/95)",
+      "label": "Petrol 93/95",
       "value": "-R3.52/l"
+    },
+    {
+      "label": "Diesel 0.05%",
+      "value": "-R0.48/l"
+    },
+    {
+      "label": "SA 2035 bond",
+      "value": "8.635%",
+      "change": "+2.5bp"
+    },
+    {
+      "label": "JSE Top-40 (1 Dec)",
+      "value": "+1.0%"
+    },
+    {
+      "label": "SA GDP Q3",
+      "value": "+0.4% q/q"
     }
   ],
   "sections": [
@@ -43,53 +36,53 @@
       "label": "South Africa",
       "items": [
         {
-          "title": "Petrol falls by a record R3.52 a litre from today",
-          "summary": "Both petrol grades drop R3.52 a litre from Wednesday, with diesel down 48c to 94c and paraffin down about R3.26. Lower global oil prices drove the cut, partly offset by a weaker rand. Next adjustment is 6 January.",
-          "source": "The National",
-          "url": "https://thenational.co.za/news/2026-12-01-petrol-prices-plunge-by-r3-52-a-litre-offering-festive-season-relief-to-households-and-businesses/",
+          "title": "Petrol drops R3.52 a litre in biggest cut of the year",
+          "summary": "Both petrol grades fell by R3.52 a litre from Wednesday, while diesel dropped by 48c to 94c as part of the temporary fuel levy relief is clawed back. Lower global oil prices drove the cut.",
+          "source": "Stuff",
+          "url": "https://stuff.co.za/2026/12/01/december-fuel-prices-massive-r3-l-petrol-price-cut/",
           "tag": "Fuel"
         },
         {
-          "title": "eThekwini imposes water restrictions, must cut use by 12%",
-          "summary": "Durban joins Cape Town, Johannesburg and Tshwane in restricting water: no daytime garden watering, no hosepipe car washing or pool filling. A national directive requires a 12% cut in consumption by June 2027, with fines up to R300,000.",
-          "source": "The National",
-          "url": "https://thenational.co.za/news/2026-12-01-ethekwini-is-latest-metro-to-impose-water-restrictions-sa-rescue-plan-faces-scrutiny/",
+          "title": "Severe storms and flooding risk for most of KZN today",
+          "summary": "The Weather Service has a yellow level 2 warning for most of the province except the far south on Thursday, with heavy rain, hail, damaging winds and possible flooding of roads, bridges and informal settlements.",
+          "source": "The Witness",
+          "url": "https://witness.co.za/news/2026/12/02/severe-storms-flooding-and-damaging-winds-set-to-batter-kzn/",
           "tag": "KZN"
         },
         {
-          "title": "Southern Aqueduct nearly done, but mayor says crisis will persist",
-          "summary": "On an oversight visit, eThekwini mayor Mxolisi Phakathi said the Southern Aqueduct is about 95% complete but will not end the city's water problems on its own, calling for a wider plan on leaks and restrictions.",
-          "source": "Daily News",
-          "url": "https://dailynews.co.za/news/2026-12-01-watch-southern-aqueduct-95-complete-but-ethekwini-water-crisis-persists/",
-          "tag": "KZN"
-        },
-        {
-          "title": "Ramaphosa targets 3% growth and a million extra jobs by 2030",
-          "summary": "At a pre-Davos business breakfast in Sandton, the president set goals of sustained growth above 3% and one million additional jobs by 2030, saying the focus should shift from stabilising the economy to expanding capacity.",
-          "source": "SAnews",
-          "url": "https://www.sanews.gov.za/south-africa/president-ramaphosa-calls-economic-growth-above-3-one-million-jobs-2030",
-          "tag": "Economy"
-        },
-        {
-          "title": "Deadline passes for Ramaphosa, Cele to answer ad hoc committee",
-          "summary": "Parliament's ad hoc committee on political interference in the justice system set Tuesday as the final deadline for outstanding witness responses to its draft report. The Presidency had sought until Friday; a consolidated report is due Thursday.",
+          "title": "New Durban mayor leads raid on hijacked Point flats",
+          "summary": "Mxolisi Phakathi led an early-morning operation at a hijacked building in the Point, where 52 people without valid documents were arrested and illegal connections cut. He promised more unannounced raids citywide.",
           "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/politics/2026-12-01-ramaphosa-cele-must-respond-today-to-mps-ad-hoc-report/",
-          "tag": "Parliament"
+          "url": "https://www.timeslive.co.za/politics/2026-12-02-watch-durban-mayor-targets-hijacked-flats-in-early-morning-raid/",
+          "tag": "KZN"
         },
         {
-          "title": "Ex-JMPD top officer denies aiding copper syndicates at Madlanga",
-          "summary": "Retired JMPD superintendent Phineas Manyama rejected claims he arranged police escorts for copper-laden trucks and interfered in drug operations. The commission is in recess until 8 December.",
+          "title": "Phala Phala burglary mastermind jailed for 10 years",
+          "summary": "The Modimolle Magistrate's Court sentenced Imanuwela David to an effective 10 years over the theft of $580,000 from President Ramaphosa's farm. A former farm cleaner got five years; the stolen cash has not been recovered.",
           "source": "Daily Maverick",
-          "url": "https://dailymaverick.co.za/article/2026-11-30-former-top-jmpd-officer-denies-helping-joburgs-copper-thieves",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-01-disrespect-to-the-first-citizen-phala-phala-burglary-mastermind-jailed-for-10-years/",
           "tag": "Courts"
         },
         {
-          "title": "Durban TVET students finally receive NSFAS allowances",
-          "summary": "After protests, TVET students in Durban say delayed final allowances began arriving at the weekend once a revised budget was approved. NSFAS says outstanding accommodation payments will reach providers by 4 December.",
-          "source": "GroundUp",
-          "url": "https://groundup.org.za/article/durban-tvet-students-finally-get-paid/",
-          "tag": "KZN"
+          "title": "Rights commission takes government to court over child grant",
+          "summary": "The SAHRC wants the Pretoria High Court to review the decision to keep the R580 child support grant below the R855 food poverty line, without asking the court to set a specific amount. No hearing date is set.",
+          "source": "Daily Maverick",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-01-sahrc-heads-to-court-because-child-support-grant-still-below-food-poverty-line/",
+          "tag": "Social"
+        },
+        {
+          "title": "Hotter, drier summer expected as very strong El Niño peaks",
+          "summary": "The Weather Service expects above-normal temperatures and below-normal rain over much of the country through February, with the west most at risk. Intense thunderstorms remain possible in the east.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-02-weather-service-warns-of-above-normal-temps-through-to-early-2027/",
+          "tag": "Weather"
+        },
+        {
+          "title": "Senzo Meyiwa murder trial resumes in Pretoria",
+          "summary": "The long-running trial of the men accused of killing the Bafana Bafana goalkeeper in a 2014 home invasion continued in the Pretoria High Court on Wednesday.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-02-watch-live-senzo-meyiwa-murder-trial-continues/",
+          "tag": "Courts"
         }
       ]
     },
@@ -98,39 +91,46 @@
       "label": "World",
       "items": [
         {
-          "title": "Russian daytime strikes kill four in Kyiv",
-          "summary": "Russian attacks killed four people in Kyiv and wounded at least 20, with Dnipro bridges briefly closed during the alert. Strikes also hit Zaporizhzhia and Izyum as Zelenskyy discussed security guarantees with NATO's top commander.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv",
-          "tag": "Ukraine"
+          "title": "Warren Buffett dies at 96",
+          "summary": "The investor who built Berkshire Hathaway died on Tuesday. Greg Abel became CEO at the start of 2026 and son Howard took the chair in September; most of Buffett's estimated $160bn fortune goes to a charitable trust.",
+          "source": "Fortune",
+          "url": "https://fortune.com/2026/12/01/warren-buffett-dead-obituary/",
+          "tag": "US"
         },
         {
-          "title": "Spain's right wins election as Sánchez concedes",
-          "summary": "The conservative Popular Party and far-right Vox won a combined majority in Sunday's snap election. PP leader Alberto Núñez Feijóo is expected to become prime minister if a coalition deal is reached.",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
+          "title": "Rubio warns NATO the Ukraine war could spread",
+          "summary": "At a NATO ministers' meeting in Brussels, the US secretary of state warned of spillover risks as allies split over shooting down Russian missiles above Ukraine. A strike on a Kharkiv bus station killed six during the talks.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats",
           "tag": "Europe"
         },
         {
-          "title": "US destroys Iranian mine-laying drone boat in Hormuz",
-          "summary": "US Central Command said it destroyed an IRGC unmanned vessel before it could lay mines, with shipping lanes still clear. In Israel, Netanyahu's unity talks with Gadi Eisenkot ended without a deal.",
-          "source": "Gulf News",
-          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596",
+          "title": "UK envoy's Kyiv residence hit by drone fragments",
+          "summary": "Britain summoned Russia's charge d'affaires after debris from a Russian attack damaged the ambassador's residence in Kyiv on Tuesday. All staff were unharmed and damage was described as minimal.",
+          "source": "ITV News",
+          "url": "https://www.itv.com/news/2026-12-01/uk-ambassadors-residence-hit-by-shrapnel-from-russian-attack-in-ukraine-pm",
+          "tag": "Ukraine"
+        },
+        {
+          "title": "UN chief race stays deadlocked as Espinosa withdraws",
+          "summary": "Ecuador's candidate quit after a tenth Security Council straw poll. Costa Rica's Rebeca Grynspan still faces two permanent-member objections and the UAE's Lana Nusseibeh is gaining, with Guterres leaving at year-end.",
+          "source": "Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/12/ecuadors-espinosa-quits-un-chief-race-nusseibeh-gains-ground",
+          "tag": "UN"
+        },
+        {
+          "title": "US blockade squeezes ordinary Iranians",
+          "summary": "With a US maritime blockade in place since July and sanctions widening, the rial has passed 3 million to the dollar, urban inflation is near 86% and Tehran has returned to scheduled power cuts.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/common-iranians-bear-the-brunt-of-us-siege",
           "tag": "Middle East"
         },
         {
-          "title": "Pentagon reports six killed in latest Caribbean boat strike",
-          "summary": "US Southern Command said a strike killed six alleged drug traffickers, offering no evidence of drugs. Separately, reports say the US has studied strike plans on Cuba as the WHO urges an end to the fuel blockade.",
-          "source": "Democracy Now!",
-          "url": "https://www.democracynow.org/2026/12/1/headlines",
-          "tag": "Americas"
-        },
-        {
-          "title": "UNAIDS warns funding cuts threaten HIV progress",
-          "summary": "Marking World AIDS Day, UNAIDS said international HIV funding for low- and middle-income countries fell by over $1 billion in 2025, with nearly half a million fewer people receiving PrEP.",
-          "source": "Democracy Now!",
-          "url": "https://www.democracynow.org/2026/12/1/headlines",
-          "tag": "Health"
+          "title": "DRC cobalt miners fear hardship under export suspension",
+          "summary": "Congo, which mines over 70% of the world's cobalt, has replaced its quota system with an export suspension, and a state-backed monopoly buyer is now the only legal outlet for artisanal miners, some reporting late payments.",
+          "source": "TimesLIVE / Reuters",
+          "url": "https://www.timeslive.co.za/news/africa/2026-12-02-drc-artisanal-cobalt-miners-fear-deeper-hardship-as-export-ban-takes-effect/",
+          "tag": "Africa"
         }
       ]
     },
@@ -139,25 +139,32 @@
       "label": "Business & Markets",
       "items": [
         {
-          "title": "S&P lifts SA's local-currency rating back to investment grade",
-          "summary": "S&P raised the foreign-currency rating to BB+ and the local-currency rating to BBB-, outlook stable, citing primary surpluses and reform progress. Treasury says it lowers borrowing costs.",
-          "source": "SAnews",
-          "url": "https://www.sanews.gov.za/south-africa/sp-upgrades-south-africa-moving-country-closer-investment-grade",
-          "tag": "Ratings"
+          "title": "SA economy dodges recession with 0.4% third-quarter growth",
+          "summary": "GDP grew 0.4% in the third quarter after a 0.1% contraction, led by finance, trade and agriculture, while mining shrank 5.9%. Household spending rose 0.8%.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/business/gdp-grows-in-the-third-quarter-after-a-decline-will-sa-see-change/",
+          "tag": "Economy"
         },
         {
-          "title": "Rand firms on upgrade but US rate fears linger",
-          "summary": "The rand gained about 2% after the S&P move, reaching around R17.37 to the dollar on Monday, though possible further US rate hikes weigh on the outlook. The SARB held the repo rate at 7.25%.",
-          "source": "IOL",
-          "url": "https://iol.co.za/business/economy/2026-11-30-rand-gets-a-boost-from-south-africas-credit-rating-upgrade-but-us-rate-fears-linger/",
+          "title": "IDC moves to take ArcelorMittal SA private at R1.80 a share",
+          "summary": "The state's Industrial Development Corporation made a firm offer to buy out and delist the struggling steelmaker, with a path to a 78% stake and loans converted to equity. Amsa shares jumped 12% on the news.",
+          "source": "The National",
+          "url": "https://thenational.co.za/news/2026-12-01-idc-to-take-arcelormittal-sa-private-in-r1-80-a-share-rescue/",
+          "tag": "Steel"
+        },
+        {
+          "title": "Rand slips as oil rebounds on Hormuz shipping attacks",
+          "summary": "The rand eased to about R17.44 per dollar on Wednesday morning as oil prices climbed after attacks on shipping in the Strait of Hormuz, while the 2035 bond yield rose to 8.635%.",
+          "source": "CNBC Africa",
+          "url": "https://www.cnbcafrica.com/2026/south-african-rand-slips-as-oil-rebounds-and-gold-softens",
           "tag": "Rand"
         },
         {
-          "title": "Eskom profit rises despite 9% fall in sales",
-          "summary": "Eskom's interim results to September show sales volumes down 9% year on year while profit rose 4.8% to about R24.8 billion, renewing debate about customers leaving the grid.",
-          "source": "BusinessTech",
-          "url": "https://businesstech.co.za/news/5-things/886941/war-brewing-over-plan-to-come-after-homeowners-for-more-money-and-south-africans-cutting-off-eskom",
-          "tag": "Eskom"
+          "title": "Eskom coal contracts could lock in costs past plant closures",
+          "summary": "Contracts released by Open Secrets show coal purchase obligations at Arnot running to about 2031, beyond its planned 2030 shutdown, and Eskom taking on mine rehabilitation costs at Kriel.",
+          "source": "Daily Maverick",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-02-behind-eskoms-coal-contracts-lie-costly-commitments-that-could-undermine-the-energy-transition/",
+          "tag": "Energy"
         }
       ]
     },
@@ -166,18 +173,25 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Proteas crush Bangladesh in first ODI in East London",
-          "summary": "South Africa chased 246 with 79 balls to spare for a six-wicket win, led by Quinton de Kock's 70 and Tony de Zorzi's unbeaten 65. Duan Jansen took four wickets. The second ODI is in Gqeberha on Friday.",
-          "source": "The Herald",
-          "url": "https://theherald.co.za/sport/cricket/2026-12-01-proteas-bully-bangladesh-in-buffalo-city/",
+          "title": "Proteas cruise past Bangladesh in first ODI",
+          "summary": "South Africa chased 246 with more than 13 overs left to win by six wickets, after Duan Jansen took 4/45 and Quinton de Kock hit 70 off 48. The second ODI is in Gqeberha on Friday.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/sport/cricket/proteas-victory-bangladesh-lead-odi-series/",
           "tag": "Cricket"
         },
         {
-          "title": "Sharks host Stormers at Kings Park on Saturday",
-          "summary": "The Sharks face the Stormers in a URC coastal derby, with Springboks including Ox Nché, Thomas du Toit and Ethan Hooker back from Test duty but their game time still being finalised.",
-          "source": "SA Rugby Magazine",
-          "url": "https://www.sarugbymag.co.za/sharks-coy-boks-derby-duty/",
+          "title": "Six Springboks in World Rugby's 2026 Dream Team",
+          "summary": "Malcolm Marx, Ox Nche, Wilco Louw, Ruan Nortje, Pieter-Steph du Toit and Jesse Kriel were named, with Louw and Nortje picked for the first time.",
+          "source": "SABC Sport",
+          "url": "https://www.sabcsport.com/rugby/news/six-springboks-recognised-in-world-rugby-s-2026-dream-team",
           "tag": "Rugby"
+        },
+        {
+          "title": "Newcastle beat Man United as Chelsea snatch late win",
+          "summary": "In Wednesday's Premier League round, Newcastle won 2-1 against Manchester United, Chelsea came from behind to beat Palace 2-1 in stoppage time, Man City beat Leeds 2-0 and Arsenal drew 1-1 at Brentford.",
+          "source": "101 Great Goals",
+          "url": "https://www.101greatgoals.com/football/premier-league/premier-league-round-up-chelsea-stun-crystal-palace-aston-villa-beat-everton/",
+          "tag": "Football"
         }
       ]
     },
@@ -186,10 +200,10 @@
       "label": "Tech & Science",
       "items": [
         {
-          "title": "Anthropic AI finds theoretical weakness in post-quantum cryptography",
-          "summary": "Unreleased Claude models helped produce papers on lattice cryptography behind the ML-KEM and ML-DSA standards. Anthropic and outside experts say there is no practical threat today. Separately, it delayed its next model's pretraining by six weeks.",
-          "source": "Fortune",
-          "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/",
+          "title": "Nvidia's Jensen Huang questioned for 11 hours in Congress",
+          "summary": "Two House committees questioned the Nvidia CEO behind closed doors about his ties to a former Megaspeed executive suspected of spying for China. He denied sharing sensitive information; lawmakers called his answers evasive.",
+          "source": "TIME",
+          "url": "https://time.com/article/2026/12/01/jensen-huang-spy-chinese-testimony-congress/",
           "tag": "AI"
         }
       ]
