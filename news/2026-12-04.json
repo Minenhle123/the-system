@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T05:14:41+02:00",
+  "lead": "The unity government is under fresh strain as Ramaphosa says the coalition's future now rests with the DA, while severe thunderstorms are forecast for KwaZulu-Natal and Gauteng today.",
+  "ticker": [
+    {
+      "label": "USD/ZAR",
+      "value": "17.37"
+    },
+    {
+      "label": "JSE Top 40",
+      "value": "+0.2%",
+      "change": "+0.2%"
+    },
+    {
+      "label": "SA 2035 bond",
+      "value": "8.625%",
+      "change": "-1.5bp"
+    },
+    {
+      "label": "SA PMI (Nov)",
+      "value": "48.8",
+      "change": "-0.2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sa",
+      "label": "South Africa",
+      "items": [
+        {
+          "title": "Ramaphosa says coalition's future is up to the DA",
+          "summary": "The president said he is waiting for the DA to decide whether it stays in the unity government, after its leader warned the coalition was drifting. A DA exit would likely topple the government and could unsettle markets.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/politics/2026-12-03-ball-in-das-court-on-future-of-coalition-says-ramaphosa/",
+          "tag": "Politics"
+        },
+        {
+          "title": "DA leader sees early-election motion as near certain",
+          "summary": "Geordin Hill-Lewis expects a section 50 motion to dissolve the National Assembly in June 2027, though it needs 201 votes. He will consult voters over Christmas before deciding on the DA's place in the GNU.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/politics/2026-12-02-hill-lewis-says-near-certainty-of-section-50-motion-against-ramaphosa/",
+          "tag": "Politics"
+        },
+        {
+          "title": "Severe thunderstorms forecast for KZN and Gauteng today",
+          "summary": "The weather service has warned of severe storms over KwaZulu-Natal and Gauteng, damaging winds and waves along the coast, and high fire danger in the central interior on Friday.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/news/in-case-you-missed-it-3-december-2026/",
+          "tag": "KZN"
+        },
+        {
+          "title": "eThekwini profiles 371 people in hijacked Durban building",
+          "summary": "Mayor Mxolisi Phakathi led a city, metro police and services operation at a Lances Road property. The municipality has applied for an eviction order while crews cleared refuse and fixed broken sewers.",
+          "source": "Daily News",
+          "url": "https://dailynews.co.za/news/2026-12-03-ethekwini-profiles-371-occupants-at-hijacked-durban-building/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Durban under water restrictions as city battles losses",
+          "summary": "National government has ordered eThekwini to cut consumption by at least 12% over seven months. Mayor Phakathi says a bulk pipeline due by February 2027 will barely dent the city's 55% water losses.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/water-restrictions-take-effect-in-johannesburg-and-durban-amid-scarcity-crisis",
+          "tag": "KZN"
+        },
+        {
+          "title": "Three jailed for 25 years over Umlazi councillor attack",
+          "summary": "The Chatsworth Regional Court sentenced three men for the 2023 shooting that killed an ANC councillor and wounded an IFP councillor. Police linked the attack to a family feud; a fourth accused returns to court in January.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/news/south-africa/courts/trio-jailed-25-years-anc-councillors-murder-ifp-councillor-shooting/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Acting police chief was paid R113,000 a month extra",
+          "summary": "Police minister Firoz Cachalia told Parliament Lt-Gen Puleng Dimpane received a monthly head-of-department allowance while acting during Fannie Masemola's six-month suspension, which ended in October.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-03-minister-reveals-allowance-paid-to-acting-police-commissioner-pule-dimpane/",
+          "tag": "Police"
+        },
+        {
+          "title": "DA takes Emfuleni as new councils settle in",
+          "summary": "Kingsol Chabalala was elected Emfuleni mayor, ending more than 20 years of ANC control, while Ace Magashule became council speaker in Free State's Ngwathe and Johannesburg's new coalition is already feuding over posts.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/news/in-case-you-missed-it-3-december-2026/",
+          "tag": "Councils"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World",
+      "items": [
+        {
+          "title": "Russian strikes kill at least nine across Ukraine",
+          "summary": "Drone and missile attacks hit Kyiv, where four died near a shopping mall, and Zaporizhzhia, where five were killed. Germany said it would summon Russia's ambassador after its Kyiv embassy was damaged a day earlier.",
+          "source": "PiQ / Al Jazeera",
+          "url": "https://piqmarkets.com/story/russian-strikes-kill-at-least-nine-across-ukraine-on-december-3",
+          "tag": "Ukraine"
+        },
+        {
+          "title": "Iran says it downed a drone near the Strait of Hormuz",
+          "summary": "Iran's army reported shooting down a reconnaissance drone over the Gulf as President Trump touted the US naval blockade. Trump also denied reports he wants to replace Defence Secretary Pete Hegseth.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked",
+          "tag": "Iran"
+        },
+        {
+          "title": "US shutdown looms as Iran war funding row drags on",
+          "summary": "Federal funding runs out on 11 December, and Democrats want to block money for offensive operations against Iran without congressional approval. None of the 12 annual spending bills has become law.",
+          "source": "IBTimes UK",
+          "url": "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057",
+          "tag": "US"
+        },
+        {
+          "title": "Congress sends tougher Epstein files bill to Trump",
+          "summary": "The Senate passed a bill letting victims and state attorneys general sue to force release of Epstein records, a day after the House approved it 419-4. The Justice Department calls it flawed.",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in",
+          "tag": "US"
+        },
+        {
+          "title": "DRC Ebola toll passes 6,000 as vaccine trial begins",
+          "summary": "Congo has recorded over 12,000 cases and about 6,000 deaths. First doses of a Bundibugyo-strain vaccine were given in Ituri, with early trial results expected in January.",
+          "source": "The Rio Times",
+          "url": "https://www.riotimesonline.com/africa-intelligence-brief-thursday-december-3-2026/",
+          "tag": "Africa"
+        },
+        {
+          "title": "Dozens killed in attacks in Nigeria's Niger State",
+          "summary": "More than 52 people died in two days of coordinated attacks on communities in Borgu, according to an intelligence report, following a cycle of reprisal violence since late November. Police are verifying.",
+          "source": "The Rio Times",
+          "url": "https://www.riotimesonline.com/africa-intelligence-brief-thursday-december-3-2026/",
+          "tag": "Africa"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "label": "Business & Markets",
+      "items": [
+        {
+          "title": "SA's current account deficit all but disappears",
+          "summary": "Reserve Bank data show the third-quarter deficit shrank to R1.5bn from R217.2bn as the trade surplus widened to R247.2bn, leaving the shortfall at virtually zero as a share of GDP.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/sas-current-account-deficit-narrows-sharply-to-r15bn-in-q3-as-trade-surplus-widens",
+          "tag": "Economy"
+        },
+        {
+          "title": "Rand steady near R17.37 as private sector contracts",
+          "summary": "The rand held little changed against the dollar on Thursday while the Top-40 index edged up 0.2%. The whole-economy PMI slipped to 48.8 in November, signalling continued contraction.",
+          "source": "CNBC Africa",
+          "url": "https://www.cnbcafrica.com/2026/south-african-rand-steady-as-investors-weigh-mixed-economic-signals",
+          "tag": "Rand"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "items": [
+        {
+          "title": "Proteas eye series win in second ODI in Gqeberha today",
+          "summary": "South Africa lead Bangladesh 1-0 heading into the second ODI at St George's Park, after chasing down 246 with more than 13 overs to spare in the opener.",
+          "source": "Cricket Addictor",
+          "url": "https://cricketaddictor.com/cricket-news/sa-vs-ban-playing-11-today-live-streaming-pitch-weather-bangladesh-tour-of-south-africa-2026-2nd-odi-466711/",
+          "tag": "Cricket"
+        },
+        {
+          "title": "Arsenal held as City and Liverpool close the gap",
+          "summary": "Brentford's late equaliser earned a 1-1 draw with the leaders, cutting Arsenal's lead to four points after Manchester City beat Leeds 2-0 and Liverpool edged Sunderland 2-1 in stoppage time.",
+          "source": "Xinhua",
+          "url": "https://english.news.cn/20261203/7a1cd11ec7eb434f869d6960128cf12c/c.html",
+          "tag": "Football"
+        },
+        {
+          "title": "Sundowns top the log with AmaZulu in third",
+          "summary": "Iqraam Rayners' hat-trick in a 5-1 win at Kruger United put Sundowns a point clear of Pirates, who have a game in hand. Durban's AmaZulu sit third, while Chiefs lost 1-0 to Chippa.",
+          "source": "Afrik-Foot",
+          "url": "https://www.afrik-foot.com/en-za/psl-title-race-sundowns-top-pirates-game-in-hand",
+          "tag": "Football"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech & Science",
+      "items": [
+        {
+          "title": "WEF sees net 89 million new jobs by 2032 despite AI",
+          "summary": "A World Economic Forum employer survey projects 217 million jobs created and 128 million lost, with AI's net effect roughly neutral. Farm, construction and nursing roles grow most; cashiers decline most.",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/03/world-economic-forum-projects-89-million-more-jobs-by-2032-despite-ai-disruption",
+          "tag": "AI"
+        },
+        {
+          "title": "AI tools gain ground in heart and lung screening",
+          "summary": "England's NHS approved an Oxford-built AI that gauges heart-attack risk from CT scans, while a large trial found AI-assisted X-ray reading flagged lung nodules radiologists had missed.",
+          "source": "The Neuron",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/",
+          "tag": "Health"
+        }
+      ]
+    }
+  ]
+}
