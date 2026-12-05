@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T05:14:43+02:00",
+  "lead": "Ramaphosa has widened the SIU's Home Affairs corruption probe to cover asylum and transit visas, as gale-force winds lashed Durban and the ANC-DA rift over the GNU deepens.",
+  "ticker": [
+    {
+      "label": "USD/ZAR",
+      "value": "17.44"
+    },
+    {
+      "label": "GBP/ZAR",
+      "value": "22.60"
+    },
+    {
+      "label": "EUR/ZAR",
+      "value": "18.86"
+    },
+    {
+      "label": "JSE Top 40 (Thu)",
+      "value": "+0.2%"
+    },
+    {
+      "label": "Gold ($/oz)",
+      "value": "3,673.85"
+    },
+    {
+      "label": "Oil ($/bbl)",
+      "value": "92.03"
+    },
+    {
+      "label": "95 petrol coastal",
+      "value": "R25.85",
+      "change": "-R3.52"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sa",
+      "label": "South Africa",
+      "items": [
+        {
+          "title": "SIU Home Affairs probe widened to asylum seeker and transit visas",
+          "summary": "A new presidential proclamation extends the SIU's investigation to asylum and transit visas, covering the period from October 2004 to 4 December 2026. The unit says it has identified a network of religious figures allegedly using fraudulent sponsorships.",
+          "source": "eNCA",
+          "url": "https://www.enca.com/news-top-stories/pastors-prophets-and-visa-fraud-siu-expands-home-affairs-investigation",
+          "tag": "Corruption"
+        },
+        {
+          "title": "Gale-force winds batter Durban and the KZN coast",
+          "summary": "Weather service warnings for damaging winds and severe storms were in place on Friday, with reports of fallen trees blocking roads including the M4, and roof sheeting torn off in parts of Durban and the North Coast.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/news/south-africa/weather/kzn-blown-away-as-gale-force-winds-wreak-havoc/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Ramaphosa tells DA the 'ball is in their court' on GNU future",
+          "summary": "The president responded to DA leader Geordin Hill-Lewis's warning that the party may reassess its place in the unity government after being shut out of mayoral coalitions in Johannesburg, Tshwane and Ekurhuleni.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/politics/2026-12-03-ramaphosa-hits-back-at-da-over-threat-to-reconsider-gnu-participation/",
+          "tag": "Politics"
+        },
+        {
+          "title": "SADTU steps up pickets at KZN matric marking centres",
+          "summary": "The teachers' union picketed at several marking venues, including in Umlazi, over complaints about water and food for markers, and says action will escalate until the provincial education department responds.",
+          "source": "Daily News",
+          "url": "https://dailynews.co.za/news/2026-12-04-sadtu-raises-concerns-over-conditions-at-kwazulu-natal-matric-marking-centres/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Cachalia to brief Madlanga Commission on police reset on 15 December",
+          "summary": "Speaking in Durban, the acting police minister said he will report on SAPS reform progress, noted the Hawks are running at about half the capacity they need, and confirmed he has recommended Nhlanhla Mkhwanazi to head the unit.",
+          "source": "The Mercury",
+          "url": "https://themercury.co.za/news/2026-12-04-cachalia-to-testify-on-saps-reset-and-reform-plans-at-madlanga-commission/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Six municipalities still without councils after November elections",
+          "summary": "Cooperative Governance Minister Velenkosini Hlabisa wants provinces to break the deadlocks, including in Emfuleni and Lesedi, and says dissolving councils under Section 139 should be a last resort.",
+          "source": "eNCA",
+          "url": "https://www.enca.com/news-top-stories-videos/six-municipalities-still-without-elected-leadership",
+          "tag": "Local government"
+        },
+        {
+          "title": "Record petrol cut eases festive travel costs",
+          "summary": "Petrol fell by R3.52 a litre this week, taking 95 octane at the coast to R25.85. Diesel dropped by between 48c and 94c depending on grade.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/motoring/2026-12-01-its-official-this-is-how-much-less-youll-pay-for-petrol-and-diesel-in-december/",
+          "tag": "Fuel"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World",
+      "items": [
+        {
+          "title": "Hormuz tanker attacks keep Iran conflict on edge",
+          "summary": "Iran's Revolutionary Guard claimed another tanker struck a mine in the Strait of Hormuz, unconfirmed by independent agencies, while President Trump said a deal with Tehran may no longer be needed. Pakistan and Qatar continue mediation efforts.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+          "tag": "Middle East"
+        },
+        {
+          "title": "Report: Vance pushes back on new round of strikes on Iran",
+          "summary": "A New York Times report says Israel is pressing Washington for further major operations against Iran, with Trump still weighing options and Vice President Vance arguing against more fighting.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-04-2026/",
+          "tag": "Middle East"
+        },
+        {
+          "title": "US economy unexpectedly sheds 6,000 jobs in November",
+          "summary": "Payrolls slipped while unemployment edged down to 4.0% as participation fell. Earlier months were revised lower and annual wage growth slowed to 3%, the weakest since the pandemic.",
+          "source": "Zillow Research",
+          "url": "https://www.zillow.com/research/november-2026-jobs-report/",
+          "tag": "US"
+        },
+        {
+          "title": "UN chief urges Israel to ease Gaza aid limits as storms hit camps",
+          "summary": "Antonio Guterres called for aid barriers to be lifted as winter storms flooded tent camps, while Israeli officials blamed Hamas's refusal to disarm for stalled reconstruction.",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/04/un-chief-urges-israel-to-lift-aid-barriers-as-winter-storms-batter-gazas-tent-camps",
+          "tag": "Gaza"
+        },
+        {
+          "title": "Russian drone strikes central Kyiv",
+          "summary": "A drone hit a road in Kyiv's Shevchenkivskyi district on Friday evening, damaging a nearby building and injuring several people, according to city officials.",
+          "source": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-drone-hits-central-kyiv-casualties-reported/",
+          "tag": "Ukraine"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "label": "Business & Markets",
+      "items": [
+        {
+          "title": "Rand trades near R17.44 as factory activity weakens",
+          "summary": "The currency was little changed after its worst November in decades. The S&P Global PMI fell to 48.8, with output shrinking at its fastest pace this year, while Q3's current account deficit narrowed sharply.",
+          "source": "BusinessTech",
+          "url": "https://businesstech.co.za/news/5-things/887642/shoprite-checkers-in-hot-water-and-iconic-american-factory-to-shut-down-after-30-years-in-south-africa/",
+          "tag": "Rand"
+        },
+        {
+          "title": "Levi Strauss to close Cape Town plant after 30 years",
+          "summary": "The jeans maker plans to shut its Epping manufacturing and distribution site, putting about 400 jobs at risk. Separately, the Information Regulator issued Shoprite with an enforcement notice over a POPIA breach.",
+          "source": "BusinessTech",
+          "url": "https://businesstech.co.za/news/5-things/887642/shoprite-checkers-in-hot-water-and-iconic-american-factory-to-shut-down-after-30-years-in-south-africa/",
+          "tag": "Companies"
+        },
+        {
+          "title": "Business confidence slides again; water crisis costs 2.3% of GDP",
+          "summary": "The RMB/BER index dropped four points to 34 in Q4, with firms citing political uncertainty and Durban port delays. The World Bank estimates water and sanitation failures cost the economy about R185 billion last year.",
+          "source": "Daily Investor",
+          "url": "https://dailyinvestor.com/investing/168074/water-crisis-flushes-r185-billion-down-the-drain-and-coca-cola-deals-blow-to-its-biggest-rival/",
+          "tag": "Economy"
+        },
+        {
+          "title": "Oil holds above $90 on Gulf shipping attacks",
+          "summary": "Brent has risen every day this month on supply worries from attacks near Hormuz, though a bigger-than-expected rise in US crude stocks capped gains.",
+          "source": "Arab News",
+          "url": "https://www.arabnews.com/energy/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-3015025",
+          "tag": "Oil"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "items": [
+        {
+          "title": "Stubbs and Pretorius tons seal ODI series win over Bangladesh",
+          "summary": "Centuries from Tristan Stubbs (136) and Lhuan-dre Pretorius (124) powered the Proteas to 357/8 in Gqeberha, and a 123-run win gives them an unbeatable 2-0 lead.",
+          "source": "Sports Now",
+          "url": "https://www.sports-now.com/cricket/south-africa-vs-bangladesh-2nd-odi-report-2026-article-156614742",
+          "tag": "Cricket"
+        },
+        {
+          "title": "Chiefs and Pirates in action today before Durban derby final",
+          "summary": "Chiefs visit Milford at Chatsworth Stadium this afternoon while Pirates host RS Berkane in the CAF Champions League. The sides meet in the Carling Knockout final at Moses Mabhida on 12 December.",
+          "source": "The National",
+          "url": "https://thenational.co.za/sport/2026-12-02-kaizer-chiefs-and-orlando-pirates-target-crucial-weekend-momentum-ahead-of-carling-knockout-final/",
+          "tag": "Football"
+        },
+        {
+          "title": "Six Springboks named in World Rugby Dream Team",
+          "summary": "Malcolm Marx, Ox Nche, Wilco Louw, Ruan Nortje, Pieter-Steph du Toit and Jesse Kriel made the 2026 team, while New Zealand's Jordie Barrett won Player of the Year.",
+          "source": "SABC Sport",
+          "url": "https://www.sabcsport.com/rugby/news/six-springboks-recognised-in-world-rugby-s-2026-dream-team",
+          "tag": "Rugby"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech & Science",
+      "items": [
+        {
+          "title": "Bitcoin tumbles after NSA quantum-cryptography warning",
+          "summary": "Bitcoin fell to around $50,800, its lowest since August 2024, after the NSA and several tech firms urged faster adoption of post-quantum encryption, though no evidence emerged that Bitcoin's cryptography was broken.",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+          "tag": "Crypto"
+        },
+        {
+          "title": "Bill Gates urges US Congress to make AI regulation a top priority",
+          "summary": "In an open letter, Gates called for pre-release safety reviews of frontier models, a federal regulator with enforcement powers, retraining for displaced workers and an international framework that includes China.",
+          "source": "Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/bill-gates-urges-congress-ai-124330530.html",
+          "tag": "AI"
+        }
+      ]
+    }
+  ]
+}

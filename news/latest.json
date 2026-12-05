@@ -1,26 +1,36 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T05:14:41+02:00",
-  "lead": "The unity government is under fresh strain as Ramaphosa says the coalition's future now rests with the DA, while severe thunderstorms are forecast for KwaZulu-Natal and Gauteng today.",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T05:14:43+02:00",
+  "lead": "Ramaphosa has widened the SIU's Home Affairs corruption probe to cover asylum and transit visas, as gale-force winds lashed Durban and the ANC-DA rift over the GNU deepens.",
   "ticker": [
     {
       "label": "USD/ZAR",
-      "value": "17.37"
+      "value": "17.44"
     },
     {
-      "label": "JSE Top 40",
-      "value": "+0.2%",
-      "change": "+0.2%"
+      "label": "GBP/ZAR",
+      "value": "22.60"
     },
     {
-      "label": "SA 2035 bond",
-      "value": "8.625%",
-      "change": "-1.5bp"
+      "label": "EUR/ZAR",
+      "value": "18.86"
     },
     {
-      "label": "SA PMI (Nov)",
-      "value": "48.8",
-      "change": "-0.2"
+      "label": "JSE Top 40 (Thu)",
+      "value": "+0.2%"
+    },
+    {
+      "label": "Gold ($/oz)",
+      "value": "3,673.85"
+    },
+    {
+      "label": "Oil ($/bbl)",
+      "value": "92.03"
+    },
+    {
+      "label": "95 petrol coastal",
+      "value": "R25.85",
+      "change": "-R3.52"
     }
   ],
   "sections": [
@@ -29,60 +39,53 @@
       "label": "South Africa",
       "items": [
         {
-          "title": "Ramaphosa says coalition's future is up to the DA",
-          "summary": "The president said he is waiting for the DA to decide whether it stays in the unity government, after its leader warned the coalition was drifting. A DA exit would likely topple the government and could unsettle markets.",
-          "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/politics/2026-12-03-ball-in-das-court-on-future-of-coalition-says-ramaphosa/",
-          "tag": "Politics"
+          "title": "SIU Home Affairs probe widened to asylum seeker and transit visas",
+          "summary": "A new presidential proclamation extends the SIU's investigation to asylum and transit visas, covering the period from October 2004 to 4 December 2026. The unit says it has identified a network of religious figures allegedly using fraudulent sponsorships.",
+          "source": "eNCA",
+          "url": "https://www.enca.com/news-top-stories/pastors-prophets-and-visa-fraud-siu-expands-home-affairs-investigation",
+          "tag": "Corruption"
         },
         {
-          "title": "DA leader sees early-election motion as near certain",
-          "summary": "Geordin Hill-Lewis expects a section 50 motion to dissolve the National Assembly in June 2027, though it needs 201 votes. He will consult voters over Christmas before deciding on the DA's place in the GNU.",
-          "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/politics/2026-12-02-hill-lewis-says-near-certainty-of-section-50-motion-against-ramaphosa/",
-          "tag": "Politics"
-        },
-        {
-          "title": "Severe thunderstorms forecast for KZN and Gauteng today",
-          "summary": "The weather service has warned of severe storms over KwaZulu-Natal and Gauteng, damaging winds and waves along the coast, and high fire danger in the central interior on Friday.",
+          "title": "Gale-force winds batter Durban and the KZN coast",
+          "summary": "Weather service warnings for damaging winds and severe storms were in place on Friday, with reports of fallen trees blocking roads including the M4, and roof sheeting torn off in parts of Durban and the North Coast.",
           "source": "The Citizen",
-          "url": "https://www.citizen.co.za/news/in-case-you-missed-it-3-december-2026/",
+          "url": "https://www.citizen.co.za/news/south-africa/weather/kzn-blown-away-as-gale-force-winds-wreak-havoc/",
           "tag": "KZN"
         },
         {
-          "title": "eThekwini profiles 371 people in hijacked Durban building",
-          "summary": "Mayor Mxolisi Phakathi led a city, metro police and services operation at a Lances Road property. The municipality has applied for an eviction order while crews cleared refuse and fixed broken sewers.",
+          "title": "Ramaphosa tells DA the 'ball is in their court' on GNU future",
+          "summary": "The president responded to DA leader Geordin Hill-Lewis's warning that the party may reassess its place in the unity government after being shut out of mayoral coalitions in Johannesburg, Tshwane and Ekurhuleni.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/politics/2026-12-03-ramaphosa-hits-back-at-da-over-threat-to-reconsider-gnu-participation/",
+          "tag": "Politics"
+        },
+        {
+          "title": "SADTU steps up pickets at KZN matric marking centres",
+          "summary": "The teachers' union picketed at several marking venues, including in Umlazi, over complaints about water and food for markers, and says action will escalate until the provincial education department responds.",
           "source": "Daily News",
-          "url": "https://dailynews.co.za/news/2026-12-03-ethekwini-profiles-371-occupants-at-hijacked-durban-building/",
+          "url": "https://dailynews.co.za/news/2026-12-04-sadtu-raises-concerns-over-conditions-at-kwazulu-natal-matric-marking-centres/",
           "tag": "KZN"
         },
         {
-          "title": "Durban under water restrictions as city battles losses",
-          "summary": "National government has ordered eThekwini to cut consumption by at least 12% over seven months. Mayor Phakathi says a bulk pipeline due by February 2027 will barely dent the city's 55% water losses.",
-          "source": "EWN",
-          "url": "https://www.ewn.co.za/water-restrictions-take-effect-in-johannesburg-and-durban-amid-scarcity-crisis",
+          "title": "Cachalia to brief Madlanga Commission on police reset on 15 December",
+          "summary": "Speaking in Durban, the acting police minister said he will report on SAPS reform progress, noted the Hawks are running at about half the capacity they need, and confirmed he has recommended Nhlanhla Mkhwanazi to head the unit.",
+          "source": "The Mercury",
+          "url": "https://themercury.co.za/news/2026-12-04-cachalia-to-testify-on-saps-reset-and-reform-plans-at-madlanga-commission/",
           "tag": "KZN"
         },
         {
-          "title": "Three jailed for 25 years over Umlazi councillor attack",
-          "summary": "The Chatsworth Regional Court sentenced three men for the 2023 shooting that killed an ANC councillor and wounded an IFP councillor. Police linked the attack to a family feud; a fourth accused returns to court in January.",
-          "source": "The Citizen",
-          "url": "https://www.citizen.co.za/news/south-africa/courts/trio-jailed-25-years-anc-councillors-murder-ifp-councillor-shooting/",
-          "tag": "KZN"
+          "title": "Six municipalities still without councils after November elections",
+          "summary": "Cooperative Governance Minister Velenkosini Hlabisa wants provinces to break the deadlocks, including in Emfuleni and Lesedi, and says dissolving councils under Section 139 should be a last resort.",
+          "source": "eNCA",
+          "url": "https://www.enca.com/news-top-stories-videos/six-municipalities-still-without-elected-leadership",
+          "tag": "Local government"
         },
         {
-          "title": "Acting police chief was paid R113,000 a month extra",
-          "summary": "Police minister Firoz Cachalia told Parliament Lt-Gen Puleng Dimpane received a monthly head-of-department allowance while acting during Fannie Masemola's six-month suspension, which ended in October.",
+          "title": "Record petrol cut eases festive travel costs",
+          "summary": "Petrol fell by R3.52 a litre this week, taking 95 octane at the coast to R25.85. Diesel dropped by between 48c and 94c depending on grade.",
           "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-03-minister-reveals-allowance-paid-to-acting-police-commissioner-pule-dimpane/",
-          "tag": "Police"
-        },
-        {
-          "title": "DA takes Emfuleni as new councils settle in",
-          "summary": "Kingsol Chabalala was elected Emfuleni mayor, ending more than 20 years of ANC control, while Ace Magashule became council speaker in Free State's Ngwathe and Johannesburg's new coalition is already feuding over posts.",
-          "source": "The Citizen",
-          "url": "https://www.citizen.co.za/news/in-case-you-missed-it-3-december-2026/",
-          "tag": "Councils"
+          "url": "https://www.timeslive.co.za/motoring/2026-12-01-its-official-this-is-how-much-less-youll-pay-for-petrol-and-diesel-in-december/",
+          "tag": "Fuel"
         }
       ]
     },
@@ -91,46 +94,39 @@
       "label": "World",
       "items": [
         {
-          "title": "Russian strikes kill at least nine across Ukraine",
-          "summary": "Drone and missile attacks hit Kyiv, where four died near a shopping mall, and Zaporizhzhia, where five were killed. Germany said it would summon Russia's ambassador after its Kyiv embassy was damaged a day earlier.",
-          "source": "PiQ / Al Jazeera",
-          "url": "https://piqmarkets.com/story/russian-strikes-kill-at-least-nine-across-ukraine-on-december-3",
-          "tag": "Ukraine"
+          "title": "Hormuz tanker attacks keep Iran conflict on edge",
+          "summary": "Iran's Revolutionary Guard claimed another tanker struck a mine in the Strait of Hormuz, unconfirmed by independent agencies, while President Trump said a deal with Tehran may no longer be needed. Pakistan and Qatar continue mediation efforts.",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+          "tag": "Middle East"
         },
         {
-          "title": "Iran says it downed a drone near the Strait of Hormuz",
-          "summary": "Iran's army reported shooting down a reconnaissance drone over the Gulf as President Trump touted the US naval blockade. Trump also denied reports he wants to replace Defence Secretary Pete Hegseth.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked",
-          "tag": "Iran"
+          "title": "Report: Vance pushes back on new round of strikes on Iran",
+          "summary": "A New York Times report says Israel is pressing Washington for further major operations against Iran, with Trump still weighing options and Vice President Vance arguing against more fighting.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-04-2026/",
+          "tag": "Middle East"
         },
         {
-          "title": "US shutdown looms as Iran war funding row drags on",
-          "summary": "Federal funding runs out on 11 December, and Democrats want to block money for offensive operations against Iran without congressional approval. None of the 12 annual spending bills has become law.",
-          "source": "IBTimes UK",
-          "url": "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057",
+          "title": "US economy unexpectedly sheds 6,000 jobs in November",
+          "summary": "Payrolls slipped while unemployment edged down to 4.0% as participation fell. Earlier months were revised lower and annual wage growth slowed to 3%, the weakest since the pandemic.",
+          "source": "Zillow Research",
+          "url": "https://www.zillow.com/research/november-2026-jobs-report/",
           "tag": "US"
         },
         {
-          "title": "Congress sends tougher Epstein files bill to Trump",
-          "summary": "The Senate passed a bill letting victims and state attorneys general sue to force release of Epstein records, a day after the House approved it 419-4. The Justice Department calls it flawed.",
+          "title": "UN chief urges Israel to ease Gaza aid limits as storms hit camps",
+          "summary": "Antonio Guterres called for aid barriers to be lifted as winter storms flooded tent camps, while Israeli officials blamed Hamas's refusal to disarm for stalled reconstruction.",
           "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in",
-          "tag": "US"
+          "url": "https://www.euronews.com/video/2026/12/04/un-chief-urges-israel-to-lift-aid-barriers-as-winter-storms-batter-gazas-tent-camps",
+          "tag": "Gaza"
         },
         {
-          "title": "DRC Ebola toll passes 6,000 as vaccine trial begins",
-          "summary": "Congo has recorded over 12,000 cases and about 6,000 deaths. First doses of a Bundibugyo-strain vaccine were given in Ituri, with early trial results expected in January.",
-          "source": "The Rio Times",
-          "url": "https://www.riotimesonline.com/africa-intelligence-brief-thursday-december-3-2026/",
-          "tag": "Africa"
-        },
-        {
-          "title": "Dozens killed in attacks in Nigeria's Niger State",
-          "summary": "More than 52 people died in two days of coordinated attacks on communities in Borgu, according to an intelligence report, following a cycle of reprisal violence since late November. Police are verifying.",
-          "source": "The Rio Times",
-          "url": "https://www.riotimesonline.com/africa-intelligence-brief-thursday-december-3-2026/",
-          "tag": "Africa"
+          "title": "Russian drone strikes central Kyiv",
+          "summary": "A drone hit a road in Kyiv's Shevchenkivskyi district on Friday evening, damaging a nearby building and injuring several people, according to city officials.",
+          "source": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-drone-hits-central-kyiv-casualties-reported/",
+          "tag": "Ukraine"
         }
       ]
     },
@@ -139,18 +135,32 @@
       "label": "Business & Markets",
       "items": [
         {
-          "title": "SA's current account deficit all but disappears",
-          "summary": "Reserve Bank data show the third-quarter deficit shrank to R1.5bn from R217.2bn as the trade surplus widened to R247.2bn, leaving the shortfall at virtually zero as a share of GDP.",
-          "source": "EWN",
-          "url": "https://www.ewn.co.za/sas-current-account-deficit-narrows-sharply-to-r15bn-in-q3-as-trade-surplus-widens",
+          "title": "Rand trades near R17.44 as factory activity weakens",
+          "summary": "The currency was little changed after its worst November in decades. The S&P Global PMI fell to 48.8, with output shrinking at its fastest pace this year, while Q3's current account deficit narrowed sharply.",
+          "source": "BusinessTech",
+          "url": "https://businesstech.co.za/news/5-things/887642/shoprite-checkers-in-hot-water-and-iconic-american-factory-to-shut-down-after-30-years-in-south-africa/",
+          "tag": "Rand"
+        },
+        {
+          "title": "Levi Strauss to close Cape Town plant after 30 years",
+          "summary": "The jeans maker plans to shut its Epping manufacturing and distribution site, putting about 400 jobs at risk. Separately, the Information Regulator issued Shoprite with an enforcement notice over a POPIA breach.",
+          "source": "BusinessTech",
+          "url": "https://businesstech.co.za/news/5-things/887642/shoprite-checkers-in-hot-water-and-iconic-american-factory-to-shut-down-after-30-years-in-south-africa/",
+          "tag": "Companies"
+        },
+        {
+          "title": "Business confidence slides again; water crisis costs 2.3% of GDP",
+          "summary": "The RMB/BER index dropped four points to 34 in Q4, with firms citing political uncertainty and Durban port delays. The World Bank estimates water and sanitation failures cost the economy about R185 billion last year.",
+          "source": "Daily Investor",
+          "url": "https://dailyinvestor.com/investing/168074/water-crisis-flushes-r185-billion-down-the-drain-and-coca-cola-deals-blow-to-its-biggest-rival/",
           "tag": "Economy"
         },
         {
-          "title": "Rand steady near R17.37 as private sector contracts",
-          "summary": "The rand held little changed against the dollar on Thursday while the Top-40 index edged up 0.2%. The whole-economy PMI slipped to 48.8 in November, signalling continued contraction.",
-          "source": "CNBC Africa",
-          "url": "https://www.cnbcafrica.com/2026/south-african-rand-steady-as-investors-weigh-mixed-economic-signals",
-          "tag": "Rand"
+          "title": "Oil holds above $90 on Gulf shipping attacks",
+          "summary": "Brent has risen every day this month on supply worries from attacks near Hormuz, though a bigger-than-expected rise in US crude stocks capped gains.",
+          "source": "Arab News",
+          "url": "https://www.arabnews.com/energy/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-3015025",
+          "tag": "Oil"
         }
       ]
     },
@@ -159,25 +169,25 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Proteas eye series win in second ODI in Gqeberha today",
-          "summary": "South Africa lead Bangladesh 1-0 heading into the second ODI at St George's Park, after chasing down 246 with more than 13 overs to spare in the opener.",
-          "source": "Cricket Addictor",
-          "url": "https://cricketaddictor.com/cricket-news/sa-vs-ban-playing-11-today-live-streaming-pitch-weather-bangladesh-tour-of-south-africa-2026-2nd-odi-466711/",
+          "title": "Stubbs and Pretorius tons seal ODI series win over Bangladesh",
+          "summary": "Centuries from Tristan Stubbs (136) and Lhuan-dre Pretorius (124) powered the Proteas to 357/8 in Gqeberha, and a 123-run win gives them an unbeatable 2-0 lead.",
+          "source": "Sports Now",
+          "url": "https://www.sports-now.com/cricket/south-africa-vs-bangladesh-2nd-odi-report-2026-article-156614742",
           "tag": "Cricket"
         },
         {
-          "title": "Arsenal held as City and Liverpool close the gap",
-          "summary": "Brentford's late equaliser earned a 1-1 draw with the leaders, cutting Arsenal's lead to four points after Manchester City beat Leeds 2-0 and Liverpool edged Sunderland 2-1 in stoppage time.",
-          "source": "Xinhua",
-          "url": "https://english.news.cn/20261203/7a1cd11ec7eb434f869d6960128cf12c/c.html",
+          "title": "Chiefs and Pirates in action today before Durban derby final",
+          "summary": "Chiefs visit Milford at Chatsworth Stadium this afternoon while Pirates host RS Berkane in the CAF Champions League. The sides meet in the Carling Knockout final at Moses Mabhida on 12 December.",
+          "source": "The National",
+          "url": "https://thenational.co.za/sport/2026-12-02-kaizer-chiefs-and-orlando-pirates-target-crucial-weekend-momentum-ahead-of-carling-knockout-final/",
           "tag": "Football"
         },
         {
-          "title": "Sundowns top the log with AmaZulu in third",
-          "summary": "Iqraam Rayners' hat-trick in a 5-1 win at Kruger United put Sundowns a point clear of Pirates, who have a game in hand. Durban's AmaZulu sit third, while Chiefs lost 1-0 to Chippa.",
-          "source": "Afrik-Foot",
-          "url": "https://www.afrik-foot.com/en-za/psl-title-race-sundowns-top-pirates-game-in-hand",
-          "tag": "Football"
+          "title": "Six Springboks named in World Rugby Dream Team",
+          "summary": "Malcolm Marx, Ox Nche, Wilco Louw, Ruan Nortje, Pieter-Steph du Toit and Jesse Kriel made the 2026 team, while New Zealand's Jordie Barrett won Player of the Year.",
+          "source": "SABC Sport",
+          "url": "https://www.sabcsport.com/rugby/news/six-springboks-recognised-in-world-rugby-s-2026-dream-team",
+          "tag": "Rugby"
         }
       ]
     },
@@ -186,18 +196,18 @@
       "label": "Tech & Science",
       "items": [
         {
-          "title": "WEF sees net 89 million new jobs by 2032 despite AI",
-          "summary": "A World Economic Forum employer survey projects 217 million jobs created and 128 million lost, with AI's net effect roughly neutral. Farm, construction and nursing roles grow most; cashiers decline most.",
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/03/world-economic-forum-projects-89-million-more-jobs-by-2032-despite-ai-disruption",
-          "tag": "AI"
+          "title": "Bitcoin tumbles after NSA quantum-cryptography warning",
+          "summary": "Bitcoin fell to around $50,800, its lowest since August 2024, after the NSA and several tech firms urged faster adoption of post-quantum encryption, though no evidence emerged that Bitcoin's cryptography was broken.",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+          "tag": "Crypto"
         },
         {
-          "title": "AI tools gain ground in heart and lung screening",
-          "summary": "England's NHS approved an Oxford-built AI that gauges heart-attack risk from CT scans, while a large trial found AI-assisted X-ray reading flagged lung nodules radiologists had missed.",
-          "source": "The Neuron",
-          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/",
-          "tag": "Health"
+          "title": "Bill Gates urges US Congress to make AI regulation a top priority",
+          "summary": "In an open letter, Gates called for pre-release safety reviews of frontier models, a federal regulator with enforcement powers, retraining for displaced workers and an international framework that includes China.",
+          "source": "Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/bill-gates-urges-congress-ai-124330530.html",
+          "tag": "AI"
         }
       ]
     }
