@@ -1,218 +1,46 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T05:33:21+02:00",
-  "lead": "Government has confirmed two South Africans were among hostages killed in an attack on a Pakistani mine, while Transnet works to restore five container terminals after a cyberattack. Abroad, Gadi Eisenkot says he has formed a government to replace Netanyahu's in Israel.",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T05:14:34+02:00",
+  "lead": "Transnet has brought Durban's Pier 1 and multi-purpose terminals back online after last week's cyberattack, while Johannesburg's new mayor warns the city has only about eight days of cash. Abroad, Iran says four tankers are burning in the Strait of Hormuz ahead of an expected US rate hike on Wednesday.",
   "ticker": [
-    {
-      "label": "USD/ZAR",
-      "value": "17.41"
-    },
-    {
-      "label": "GBP/ZAR",
-      "value": "22.62"
-    },
-    {
-      "label": "EUR/ZAR",
-      "value": "18.86"
-    },
-    {
-      "label": "Gold (Fri close)",
-      "value": "$3,792"
-    },
-    {
-      "label": "WTI (Fri close)",
-      "value": "$83.17"
-    },
-    {
-      "label": "SA GDP Q3",
-      "value": "0.4%",
-      "change": "+0.4% q/q"
-    }
+    { "label": "USD/ZAR", "value": "17.43" },
+    { "label": "GBP/ZAR", "value": "22.63" },
+    { "label": "EUR/ZAR", "value": "18.86" },
+    { "label": "Gold (US$/oz)", "value": "3,764", "change": "-0.69%" },
+    { "label": "SA net reserves", "value": "$69.92bn", "change": "-$1.63bn" }
   ],
   "sections": [
-    {
-      "id": "sa",
-      "label": "South Africa",
-      "items": [
-        {
-          "title": "Two South Africans killed after hostage-taking at Pakistan mining project",
-          "summary": "DIRCO confirmed on Sunday that two South African workers seized in Friday's attack on the Reko Diq mine in Pakistan were killed by their captors. Pretoria condemned the killings as terrorism and is supporting the families.",
-          "source": "EWN",
-          "url": "https://www.ewn.co.za/2026/12/06/two-south-africans-killed-in-terror-attack-on-pakistans-reko-diq-mining-project",
-          "tag": "DIRCO"
-        },
-        {
-          "title": "Transnet declares force majeure after cyberattack hits five container terminals",
-          "summary": "Transnet Port Terminals shut its terminal operating system after malware was detected on Friday, disrupting five container terminals. It says the threat is contained, data appears safe and systems are being restored; Durban's privately run Gateway Terminal was unaffected.",
-          "source": "EWN",
-          "url": "https://www.ewn.co.za/transnet-port-terminals-declares-force-majeure-after-cyberattack-disrupts-five-container-terminals",
-          "tag": "Ports"
-        },
-        {
-          "title": "Ramaphosa says ANC won't sit idle as DA weighs leaving the GNU",
-          "summary": "The President said the ANC would respond if the DA quits the unity government. DA leader Geordin Hill-Lewis raised the option after his party was shut out of several Gauteng municipal coalitions following the local elections.",
-          "source": "AFREEQUE",
-          "url": "https://afreeque.com/en/news/ramaphosa-rejects-da-threat-to-leave-unity-government",
-          "tag": "GNU"
-        },
-        {
-          "title": "Border agency opens national command centre ahead of festive rush",
-          "summary": "Home Affairs Minister Leon Schreiber launched a centre for real-time monitoring of key ports including Beitbridge, Lebombo and OR Tambo, plus 72 extra vehicles. Festive border operations run from 10 December to 18 January, with longer hours at 12 land ports.",
-          "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/news/2026-12-06-bma-launches-national-command-centre-as-sa-prepares-for-festive-season-border-rush/",
-          "tag": "Travel"
-        },
-        {
-          "title": "eThekwini says CBD 'explosion' was cable arcing, not gas",
-          "summary": "The municipality said smoke and flames seen on a Durban CBD pavement at Dorothy Nyembe and Anton Lembede streets came from damaged electrical cables. Nobody was hurt; separately, parts of Queensburgh and Malvern lost power after an electrical fault.",
-          "source": "East Coast Radio",
-          "url": "https://www.ecr.co.za/shows/danny-tee/ethekwini-statement-video-durban-cbd-explosion/",
-          "tag": "KZN"
-        },
-        {
-          "title": "Durban murder suspect among fugitives returned from Zimbabwe",
-          "summary": "Two men wanted for murders in Durban and Johannesburg were handed over to Interpol South Africa at Beitbridge after extradition. School laptops and tablets stolen in Limpopo were also returned.",
-          "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-06-fugitives-wanted-for-four-murders-attempted-murder-arrested-in-zimbabwe-brought-back-to-sa/",
-          "tag": "KZN"
-        },
-        {
-          "title": "NSFAS to fund returning students first in 2027",
-          "summary": "The Higher Education department says continuing NSFAS students who still qualify will be funded before new applicants, as costs outpace the budget. Some first-time applicants may hear after the 10 December target, but before matric results on 12 January.",
-          "source": "SAnews",
-          "url": "https://www.sanews.gov.za/south-africa/nsfas-prioritise-continuing-students-2027-funding-allocations",
-          "tag": "Education"
-        },
-        {
-          "title": "Mashaba likens Prasa's Langa rail wall to apartheid planning",
-          "summary": "Johannesburg mayor Herman Mashaba criticised a large security wall Prasa built along tracks in Langa, Cape Town. Prasa says such walls cut theft, vandalism and illegal crossings and let trains run faster.",
-          "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-06-hf-verwoerds-dream-mashaba-slams-prasas-giant-wall-in-langa/",
-          "tag": "Rail"
-        }
-      ]
-    },
-    {
-      "id": "world",
-      "label": "World",
-      "items": [
-        {
-          "title": "Eisenkot says he has formed a government to replace Netanyahu's",
-          "summary": "Opposition leader Gadi Eisenkot told President Herzog he had assembled an emergency government after the October election. He has a week to win a Knesset confidence vote and has 46 confirmed backers, short of the 61 needed for a majority.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel",
-          "tag": "Israel"
-        },
-        {
-          "title": "Iran war: tankers ablaze near Hormuz and a Riyadh tower struck",
-          "summary": "Iran's Revolutionary Guard said five ships were on fire in the Strait of Hormuz, and an office tower in Riyadh was reported hit. Iran's foreign minister told the Doha Forum the Gulf needs new collective security arrangements.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
-          "tag": "Middle East"
-        },
-        {
-          "title": "Attack on Ebola supply convoy threatens DRC outbreak response",
-          "summary": "Two contractors carrying WHO supplies for an Ebola treatment centre were killed in eastern DRC. Tedros warned that continued violence could make containing the outbreak, the country's worst with over 6,000 deaths, nearly impossible.",
-          "source": "TimesLIVE / Reuters",
-          "url": "https://www.timeslive.co.za/news/africa/2026-12-06-two-who-workers-killed-carrying-drc-relief-supplies/",
-          "tag": "Africa"
-        },
-        {
-          "title": "Zelensky in Britain for Crimea Platform summit",
-          "summary": "Ukraine's president met RAF instructors training Ukrainian pilots and is due to attend the Crimea Platform parliamentary summit in London on Monday, where he will also see Prime Minister Andy Burnham.",
-          "source": "TimesLIVE / Reuters",
-          "url": "https://www.timeslive.co.za/news/world/2026-12-06-zelensky-visits-uk-for-crimea-platform-meeting/",
-          "tag": "Ukraine"
-        },
-        {
-          "title": "Meloni and Le Pen meet in Rome to repair relations",
-          "summary": "Italy's prime minister hosted France's National Rally leader, who leads polls before April's presidential election. They discussed the EU budget and migration but remain split on support for Ukraine.",
-          "source": "TimesLIVE / Reuters",
-          "url": "https://www.timeslive.co.za/news/world/2026-12-06-meloni-and-le-pen-seek-to-mend-ties-as-europes-right-eyes-electoral-gains/",
-          "tag": "Europe"
-        }
-      ]
-    },
-    {
-      "id": "markets",
-      "label": "Business & Markets",
-      "items": [
-        {
-          "title": "Another big fuel price cut looks likely for January",
-          "summary": "Early Central Energy Fund data points to petrol falling about R2.11 to R2.22 a litre and diesel R1.31 to R1.73 in January, even after fuel-levy changes. The figures are preliminary; the adjustment usually takes effect on 6 January.",
-          "source": "Stuff",
-          "url": "https://stuff.co.za/2026/12/05/fuel-prices-set-for-another-massive-drop-this-january/",
-          "tag": "Fuel"
-        },
-        {
-          "title": "Economy dodged recession in Q3, but 2027 outlook stays fragile",
-          "summary": "GDP rose 0.4% in the third quarter after a slight Q2 contraction, led by finance and supported by household spending, while mining fell 5.9%. Economists expect only modest growth of roughly 1.3% to 2% next year.",
-          "source": "The National",
-          "url": "https://thenational.co.za/news/2026-12-05-third-quarter-economic-recovery-belies-very-fragile-prospects-for-2027/",
-          "tag": "Economy"
-        },
-        {
-          "title": "Fed expected to raise rates on Wednesday in busy central-bank week",
-          "summary": "Markets fully price a 25-basis-point US Federal Reserve hike on Wednesday, with Australia, New Zealand, Canada and Switzerland also deciding this week. The rand opened Monday near R17.41 to the dollar.",
-          "source": "The Library / EB News Daily",
-          "url": "https://thelibraryestate.com/forex-day-open-briefing-five-central-banks-decide-in-three-days-as-the-dollar-opens-above-a-sixth-weekly-gain-and-the-yen-sits-past-160-dec-7-2026/",
-          "tag": "Global"
-        }
-      ]
-    },
-    {
-      "id": "sport",
-      "label": "Sport",
-      "items": [
-        {
-          "title": "Sharks beat Stormers 38-24 at Kings Park and climb to second in URC",
-          "summary": "Vincent Tshituka scored twice as the Sharks ran in five tries for a fourth straight win. Elsewhere the Lions beat the Bulls 39-30 at Ellis Park.",
-          "source": "The Citizen",
-          "url": "https://www.citizen.co.za/sport/rugby/urc-result-sharks-outplay-error-riddled-stormers/",
-          "tag": "Rugby"
-        },
-        {
-          "title": "Sundowns go four clear; Chiefs end winless run; AmaZulu held",
-          "summary": "Sundowns beat Polokwane City 3-0 to lead the Premiership by four points, though Pirates have two games in hand. Chiefs beat Milford 2-1 and AmaZulu drew 1-1 at Sekhukhune. Pirates drew 0-0 with RS Berkane in the CAF Champions League.",
-          "source": "The Citizen / EWN",
-          "url": "https://www.ewn.co.za/chiefs-return-to-winning-ways-as-sundowns-arrows-collect-victories-in-betway-premiership",
-          "tag": "Football"
-        },
-        {
-          "title": "Bavuma and Ngidi back as Proteas name squad for England Tests",
-          "summary": "Twenty-year-old Lhuan-dre Pretorius earns a call-up for the three-Test series starting in Johannesburg on 17 December. England play a warm-up at Kingsmead in Durban from 9 to 11 December.",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/cricket/news/13619926/south-africa-vs-england-temba-bavuma-and-lungi-ngidi-back-in-proteas-test-squad-for-three-match-series",
-          "tag": "Cricket"
-        },
-        {
-          "title": "Chelsea thrash Liverpool 3-0 as Arsenal stay top",
-          "summary": "Arsenal drew 1-1 at Tottenham but lead the Premier League by four points from Manchester City, who drew at Brentford. Sunderland won 1-0 at Newcastle.",
-          "source": "World in Sport",
-          "url": "https://worldinsport.com/premier-league-weekend-round-up-5-6-december-2026/",
-          "tag": "EPL"
-        }
-      ]
-    },
-    {
-      "id": "tech",
-      "label": "Tech & Science",
-      "items": [
-        {
-          "title": "Clay Institute hails AI-era Riemann proof but holds back $1m prize",
-          "summary": "The institute called the formally verified proof by Anthropic researcher Levent Alpoge historically significant, but says mathematicians must understand and accept it before the Millennium Prize can be awarded.",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
-          "tag": "Science"
-        },
-        {
-          "title": "US cyber agency responding to numerous AI-driven hacking incidents",
-          "summary": "CISA says agentic attack tools such as ARTEX have been used against federal, state and infrastructure networks, letting attackers move faster. It urged basics like multifactor authentication; the FBI has started a 90-day defence campaign.",
-          "source": "Federal News Network",
-          "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/cisa-responding-to-numerous-ai-driven-cyber-incidents/",
-          "tag": "Cyber"
-        }
-      ]
-    }
+    { "id": "sa", "label": "South Africa", "items": [
+      { "title": "Durban terminals back to normal as Transnet recovers from cyberattack", "summary": "By Monday evening, Durban Container Terminal Pier 1 and the Durban Multi-Purpose Terminal were operating normally again, with Transnet restoring the other affected terminals two at a time. Durban Gateway Terminal escaped the attack but still faces a backlog from August.", "source": "Daily Maverick", "url": "https://dailymaverick.co.za/article/2026-12-07-ports-cyberattack-and-how-troubled-durban-terminal-dodged-the-bullet-almost", "tag": "KZN" },
+      { "title": "Joburg has about eight days of cash, Mashaba says in 100-day plan", "summary": "The mayor says the city owes creditors R14bn and is owed R78bn by residents and other debtors. His 100-day plan aims to lift revenue collection to 90%, cut non-essential spending and possibly fold City Power and Johannesburg Water into the core administration.", "source": "EWN", "url": "https://www.ewn.co.za/joburgs-eight-day-cash-crisis-puts-herman-mashabas-turnaround-plan-to-the-test" },
+      { "title": "DA says it offered ANC the eThekwini and Msunduzi mayoralties to block MK", "summary": "KZN DA leader Dean Macpherson said the late offer failed because the ANC voted with the MK Party in both mayoral elections. The DA will sit in opposition there but says the provincial unity government with the ANC and IFP is unaffected.", "source": "Daily News", "url": "https://dailynews.co.za/news/2026-12-07-da-says-it-offered-anc-mayoral-posts-to-prevent-mk-party-control-in-kzn/", "tag": "KZN" },
+      { "title": "Former Bafana Bafana midfielder found dead in Randburg", "summary": "The body of the 43-year-old former national team player, named in reports as Thando Mngomeni, was found on Monday afternoon near Malibongwe Drive. Police say they have identified a person of interest.", "source": "The Citizen", "url": "https://www.citizen.co.za/news/in-case-you-missed-it-7-december-2026/" },
+      { "title": "Police seize cocaine worth over R94m at OR Tambo", "summary": "SAPS and customs officials found 225 blocks of suspected cocaine in an airport warehouse, reportedly in a consignment from Brazil. Police are tracing the intended destination and those behind the shipment.", "source": "EWN", "url": "https://www.ewn.co.za/2026/12/07/police-seize-cocaine-worth-over-r94m-at-or-tambo-international-airport" },
+      { "title": "Pushback grows over plan to rename the Union Buildings", "summary": "Minister Gayton McKenzie said the seat of government would soon become the 'Freedom Buildings', an idea first floated by President Ramaphosa. Critics argue the money would be better spent on services; no formal decision or timeline has been announced.", "source": "Sowetan", "url": "https://www.sowetan.co.za/news/2026-12-07-public-pushes-back-against-proposal-to-rename-pretorias-iconic-union-buildings/" },
+      { "title": "Parliament's last busy day: anti-money-laundering bill and party funding", "summary": "MPs are due to consider the anti-money-laundering amendment bill seen as key to staying off the FATF grey list, while the IEC briefs the Home Affairs committee on party donation disclosures. Deputy President Mashatile also answers questions in the NCOP.", "source": "The South Africa Brief", "url": "https://thesouthafricabrief.substack.com/p/the-week-ahead-7-11-december-2026", "tag": "Parliament" },
+      { "title": "Over 2,000 motorists charged at KZN festive roadblocks in under a week", "summary": "More than 12,600 vehicles were stopped across the province, with charges for speeding, unlicensed driving and seatbelt offences, and 68 drunk-driving arrests over the weekend. Durban Metro Police received donated breathalysers for more roadblocks.", "source": "Wisevoter (via ECR)", "url": "https://wisevoter.com/world/za/kzn/2026/12/07/kwazulu-natal-charges-motorists-festive-roadblocks", "tag": "KZN" }
+    ] },
+    { "id": "world", "label": "World", "items": [
+      { "title": "Iran says four tankers on fire after hitting mines in Hormuz", "summary": "Shipping incidents continued around the strait as the US enforces a naval blockade, and a US F-16 was downed nearby. Iran's nuclear chief said the supreme leader is not allowing nuclear talks, and oil rose more than $1 on supply fears.", "source": "Khaleej Times", "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-7-2026", "tag": "Middle East" },
+      { "title": "Knesset vote on Eisenkot's government due by Sunday", "summary": "Gadi Eisenkot has tentative deals with Yesh Atid, Yisrael Beiteinu and the Democrats but is still short of a 61-seat majority, with ultra-Orthodox UTJ a possible kingmaker. Netanyahu stays caretaker until a new government is sworn in.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next", "tag": "Israel" },
+      { "title": "Trump warns a US shutdown could halt Ukraine aid", "summary": "Congress has until 11 December to approve funding or a partial shutdown starts the next day. Trump said a lapse would mean no further foreign aid, including to Ukraine, though it is unclear whether that would actually happen.", "source": "Kyiv Independent", "url": "https://kyivindependent.com/trump-says-us-could-halt-ukraine-aid-withdraw-troops-overseas-if-government-shuts-down/", "tag": "Ukraine" },
+      { "title": "UN seeks record $37bn in humanitarian aid for 2027", "summary": "The appeal targets 148 million people in 41 countries, citing the DRC Ebola outbreak, where more than 6,000 have died, and El Niño drought that could push 1.2 million Mozambicans into crisis hunger.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino" },
+      { "title": "Nigeria declared Ebola-free after 42 days with no new case", "summary": "Health Minister Muhammad Ali Pate made the announcement after the country's only case, a Swiss traveller infected in Uganda, was evacuated and recovered. The WHO praised early detection while warning the DRC outbreak remains hard to contain.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection", "tag": "Africa" },
+      { "title": "Deadly fighting in Somalia's Baidoa for a second day", "summary": "Forces loyal to ousted South West state leader Abdiaziz Laftagareen are battling federal troops in the aid hub. Reported death tolls vary widely and have not been verified, amid a wider dispute over electoral reform.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia", "tag": "Africa" }
+    ] },
+    { "id": "markets", "label": "Business & Markets", "items": [
+      { "title": "Rand steady near R17.40/$ as reserves dip ahead of busy data week", "summary": "SA net reserves fell to $69.92bn in November from $71.55bn. October retail sales and the US Fed decision come on Wednesday, followed by SA mining and manufacturing output and US inflation on Thursday.", "source": "CNBC Africa", "url": "https://www.cnbcafrica.com/2026/south-african-rand-steady-as-reserves-fall-ahead-of-economic-data-heavy-week" },
+      { "title": "Treasury flags fraud and corruption as biggest money-laundering threats", "summary": "The first national risk assessment since SA left the FATF grey list rates both as 'very high' risk and finds law enforcement impact low, with standalone laundering probes still rare. One bank estimates scams cost its customers about R1bn a month.", "source": "The National", "url": "https://thenational.co.za/news/2026-12-08-fraud-corruption-still-sa-s-biggest-money-laundering-threats-treasury-warns/" },
+      { "title": "Gold slips to $3,764 as markets brace for Fed rate hike", "summary": "Spot gold fell 0.69% on Monday, with traders pricing in a near-certain quarter-point US rate increase on Wednesday and a strong dollar adding pressure. Wall Street also closed lower, dragged by AI-related stocks.", "source": "Rio Times", "url": "https://www.riotimesonline.com/gold-silver-precious-metals-monday-december-7-2026/" }
+    ] },
+    { "id": "sport", "label": "Sport", "items": [
+      { "title": "Proteas complete ODI clean sweep of Bangladesh at Newlands", "summary": "South Africa chased 272 with 12 balls to spare to win by three wickets and take the series 3-0. Tristan Stubbs took 3/52 and hit 56, and Sinethemba Qeshile made 90.", "source": "VAVEL", "url": "https://vavel.com/en/cricket/2026/12/07/1282611-south-africa-vs-bangladesh-3rd-odi-cricket-live-proteas-scorecard-wickets-and-updates.html", "tag": "Cricket" },
+      { "title": "Soweto derby cup final in Durban on Saturday is sold out", "summary": "Orlando Pirates and Kaizer Chiefs meet in the Carling Knockout final at Moses Mabhida Stadium on Saturday, 12 December, with kick-off at 15:30.", "source": "EWN", "url": "https://www.ewn.co.za/2026/12/02/soweto-derby-carling-knockout-cup-final-sold-out", "tag": "KZN" },
+      { "title": "Durban City visit Siwelele tonight; Sundowns lead the league", "summary": "Durban City close out Matchday 12 away at Siwelele at 19:30. Sundowns sit top on 32 points, four clear of Pirates, who have two games in hand.", "source": "The National", "url": "https://thenational.co.za/sport/2026-12-07-chiefs-and-sundowns-celebrate-key-betway-premiership-wins-as-coaches-highlight-areas-to-improve/", "tag": "Football" }
+    ] },
+    { "id": "tech", "label": "Tech & Science", "items": [
+      { "title": "OpenAI and Anthropic confirm AI models found flaws in internet cryptography", "summary": "The companies say the weaknesses are not an immediate public threat and do not affect post-quantum standards. They have reported them to the US government, and Chrome plans to stop trusting P-256 CA keys by March 2027.", "source": "Help Net Security", "url": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/", "tag": "AI" },
+      { "title": "Glueball physicist Huang Yanping named in Nature's 10 for 2026", "summary": "The Chinese particle physicist was recognised in Nature's annual list of people who shaped science this year, for her part in the long hunt for the glueball particle.", "source": "The Standard", "url": "https://www.thestandard.com.hk/news/article/350717/Morning-Recap-December-8-2026", "tag": "Science" }
+    ] }
   ]
 }
