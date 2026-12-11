@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T05:14:28+02:00",
+  "lead": "Parliament's Phala Phala impeachment committee is back in play after the MK Party and UAT took Ramaphosa's court win to the ConCourt, while Durban steps up beach policing as festive crowds and Saturday's Chiefs-Pirates cup final arrive.",
+  "ticker": [
+    {
+      "label": "USD/ZAR",
+      "value": "17.37"
+    },
+    {
+      "label": "GBP/ZAR",
+      "value": "22.67"
+    },
+    {
+      "label": "EUR/ZAR",
+      "value": "18.91"
+    },
+    {
+      "label": "Gold ($/oz)",
+      "value": "3,770",
+      "change": "-1.7%"
+    },
+    {
+      "label": "Brent ($/bbl)",
+      "value": "89.44",
+      "change": "-0.3%"
+    },
+    {
+      "label": "Petrol Jan (est.)",
+      "value": "-R1.79/l",
+      "change": "95 ULP"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sa",
+      "label": "South Africa",
+      "items": [
+        {
+          "title": "Phala Phala impeachment committee revived by ConCourt appeal",
+          "summary": "Parliament's legal adviser says the MK Party and UAT's direct appeal suspends the High Court ruling that set aside the Section 89 panel report, restoring the committee's mandate. It will meet soon to finalise terms of reference.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/10/impeachment-committee-advised-direct-appeal-to-concourt-has-effectively-restored-its-mandate",
+          "tag": "Politics"
+        },
+        {
+          "title": "Navi Pillay accepts Nobel Peace Prize in Oslo",
+          "summary": "The South African human rights lawyer received the prize at Oslo City Hall on Thursday, warning that the global rule of law is eroding and criticising US sanctions on International Criminal Court officials.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/10/nobel-peace-laureate-navi-pillay-warns-of-eroding-global-rule-of-law",
+          "tag": "Nobel"
+        },
+        {
+          "title": "Constitution marks 30 years since Mandela signed it in Sharpeville",
+          "summary": "Ramaphosa led Thursday's commemoration at Constitution Hill, including a ceremonial signing of the Bill of Rights with Chief Justice Mandisa Maya and the unveiling of a commemorative coin.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/10/ramaphosa-to-observe-30-years-of-sas-constitution"
+        },
+        {
+          "title": "Batohi faces cross-examination at Madlanga Commission",
+          "summary": "Former NDPP Shamila Batohi denied sharing a witness statement with ex-IDAC head Andrea Johnson, and alleged in an affidavit that Johannesburg prosecutions head Andrew Chauke worked with a criminal syndicate.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/batohi-to-be-cross-examined-on-her-evidence-before-madlanga-commission",
+          "tag": "Courts"
+        },
+        {
+          "title": "Police promise more patrols after tourists' cars stolen at Durban beaches",
+          "summary": "KZN's acting police commissioner pledged greater visibility at North Beach and entertainment areas, as eThekwini deploys 1,500 officers and a new coastal policing unit for about 1.2 million festive visitors.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/crime-and-courts/2026-12-10-kzn-police-promise-more-visibility-after-tourists-lose-cars-at-durban-beaches/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Two police officers wounded after Umhlanga jewellery store robbery",
+          "summary": "Suspects robbed a jeweller at Pearls Mall on Thursday morning and fled; two officers were seriously hurt in a shootout. No arrests yet, and a manhunt is under way.",
+          "source": "IOL",
+          "url": "https://iol.co.za/dailynews/news/2026-12-10-two-police-officers-wounded-in-shootout-after-umhlanga-jewellery-robbery/",
+          "tag": "KZN"
+        },
+        {
+          "title": "IFP now leads 18 KZN municipalities, warns partners against infighting",
+          "summary": "After the November local elections the IFP governs five councils outright and 13 through coalitions. It urged partners to put services like water and roads ahead of positions.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/politics/2026-12-10-ifp-warns-coalition-partners-against-infighting-as-it-takes-control-of-18-kzn-municipalities/",
+          "tag": "KZN"
+        },
+        {
+          "title": "KZN police fire 11 officers; Hawks probe Durban Metro job sales",
+          "summary": "The acting provincial commissioner said 11 officers were dismissed between July and November, and 22 suspects are under investigation over alleged sale of metro police posts.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/crime-and-courts/2026-12-10-your-days-are-numbered-kzn-police-boss-warns-corrupt-cops-as-11-officers-dismissed/",
+          "tag": "KZN"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World",
+      "items": [
+        {
+          "title": "US shutdown deadline hits tonight as Senate weighs stopgap",
+          "summary": "Funding lapses after Friday unless the Senate passes the House's clean stopgap, approved 344-74, which would fund government to 19 March. Limits on Iran war spending remain a sticking point.",
+          "source": "Political.org",
+          "url": "https://political.org/2026/12/10/shutdown-looms-friday-as-house-passes-stopgap-344-74-and-senate-must-act-before-christmas/",
+          "tag": "US"
+        },
+        {
+          "title": "Putin claims faster gains in Ukraine at year-end news conference",
+          "summary": "Putin said Russia took about 8,100 sq km this year and that capturing all of Donetsk is its main aim. Ukrainian officials and independent mappers dispute the pace of the advance.",
+          "source": "With Ukraine",
+          "url": "https://withua.org/news/ukraine-brief-2026-12-10/",
+          "tag": "Ukraine"
+        },
+        {
+          "title": "Rubio calls for immediate 90-day ceasefire in Sudan",
+          "summary": "The US secretary of state called the war a proxy conflict, as the UAE left the four-nation Quad mediation group. Fighting has spread to 13 of Sudan's 18 states.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan",
+          "tag": "Africa"
+        },
+        {
+          "title": "WHO seeks six-month truce to fight DR Congo Ebola outbreak",
+          "summary": "Tedros asked the UN Security Council for a humanitarian pause in eastern DRC, where more than 12,700 cases and 6,300 deaths have been confirmed since May.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak",
+          "tag": "Africa"
+        },
+        {
+          "title": "Up to eight South Sudan areas at risk of famine in 2027",
+          "summary": "A UN-backed hunger monitor doubled the number of at-risk areas for next year's lean season, citing drought, conflict and aid cuts.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/several-areas-of-south-sudan-face-risk-of-famine-in-2027-hunger-monitor",
+          "tag": "Africa"
+        },
+        {
+          "title": "South Korea's parliament impeaches its chief justice",
+          "summary": "In a first for the country, lawmakers voted to impeach Chief Justice Jo Hee-de, sending the case to the Constitutional Court amid disputes over martial-law-linked cases.",
+          "source": "Just Security (via Reuters)",
+          "url": "https://www.justsecurity.org/178053/early-edition-december-10-2026/",
+          "tag": "Asia"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "label": "Business & Markets",
+      "items": [
+        {
+          "title": "Rand steady near R17.37/$ after Fed hike",
+          "summary": "The rand held around R17.37 to the dollar overnight after the US Federal Reserve raised rates by a quarter point and signalled more hikes next year.",
+          "source": "BusinessTech",
+          "url": "https://businesstech.co.za/news/5-things/888378/south-african-city-allegedly-implements-110-electricity-price-increase-overnight-and-end-of-an-era-for-kpmg",
+          "tag": "Rand"
+        },
+        {
+          "title": "Gold drops 1.7% as Brent slips below $90",
+          "summary": "Spot gold fell to about $3,770 an ounce on Thursday while Brent crude eased to roughly $89.44 a barrel.",
+          "source": "Profile News",
+          "url": "https://www.profilenews.com/en/gold-and-oil-prices-today-december-10-2026/",
+          "tag": "Commodities"
+        },
+        {
+          "title": "Petrol and diesel set for another cut in January",
+          "summary": "Early Central Energy Fund data point to 95 petrol falling about R1.79 a litre on 6 January, even after fuel levy relief ends, with diesel also lower.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/petrol-and-diesel-prices-could-drop-again-in-january",
+          "tag": "Fuel"
+        },
+        {
+          "title": "Joburg ends free basic water for most households",
+          "summary": "Since 1 December most Johannesburg households pay R46.80 for the first six kilolitres; registered indigent homes keep free water as the city tries to cut demand.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/11/26/joburg-residents-to-start-paying-for-first-six-kilolitres-of-water",
+          "tag": "Water"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "items": [
+        {
+          "title": "Chiefs and Pirates meet in Carling Knockout final at Moses Mabhida",
+          "summary": "The Soweto rivals clash in Durban on Saturday at 3:30pm. Chiefs have won both their previous cup finals against Pirates at the stadium.",
+          "source": "The Herald",
+          "url": "https://theherald.co.za/sport/soccer/2026-12-10-chiefs-durban-cup-final-record-against-pirates-in-focus-for-carling-ko-blockbuster/",
+          "tag": "Football"
+        },
+        {
+          "title": "Harmanpreet century puts India 112 ahead of Proteas Women",
+          "summary": "India closed day two of the Gqeberha Test on 388-6 in reply to 276, with Harmanpreet Kaur unbeaten on 122. Debutant Caitlin Wyngaard took three wickets.",
+          "source": "SuperSport",
+          "url": "https://supersport.com/cricket/news/b4db76d8-5fea-476d-8edc-4caef0868064/day-2-kaur-puts-in-india-in-front-with-an-imperious-century",
+          "tag": "Cricket"
+        },
+        {
+          "title": "Sharks second in URC, Bulls visit Kings Park next week",
+          "summary": "Four straight wins, including 38-24 over the Stormers, lifted the Sharks to second, a point behind Glasgow. They host the Bulls on 19 December.",
+          "source": "SA Rugby Magazine",
+          "url": "https://www.sarugbymag.co.za/state-of-the-urc-sweet-revenge-for-lions-sharks/",
+          "tag": "Rugby"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech & Science",
+      "items": [
+        {
+          "title": "Time names Anthropic CEO Dario Amodei Person of the Year",
+          "summary": "Time picked Amodei for his role in shaping how AI is changing the world, describing him as a leading voice on both its promise and its risks.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/world/2026-12-10-anthropic-ceo-dario-amodei-named-times-person-of-the-year/",
+          "tag": "AI"
+        },
+        {
+          "title": "BepiColombo's two Mercury orbiters separate",
+          "summary": "The European and Japanese spacecraft split apart late on 9 December and both sent signals home. Health checks continue; science operations are due to begin in April 2027.",
+          "source": "ESA",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+          "tag": "Space"
+        }
+      ]
+    }
+  ]
+}

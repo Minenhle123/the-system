@@ -1,31 +1,34 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T05:14:35+02:00",
-  "lead": "President Ramaphosa has told Parliament he will not resign and that the GNU is intact, while parts of KZN including the central coast face a level 2 storm warning today. Overnight, the US Fed raised rates by a quarter point and signalled more hikes in 2027.",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T05:14:28+02:00",
+  "lead": "Parliament's Phala Phala impeachment committee is back in play after the MK Party and UAT took Ramaphosa's court win to the ConCourt, while Durban steps up beach policing as festive crowds and Saturday's Chiefs-Pirates cup final arrive.",
   "ticker": [
     {
       "label": "USD/ZAR",
-      "value": "17.38",
-      "change": "-0.23%"
+      "value": "17.37"
     },
     {
-      "label": "Brent (US$/bbl)",
-      "value": "89.70",
-      "change": "-1.2%"
+      "label": "GBP/ZAR",
+      "value": "22.67"
     },
     {
-      "label": "WTI (US$/bbl)",
-      "value": "82.01",
+      "label": "EUR/ZAR",
+      "value": "18.91"
+    },
+    {
+      "label": "Gold ($/oz)",
+      "value": "3,770",
+      "change": "-1.7%"
+    },
+    {
+      "label": "Brent ($/bbl)",
+      "value": "89.44",
       "change": "-0.3%"
     },
     {
-      "label": "US Fed rate",
-      "value": "4.00-4.25%",
-      "change": "+0.25pt"
-    },
-    {
-      "label": "SA retail sales (Oct, y/y)",
-      "value": "+2.1%"
+      "label": "Petrol Jan (est.)",
+      "value": "-R1.79/l",
+      "change": "95 ULP"
     }
   ],
   "sections": [
@@ -34,59 +37,58 @@
       "label": "South Africa",
       "items": [
         {
-          "title": "Ramaphosa tells MPs he will not resign, says GNU remains intact",
-          "summary": "Answering an MK Party question in the National Assembly, the president said he holds an electoral mandate backed by GNU parties representing about 70% of voters. Minister Gayton McKenzie also came to his defence.",
+          "title": "Phala Phala impeachment committee revived by ConCourt appeal",
+          "summary": "Parliament's legal adviser says the MK Party and UAT's direct appeal suspends the High Court ruling that set aside the Section 89 panel report, restoring the committee's mandate. It will meet soon to finalise terms of reference.",
           "source": "EWN",
-          "url": "https://www.ewn.co.za/2026/12/09/ramaphosa-rejects-calls-to-resign-insists-gnu-remains-intact",
+          "url": "https://www.ewn.co.za/2026/12/10/impeachment-committee-advised-direct-appeal-to-concourt-has-effectively-restored-its-mandate",
           "tag": "Politics"
         },
         {
-          "title": "Level 2 storm warning for KZN central coast and northern interior today",
-          "summary": "The Weather Service warns of damaging winds, hail, heavy rain and frequent lightning that could cause localised flooding and damage. Expect morning fog inland and a cloudy, warm day with scattered thundershowers.",
-          "source": "The Citizen",
-          "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-10-december-2026/",
-          "tag": "KZN"
+          "title": "Navi Pillay accepts Nobel Peace Prize in Oslo",
+          "summary": "The South African human rights lawyer received the prize at Oslo City Hall on Thursday, warning that the global rule of law is eroding and criticising US sanctions on International Criminal Court officials.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/10/nobel-peace-laureate-navi-pillay-warns-of-eroding-global-rule-of-law",
+          "tag": "Nobel"
         },
         {
-          "title": "Mchunu asks ad hoc committee to withdraw adverse findings",
-          "summary": "The suspended police minister argues the provisional report contradicts itself, lacks links to the evidence and names no specific crime. The committee meets again on 14 December, with its final report due by 31 December.",
-          "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/politics/2026-12-09-no-crime-specified-mchunu-pushes-back-against-flawed-ad-hoc-committee-provisional-report/",
-          "tag": "Parliament"
+          "title": "Constitution marks 30 years since Mandela signed it in Sharpeville",
+          "summary": "Ramaphosa led Thursday's commemoration at Constitution Hill, including a ceremonial signing of the Bill of Rights with Chief Justice Mandisa Maya and the unveiling of a commemorative coin.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/10/ramaphosa-to-observe-30-years-of-sas-constitution"
         },
         {
-          "title": "Durban expects 1.2 million festive visitors and R2.9bn in spending",
-          "summary": "eThekwini is deploying 1,500 officers, a new coastal policing unit and over 700 seasonal beach staff, with 400,000 child ID armbands and more frequent water testing. A park-and-ride will run from the Old Durban Drive-In.",
+          "title": "Batohi faces cross-examination at Madlanga Commission",
+          "summary": "Former NDPP Shamila Batohi denied sharing a witness statement with ex-IDAC head Andrea Johnson, and alleged in an affidavit that Johannesburg prosecutions head Andrew Chauke worked with a criminal syndicate.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/batohi-to-be-cross-examined-on-her-evidence-before-madlanga-commission",
+          "tag": "Courts"
+        },
+        {
+          "title": "Police promise more patrols after tourists' cars stolen at Durban beaches",
+          "summary": "KZN's acting police commissioner pledged greater visibility at North Beach and entertainment areas, as eThekwini deploys 1,500 officers and a new coastal policing unit for about 1.2 million festive visitors.",
           "source": "IOL",
-          "url": "https://iol.co.za/sunday-tribune/news/2026-12-09-durban-expects-12-million-visitors-during-2026-festive-season/",
+          "url": "https://iol.co.za/news/crime-and-courts/2026-12-10-kzn-police-promise-more-visibility-after-tourists-lose-cars-at-durban-beaches/",
           "tag": "KZN"
         },
         {
-          "title": "KZN premier orders GBV protection orders enforced within 24 hours",
-          "summary": "Premier Thami Ntuli says station commanders will be held accountable for serving protection orders and warrants within a day. He also asked for dedicated detectives on the cases of two young children from Verulam and Amaoti.",
+          "title": "Two police officers wounded after Umhlanga jewellery store robbery",
+          "summary": "Suspects robbed a jeweller at Pearls Mall on Thursday morning and fled; two officers were seriously hurt in a shootout. No arrests yet, and a manhunt is under way.",
           "source": "IOL",
-          "url": "https://iol.co.za/sunday-tribune/news/2026-12-09-kzn-premier-orders-24-hour-implementation-of-gbv-court-orders/",
+          "url": "https://iol.co.za/dailynews/news/2026-12-10-two-police-officers-wounded-in-shootout-after-umhlanga-jewellery-robbery/",
           "tag": "KZN"
         },
         {
-          "title": "eThekwini mayor launches 100 days of law-enforcement raids",
-          "summary": "Mayor Mxolisi Phakathi says operations will run citywide through the holidays after 13 arrests in KwaMashu and Inanda. He also flagged water losses of up to 65% and demanded a report on municipal plumbing contractors.",
-          "source": "East Coast Radio",
-          "url": "https://www.ecr.co.za/news/news/ethekwini-mayor-promises-100-days-of-law-enforcement-r/",
-          "tag": "KZN"
-        },
-        {
-          "title": "Durban's abandoned police barracks set for R4bn mixed-use revamp",
-          "summary": "Public Works Minister Dean Macpherson says the central Durban site will become homes and businesses, with a new tender process well advanced. The city is also seeking to evict occupants of a hijacked Lancers Road building.",
-          "source": "East Coast Radio",
-          "url": "https://www.ecr.co.za/news/news/durbans-old-police-barracks-set-for-major-redevelopme/",
-          "tag": "KZN"
-        },
-        {
-          "title": "Parliament confirms suspension of two KZN magistrates",
-          "summary": "MPs confirmed the suspensions of magistrates from KwaDukuza and Pietermaritzburg over misconduct allegations, which remain unproven. Next steps now rest with the justice minister and the Magistrates Commission.",
+          "title": "IFP now leads 18 KZN municipalities, warns partners against infighting",
+          "summary": "After the November local elections the IFP governs five councils outright and 13 through coalitions. It urged partners to put services like water and roads ahead of positions.",
           "source": "IOL",
-          "url": "https://iol.co.za/mercury/news/2026-12-09-parliament-confirms-suspension-of-two-kzn-magistrates-amid-misconduct-allegations/",
+          "url": "https://iol.co.za/news/politics/2026-12-10-ifp-warns-coalition-partners-against-infighting-as-it-takes-control-of-18-kzn-municipalities/",
+          "tag": "KZN"
+        },
+        {
+          "title": "KZN police fire 11 officers; Hawks probe Durban Metro job sales",
+          "summary": "The acting provincial commissioner said 11 officers were dismissed between July and November, and 22 suspects are under investigation over alleged sale of metro police posts.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/crime-and-courts/2026-12-10-your-days-are-numbered-kzn-police-boss-warns-corrupt-cops-as-11-officers-dismissed/",
           "tag": "KZN"
         }
       ]
@@ -96,39 +98,46 @@
       "label": "World",
       "items": [
         {
-          "title": "US Fed raises rates despite White House pressure",
-          "summary": "Chair Kevin Warsh said inflation remains too high and growth is strong. He confirmed governors had received emails from a White House aide urging cuts, which he said mostly echoed the president's public remarks.",
-          "source": "WBAY / CNN",
-          "url": "https://www.wbay.com/2026/12/10/fed-raises-interest-rates-despite-white-house-pressure/",
+          "title": "US shutdown deadline hits tonight as Senate weighs stopgap",
+          "summary": "Funding lapses after Friday unless the Senate passes the House's clean stopgap, approved 344-74, which would fund government to 19 March. Limits on Iran war spending remain a sticking point.",
+          "source": "Political.org",
+          "url": "https://political.org/2026/12/10/shutdown-looms-friday-as-house-passes-stopgap-344-74-and-senate-must-act-before-christmas/",
           "tag": "US"
         },
         {
-          "title": "US House passes stopgap as Friday shutdown deadline nears",
-          "summary": "The House voted 344-74 to fund most of government into March, but its fate in the Senate is unclear. Democrats are pushing to curb funding for the war with Iran, including the naval blockade.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
-          "tag": "US"
-        },
-        {
-          "title": "AfD's Siegmund becomes first far-right German state premier",
-          "summary": "Ulrich Siegmund won Saxony-Anhalt's premiership with 44 votes in a second round, suggesting support from outside his party. Chancellor Merz called it a profound turning point; protests followed in Magdeburg.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt",
-          "tag": "Europe"
-        },
-        {
-          "title": "Houthi strike damages Riyadh's Kingdom Tower, injuring 13",
-          "summary": "A projectile hit the landmark despite Saudi air defences intercepting several missiles, days after a drone attack on another Riyadh tower. The Houthis had declared the building a target the day before.",
-          "source": "The National",
-          "url": "https://www.thenationalnews.com/news/gulf/2026/12/09/at-least-13-injured-as-houthi-attack-damages-landmark-saudi-tower/",
-          "tag": "Middle East"
-        },
-        {
-          "title": "Zelenskyy urges more US pressure on Russia after aid threat",
-          "summary": "Speaking in Helsinki, he called on Washington to pressure Moscow after Trump warned a shutdown would halt foreign aid including to Ukraine. European partners pledged EUR115m for shelters.",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/zelenskyy-urges-u-s-to-pressure-russia-after-trump-threatens-to-cut-aid-to-ukraine",
+          "title": "Putin claims faster gains in Ukraine at year-end news conference",
+          "summary": "Putin said Russia took about 8,100 sq km this year and that capturing all of Donetsk is its main aim. Ukrainian officials and independent mappers dispute the pace of the advance.",
+          "source": "With Ukraine",
+          "url": "https://withua.org/news/ukraine-brief-2026-12-10/",
           "tag": "Ukraine"
+        },
+        {
+          "title": "Rubio calls for immediate 90-day ceasefire in Sudan",
+          "summary": "The US secretary of state called the war a proxy conflict, as the UAE left the four-nation Quad mediation group. Fighting has spread to 13 of Sudan's 18 states.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan",
+          "tag": "Africa"
+        },
+        {
+          "title": "WHO seeks six-month truce to fight DR Congo Ebola outbreak",
+          "summary": "Tedros asked the UN Security Council for a humanitarian pause in eastern DRC, where more than 12,700 cases and 6,300 deaths have been confirmed since May.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak",
+          "tag": "Africa"
+        },
+        {
+          "title": "Up to eight South Sudan areas at risk of famine in 2027",
+          "summary": "A UN-backed hunger monitor doubled the number of at-risk areas for next year's lean season, citing drought, conflict and aid cuts.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/several-areas-of-south-sudan-face-risk-of-famine-in-2027-hunger-monitor",
+          "tag": "Africa"
+        },
+        {
+          "title": "South Korea's parliament impeaches its chief justice",
+          "summary": "In a first for the country, lawmakers voted to impeach Chief Justice Jo Hee-de, sending the case to the Constitutional Court amid disputes over martial-law-linked cases.",
+          "source": "Just Security (via Reuters)",
+          "url": "https://www.justsecurity.org/178053/early-edition-december-10-2026/",
+          "tag": "Asia"
         }
       ]
     },
@@ -137,32 +146,32 @@
       "label": "Business & Markets",
       "items": [
         {
-          "title": "SA retail sales growth slows to 2.1% in October",
-          "summary": "Stats SA data show year-on-year growth easing from a revised 2.5% in September, with sales slipping 0.1% month on month. Mining and manufacturing figures are due today.",
-          "source": "CNBC Africa / Reuters",
-          "url": "https://www.cnbcafrica.com/2026/south-african-retail-sales-rise-2-1-year-on-year-in-october",
-          "tag": "Data"
-        },
-        {
-          "title": "Rand whipsaws on Fed hike, ends near R17.38/$",
-          "summary": "The rand briefly weakened towards R17.51 after the quarter-point US hike to 4.00-4.25% before recovering. The Fed's projections point to two more increases in 2027.",
-          "source": "InvestingCube",
-          "url": "https://www.investingcube.com/forex/usd-zar-in-violent-whipsaws-as-fed-raises-rates-by-25-bps/",
+          "title": "Rand steady near R17.37/$ after Fed hike",
+          "summary": "The rand held around R17.37 to the dollar overnight after the US Federal Reserve raised rates by a quarter point and signalled more hikes next year.",
+          "source": "BusinessTech",
+          "url": "https://businesstech.co.za/news/5-things/888378/south-african-city-allegedly-implements-110-electricity-price-increase-overnight-and-end-of-an-era-for-kpmg",
           "tag": "Rand"
         },
         {
-          "title": "Gold Fields abandons US$25.9bn pursuit of Northern Star",
-          "summary": "The JSE-listed miner withdrew its sweetened cash-and-share proposal after the Australian group refused to open talks. Gold Fields shares rose 2.5% in New York.",
-          "source": "MiningSee / Reuters",
-          "url": "https://www.miningsee.eu/gold-fields-walks-away-from-26-billion-northern-star-pursuit/",
-          "tag": "Mining"
+          "title": "Gold drops 1.7% as Brent slips below $90",
+          "summary": "Spot gold fell to about $3,770 an ounce on Thursday while Brent crude eased to roughly $89.44 a barrel.",
+          "source": "Profile News",
+          "url": "https://www.profilenews.com/en/gold-and-oil-prices-today-december-10-2026/",
+          "tag": "Commodities"
         },
         {
-          "title": "Brent slips below US$90 on US stock build and firmer dollar",
-          "summary": "Brent settled at $89.70, its lowest close in over two weeks, as US crude inventories rose more than expected. Gulf attacks and new Iran sanctions limited the fall.",
-          "source": "The Circuitry",
-          "url": "https://thecircuitry.to/article/oil-falls-as-wti-settles-at-8201-and-brent-at-8970-mxgnsm2j",
-          "tag": "Oil"
+          "title": "Petrol and diesel set for another cut in January",
+          "summary": "Early Central Energy Fund data point to 95 petrol falling about R1.79 a litre on 6 January, even after fuel levy relief ends, with diesel also lower.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/petrol-and-diesel-prices-could-drop-again-in-january",
+          "tag": "Fuel"
+        },
+        {
+          "title": "Joburg ends free basic water for most households",
+          "summary": "Since 1 December most Johannesburg households pay R46.80 for the first six kilolitres; registered indigent homes keep free water as the city tries to cut demand.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/11/26/joburg-residents-to-start-paying-for-first-six-kilolitres-of-water",
+          "tag": "Water"
         }
       ]
     },
@@ -171,25 +180,25 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Chiefs and Pirates meet in Carling Knockout final in Durban on Saturday",
-          "summary": "Chiefs arrive after a league win over Milford and their semi-final upset of Sundowns, while Pirates are still winless in their continental group. The sold-out final is at Moses Mabhida.",
-          "source": "AfricaSoccer",
-          "url": "https://africasoccer.com/chiefs-and-pirates-take-contrasting-form-into-carling-knockout-final/",
+          "title": "Chiefs and Pirates meet in Carling Knockout final at Moses Mabhida",
+          "summary": "The Soweto rivals clash in Durban on Saturday at 3:30pm. Chiefs have won both their previous cup finals against Pirates at the stadium.",
+          "source": "The Herald",
+          "url": "https://theherald.co.za/sport/soccer/2026-12-10-chiefs-durban-cup-final-record-against-pirates-in-focus-for-carling-ko-blockbuster/",
           "tag": "Football"
         },
         {
-          "title": "Kapp and Luus fifties lift Proteas Women to 276 against India",
-          "summary": "Marizanne Kapp top-scored with 60 on her home ground in Gqeberha and debutant Alex Candler made 41 on day one of the one-off Test. India's Satghare took four wickets.",
-          "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/sport/cricket/2026-12-09-kapp-and-luus-keep-sa-in-contention-on-first-day-of-test/",
+          "title": "Harmanpreet century puts India 112 ahead of Proteas Women",
+          "summary": "India closed day two of the Gqeberha Test on 388-6 in reply to 276, with Harmanpreet Kaur unbeaten on 122. Debutant Caitlin Wyngaard took three wickets.",
+          "source": "SuperSport",
+          "url": "https://supersport.com/cricket/news/b4db76d8-5fea-476d-8edc-4caef0868064/day-2-kaur-puts-in-india-in-front-with-an-imperious-century",
           "tag": "Cricket"
         },
         {
-          "title": "Real Madrid win 4-2 at Arsenal; Porto stun Liverpool",
-          "summary": "Mbappe scored twice at the Emirates, while Porto won 2-1 at Anfield. Dortmund beat Inter 2-1 and Lens thrashed Bodo/Glimt 4-0 in Champions League matchday six.",
-          "source": "Reporters At Large",
-          "url": "https://reportersatlarge.com/uefa-champions-league-results-december-2026/",
-          "tag": "Football"
+          "title": "Sharks second in URC, Bulls visit Kings Park next week",
+          "summary": "Four straight wins, including 38-24 over the Stormers, lifted the Sharks to second, a point behind Glasgow. They host the Bulls on 19 December.",
+          "source": "SA Rugby Magazine",
+          "url": "https://www.sarugbymag.co.za/state-of-the-urc-sweet-revenge-for-lions-sharks/",
+          "tag": "Rugby"
         }
       ]
     },
@@ -198,18 +207,18 @@
       "label": "Tech & Science",
       "items": [
         {
-          "title": "AI helps spot possible dwarf planet in public telescope data",
-          "summary": "A Toronto PhD student used Anthropic's Claude to find a candidate object roughly 700-900 km across, also found independently by an MIT team. It has not yet been confirmed as a dwarf planet.",
-          "source": "The Neuron",
-          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/",
-          "tag": "Space"
+          "title": "Time names Anthropic CEO Dario Amodei Person of the Year",
+          "summary": "Time picked Amodei for his role in shaping how AI is changing the world, describing him as a leading voice on both its promise and its risks.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/world/2026-12-10-anthropic-ceo-dario-amodei-named-times-person-of-the-year/",
+          "tag": "AI"
         },
         {
-          "title": "Canva launches Cora, an AI agent that builds whole projects",
-          "summary": "Cora can turn a brief into editable presentations, social posts and campaign material using brand guidelines and connected apps. It is rolling out to Free and Pro users worldwide.",
-          "source": "The Neuron",
-          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/",
-          "tag": "AI"
+          "title": "BepiColombo's two Mercury orbiters separate",
+          "summary": "The European and Japanese spacecraft split apart late on 9 December and both sent signals home. Health checks continue; science operations are due to begin in April 2027.",
+          "source": "ESA",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+          "tag": "Space"
         }
       ]
     }
