@@ -1,48 +1,199 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T05:14:38+02:00",
-  "lead": "Durban hosts a sold-out Soweto derby in today's Knockout Cup final as the city's festive season plan kicks in, while Pretoria eyes a G20 return under the UK after being left out of the US summit.",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T05:14:36+02:00",
+  "lead": "Orlando Pirates retained the Carling Knockout with a 3-1 win over Chiefs in Durban, while MPs demand answers from Lamola over Ambassador Roelf Meyer's unauthorised minerals-and-gas offer to Washington.",
   "ticker": [
-    { "label": "USD/ZAR", "value": "17.61", "change": "flat (Fri a.m.)" },
-    { "label": "JSE Top-40", "value": "Fri a.m.", "change": "-1%" },
-    { "label": "Petrol 95 (Jan, projected)", "value": "R25.91/L inland", "change": "-R0.81" },
-    { "label": "Diesel 0.05% (Jan, projected)", "value": "R29.23/L inland", "change": "-R1.14" },
-    { "label": "Oil", "value": "~$86/bbl" }
+    {
+      "label": "USD/ZAR",
+      "value": "17.61",
+      "change": "flat (Fri a.m.)"
+    },
+    {
+      "label": "Rand, week (BER)",
+      "value": "~R17.56/$",
+      "change": "-0.8%"
+    },
+    {
+      "label": "JSE Top-40",
+      "value": "Fri a.m.",
+      "change": "-1%"
+    },
+    {
+      "label": "Brent",
+      "value": "$85.57",
+      "change": "-5% (Fri)"
+    }
   ],
   "sections": [
-    { "id": "sa", "label": "South Africa", "items": [
-      { "title": "Lamola: SA preparing to rejoin G20 under UK presidency after US exclusion", "summary": "Excluded from this year's US-hosted G20 and the Miami leaders' summit, South Africa will attend London meetings next month and expects allies to object to its absence, the international relations minister said.", "source": "EWN", "url": "https://www.ewn.co.za/2026/12/11/sa-looks-ahead-to-2027-uk-g20-summit-after-being-snubbed-by-washington", "tag": "G20" },
-      { "title": "Durban deploys 480 new metro police constables for festive season", "summary": "The new officers graduated at Kings Park and join a city plan expecting about 1.2 million visitors, R2.9bn in visitor spending, a coastal tourism policing unit and 65 approved events.", "source": "IOL", "url": "https://iol.co.za/ios/news/2026-12-11-480-new-metro-police-officers-deployed-ahead-of-durban-festive-season/", "tag": "KZN" },
-      { "title": "Ntshavheni tells Madlanga Commission Fazel probe could have endangered agents", "summary": "The minister in the Presidency said she asked the suspended intelligence inspector-general to defer his inquiry into a counter-intelligence unit until operations ended, calling it a postponement rather than a refusal.", "source": "Daily Maverick", "url": "https://www.dailymaverick.co.za/article/2026-12-11-intelligence-watchdog-fazels-probe-couldve-negatively-affected-operatives-lives-ntshavheni/", "tag": "Inquiry" },
-      { "title": "High court upholds UCT council's Gaza resolutions in 2-1 ruling", "summary": "The Western Cape High Court dismissed an academic's bid to overturn UCT's 2024 resolutions, including a bar on collaborating with Israeli military-linked research groups. One judge dissented and an appeal is expected.", "source": "Daily Maverick", "url": "https://www.dailymaverick.co.za/article/2026-12-11-brutal-and-genocidal-high-court-upholds-ucts-gaza-resolutions-in-split-decision/", "tag": "Courts" },
-      { "title": "Joburg mayor Mashaba says city has about eight days of cash reserves", "summary": "Johannesburg cannot settle roughly R14bn owed to suppliers and much of R78bn in arrears may be unrecoverable, Mashaba said, ruling out above-inflation tariff hikes and announcing a 100-day plan.", "source": "The Citizen", "url": "https://www.citizen.co.za/news/south-africa/politics/liquidation-not-a-joburg-option-says-mayor-mashaba/", "tag": "Local govt" },
-      { "title": "Magwenya moves to adviser role; diplomat Matheko Letsie named Presidency spokesperson", "summary": "Vincent Magwenya becomes a special adviser to Ramaphosa and stays as spokesperson until 31 January 2027, with Letsie, currently posted in Addis Ababa, taking over on 1 February.", "source": "IOL", "url": "https://iol.co.za/news/south-africa/2026-12-11-presidential-spokesperson-vincent-magwenya-to-take-up-new-role-in-presidency/", "tag": "Presidency" },
-      { "title": "Rhino poacher jailed for effective 55 years over KZN farm killing", "summary": "The Vryheid regional court sentenced a 27-year-old who pleaded guilty to killing a white rhino near Paulpietersburg in July 2025 after guards were held at gunpoint.", "source": "TimesLIVE", "url": "https://www.timeslive.co.za/news/south-africa/2026-12-11-poacher-jailed-for-55-years-for-killing-rhino-on-kzn-farm/", "tag": "KZN" },
-      { "title": "Hot weekend with thundershowers forecast, including parts of KZN", "summary": "The weather service expects very hot conditions in Limpopo and the Northern Cape and scattered storms over the eastern interior. Separately, a Climate Impact Lab study projects about 1,200 extra heat deaths in SA this summer.", "source": "TimesLIVE", "url": "https://www.timeslive.co.za/news/south-africa/2026-12-11-south-africa-braces-for-hot-weekend-with-scattered-thundershowers/", "tag": "Weather" }
-    ] },
-    { "id": "world", "label": "World", "items": [
-      { "title": "Eisenkot sworn in as Israel's prime minister, ending Netanyahu's tenure", "summary": "The Knesset backed the former army chief's government by 58 votes to 50, with Yair Lapid as foreign minister. At least three Palestinians were killed in Gaza and the West Bank in its first hours.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power" },
-      { "title": "US House again votes to end war on Iran; tanker blasts reported in Hormuz", "summary": "A war powers resolution passed 213-208 with four Republican votes, though a similar measure in June did not halt operations. Iran's IRGC said two tankers exploded after hitting mines in the strait.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans", "tag": "Iran" },
-      { "title": "Trump announces holiday ceasefires and big prisoner swap in Ukraine war", "summary": "Trump said Putin agreed to brief truces over New Year and Orthodox Christmas and that 1,702 prisoners per side would be exchanged, while envoy Kushner said considerable work remains on a peace deal.", "source": "Al Jazeera", "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war", "tag": "Ukraine" },
-      { "title": "Navi Pillay accepts Nobel Peace Prize, stands by Gaza findings", "summary": "The South African jurist received the prize in Oslo, defended her UN commission's genocide finding against Israel, and urged support for the International Criminal Court.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize" },
-      { "title": "DR Congo Ebola outbreak passes 13,000 confirmed cases", "summary": "Health ministry data show the Bundibugyo-strain outbreak, declared in Ituri in May, has reached eight provinces, with North Kivu now accounting for more than half of new cases amid fighting.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas", "tag": "Africa" },
-      { "title": "Fighting with gangs displaces thousands near Haiti's capital", "summary": "An offensive in Carrefour on Port-au-Prince's outskirts has displaced more than 2,800 people since 1 December, and UN agencies say aid remains largely insufficient.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege" }
-    ] },
-    { "id": "markets", "label": "Business & Markets", "items": [
-      { "title": "Rand flat near R17.61/$ as markets await November inflation", "summary": "The JSE Top-40 fell about 1% in Friday trade. Stats SA releases November CPI on Tuesday and producer inflation on Thursday, after October PPI jumped to 8.1%.", "source": "MarketScreener (Reuters)", "url": "https://www.marketscreener.com/news/south-african-rand-flat-as-focus-shifts-to-domestic-inflation-readings-next-week-ce7850d8df88f723", "tag": "Rand" },
-      { "title": "Smaller fuel price cut on track for January as levy relief ends", "summary": "Mid-month data point to petrol about 73-81c/L cheaper and diesel R1.14-R1.47/L cheaper, but shrinking over-recoveries and the return of the full fuel levy could still change the outcome.", "source": "BusinessTech", "url": "https://businesstech.co.za/news/energy/888604/big-petrol-price-cut-on-the-cards-for-south-africa-next-month/", "tag": "Fuel" },
-      { "title": "Asian stocks slump on AI bubble worries after Fed rate hike", "summary": "Korea's Kospi and Taiwan's Taiex each fell more than 5% after the Fed raised rates to 4-4.25% and signalled more hikes; the S&P 500 lost 2.9% on Thursday.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors", "tag": "Global" },
-      { "title": "Ramokgopa doubles down on 5,200MW nuclear plan as costs remain unclear", "summary": "The electricity minister called new nuclear non-negotiable while public comment runs to 26 January; Eskom's feasibility estimates range from R390bn to R1.4trn and Treasury's review is pending.", "source": "The Citizen / Moneyweb", "url": "https://www.citizen.co.za/business/ramokgopa-doubles-down-on-nuclear-push-but-hard-questions-remain/", "tag": "Energy" }
-    ] },
-    { "id": "sport", "label": "Sport", "items": [
-      { "title": "Pirates and Chiefs meet in sold-out Knockout Cup final in Durban today", "summary": "Holders Pirates, who have not conceded in the competition, face Chiefs at Moses Mabhida at 15:30 for R6.85m. Road closures apply around the stadium and Kings Park.", "source": "Daily Maverick", "url": "https://www.dailymaverick.co.za/article/2026-12-11-chiefs-and-pirates-clash-in-mega-knockout-cup-final/", "tag": "Football" },
-      { "title": "Sharks host Scarlets in URC; Bulls and Stormers head to France", "summary": "The Sharks play at Kings Park today, while the Bulls take on Montpellier on Saturday and the Stormers visit Bordeaux Bègles on Sunday in the Champions Cup.", "source": "Daily Maverick", "url": "https://www.dailymaverick.co.za/article/2026-12-11-french-fixtures-will-test-south-africas-champions-cup-ambitions/", "tag": "Rugby" },
-      { "title": "Ngidi, Bedingham and Pretorius recalled for Proteas' England Tests", "summary": "Shukri Conrad's squad, led by Temba Bavuma, faces England at the Wanderers from 17 December, Centurion on Boxing Day and Newlands from 3 January; Matthew Breetzke was dropped.", "source": "EWN", "url": "https://www.ewn.co.za/2026/12/06/pretorius-ngidi-and-bedingham-return-as-conrad-names-proteas-test-squad-for-england-series", "tag": "Cricket" },
-      { "title": "Uzbekistan's Sindarov, 21, wins World Chess Championship", "summary": "Javokhir Sindarov beat defending champion Gukesh Dommaraju 7.5-5.5 in Geneva, sealing the title with a draw in game 13.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21", "tag": "Chess" }
-    ] },
-    { "id": "tech", "label": "Tech & Science", "items": [
-      { "title": "Nvidia's Huang pledges new safeguards against chip diversion to China", "summary": "Nvidia would keep ownership of systems it supplies to cloud firms and verify where its GPUs are used, Huang told a House committee, as lawmakers questioned his conduct and prosecutors unsealed a smuggling indictment.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china", "tag": "AI" },
-      { "title": "Researcher claims passport systems in several countries exposed millions", "summary": "A US security researcher says flaws exposed passport and visa data, with Nigeria worst hit and Zambia, Ghana and Ethiopia also listed. Nigeria says the flaws were fixed; the UK is investigating.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak", "tag": "Cybersecurity" }
-    ] }
+    {
+      "id": "sa",
+      "label": "South Africa",
+      "items": [
+        {
+          "title": "MPs demand answers from Lamola over Meyer's unauthorised offer to the US",
+          "summary": "Parliament's international relations committee will send Lamola formal questions after Ambassador Roelf Meyer reportedly offered Washington first rights on key minerals and 20 years of LNG purchases for a G20 invite. Lamola says Meyer had no mandate.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/business/parliament-demands-answers-from-lamola-over-roelf-meyers-letter-to-white-house/",
+          "tag": "Politics"
+        },
+        {
+          "title": "Umhlanga jewellery heist: one suspect killed, two arrested after shootout",
+          "summary": "Two police officers were critically wounded when armed men robbed a jewellery store at an Umhlanga mall on Thursday. Police later intercepted the suspects on Dumisani Makhaye Drive; one died and two were arrested, with others still sought.",
+          "source": "eNCA",
+          "url": "https://www.enca.com/news-top-stories/one-suspect-dead-two-arrested-after-dramatic-umhlanga-robbery-chase",
+          "tag": "KZN"
+        },
+        {
+          "title": "eThekwini approves debt-relief payment plan as debtors' book hits R50bn",
+          "summary": "Councillors backed a special payment plan for residential and business customers running from 16 December to 28 February 2027, with no interest charged while it is honoured. Government departments and state entities are excluded.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/south-africa/kwazulu-natal/2026-12-10-councillors-approve-ethekwini-debt-relief-programme-amid-r50bn-debt-crisis/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Police promise more beach patrols after tourists' cars stolen in Durban",
+          "summary": "KZN police pledged tighter patrols at beaches and nightlife areas after visitors' vehicles were stolen or broken into. The city expects about 1.2 million festive visitors and is deploying 1,500 officers and a new coastal policing unit.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/crime-and-courts/2026-12-10-kzn-police-promise-more-visibility-after-tourists-lose-cars-at-durban-beaches",
+          "tag": "KZN"
+        },
+        {
+          "title": "Treasury tells NSFAS to live within budget as funding gap tops R20bn",
+          "summary": "NSFAS reports a 2026 shortfall of R20.1bn, with universities owed R9.55bn in tuition and TVET colleges needing about R2bn upfront for early 2027. Treasury says the scheme must stay within its R54.3bn allocation.",
+          "source": "Daily Maverick",
+          "url": "https://dailymaverick.co.za/article/2026-12-10-treasury-tells-nsfas-to-live-within-its-budget-as-it-faces-r20bn-hole",
+          "tag": "Education"
+        },
+        {
+          "title": "Academic says ANC can't be trusted to run a credible 2027 conference",
+          "summary": "Dr Lucky Mathebula argued the ANC should hold a consultative conference first and let members vote directly for top leaders, citing branch-buying claims raised around the Madlanga Commission, ahead of the December 2027 elective conference.",
+          "source": "eNCA",
+          "url": "https://www.enca.com/news-top-stories-videos/anc-cannot-trust-itself-hold-credible-elective-conference-says-academic",
+          "tag": "Politics"
+        },
+        {
+          "title": "Level 2 thunderstorm warning for several provinces, including parts of KZN",
+          "summary": "The Weather Service warned of severe thunderstorms on Sunday across Limpopo, Gauteng, Mpumalanga, the Free State, North West and north-western KZN. The rest of KZN can expect cloudy weather with scattered showers.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-13-december-2026/",
+          "tag": "Weather"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World",
+      "items": [
+        {
+          "title": "Trump says Putin agreed to two holiday ceasefires in Ukraine",
+          "summary": "The truces would run 31 Dec-2 Jan and 6-8 Jan, alongside a swap of 3,404 prisoners. Zelensky backs the idea but wants 24-26 December included, which Moscow has not yet accepted.",
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays",
+          "tag": "Ukraine"
+        },
+        {
+          "title": "Iran widens attacks on shipping beyond the Strait of Hormuz",
+          "summary": "Tehran's campaign now threatens the Gulf of Oman and Fujairah anchorage, and it warned ships calling at Israeli ports of restrictions from 1 January. Brent still fell about 5% on Friday as the US blockade continues.",
+          "source": "Investing.com",
+          "url": "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-shipping-as-tehran-tightens-hormuz-restrictions-5083324",
+          "tag": "Middle East"
+        },
+        {
+          "title": "Houthi-run media say dozens killed in Saudi strike on Yemen detention site",
+          "summary": "Houthi outlets reported more than 50 deaths in a Saudi strike in Saada, figures not independently verified, while the coalition said it intercepted missiles and drones aimed at Riyadh.",
+          "source": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-12-2026",
+          "tag": "Yemen"
+        },
+        {
+          "title": "US reportedly offered Cuba's leaders exile in Turkey",
+          "summary": "The New York Times reported that senior officials including Díaz-Canel and Raúl Castro were offered exile, with an implied threat of military action. Washington hasn't confirmed it; Cuba's embassy said outside offers or threats change nothing.",
+          "source": "CBS News Miami",
+          "url": "https://www.cbsnews.com/miami/news/report-us-offered-cuban-officials-exile-turkey-diaz-canel-raul-castro-nyt-miami-reaction/",
+          "tag": "Americas"
+        },
+        {
+          "title": "Somali military aircraft crash kills all 13 aboard amid Baidoa fighting",
+          "summary": "The army aircraft went down returning to Mogadishu from Baidoa, where clashes with forces of a former regional leader have killed up to 100 people since Sunday. The cause has not been given.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13",
+          "tag": "Africa"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "label": "Business & Markets",
+      "items": [
+        {
+          "title": "Rand slips 0.8% on the week; November CPI due Tuesday",
+          "summary": "The rand ended the week near R17.56/$, weaker than R17.36 at the start of December. November consumer inflation is due Tuesday and producer inflation on Thursday.",
+          "source": "MarketScreener (Reuters)",
+          "url": "https://www.marketscreener.com/news/south-african-rand-flat-as-focus-shifts-to-domestic-inflation-readings-next-week-ce7850d8df88f723",
+          "tag": "Rand"
+        },
+        {
+          "title": "Weaker rand blunts the benefit of cheaper oil for January fuel",
+          "summary": "Brent fell from about $92 to roughly $85 a barrel in December, but the BER notes a meaningful pump-price cut also needs a firmer rand, which hasn't materialised.",
+          "source": "Daily Investor",
+          "url": "https://dailyinvestor.com/finance/169754/tables-turn-on-south-africas-rand-2/",
+          "tag": "Fuel"
+        },
+        {
+          "title": "US sends SA list of demands as Agoa benefits near year-end expiry",
+          "summary": "Trade Minister Parks Tau said Pretoria was still reviewing the US letter on issues affecting duty-free access, with poultry and pork market access central to talks. He wouldn't say whether benefits will survive.",
+          "source": "BusinessTech",
+          "url": "https://businesstech.co.za/news/government/888096/united-states-gives-south-africa-another-deadline-2/",
+          "tag": "Trade"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "items": [
+        {
+          "title": "Pirates beat Chiefs 3-1 in Durban to retain the Carling Knockout",
+          "summary": "Yanela Mbuthuma starred at Moses Mabhida as Pirates won their first trophy of the season under Abdeslam Ouaddou. Wandile Duba scored Chiefs' goal from the penalty spot.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/sport/soccer/2026-12-12-mbuthuma-brace-leads-pirates-to-carling-cup-glory-over-chiefs/",
+          "tag": "Football"
+        },
+        {
+          "title": "Sharks run in eight tries to thrash Scarlets 48-14",
+          "summary": "Phepsi Buthelezi and Makazole Mapimpi scored two tries each in the Challenge Cup win in Durban.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/rugby/match/_/gameId/604321/league/272073",
+          "tag": "Rugby"
+        },
+        {
+          "title": "Bulls hold off Montpellier fightback to win 29-26 in France",
+          "summary": "The Bulls led 29-14 at half-time but went scoreless after the break, keeping their unbeaten Champions Cup run. Marcell Coetzee was player of the match; the Bulls face the Sharks next Saturday.",
+          "source": "IOL",
+          "url": "https://iol.co.za/sport/rugby/urc/2026-12-12-bulls-survive-montpellier-fightback-to-maintain-unbeaten-champions-cup-run/",
+          "tag": "Rugby"
+        },
+        {
+          "title": "Premier League: City and Chelsea share six goals; Liverpool held by Leeds",
+          "summary": "Manchester City drew 3-3 with Chelsea and Liverpool were held 0-0 by Leeds on Saturday, while Newcastle won 3-0 at Ipswich and Brentford won 2-0 at Fulham.",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
+          "tag": "Football"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech & Science",
+      "items": [
+        {
+          "title": "Cyberattacks hit unemployment systems in at least 17 US states",
+          "summary": "Attacks since 4 December forced several states, including Texas, Maryland and New Jersey, to take benefit portals offline, and a federal criminal investigation has reportedly been opened.",
+          "source": "WSB-TV",
+          "url": "https://www.wsbtv.com/news/trending/ai-attacks-hit-unemployment-systems-least-17-states-some-take-systems-offline/ODTAWF5N75B6XP6LNHJLHPNCMU/",
+          "tag": "Cyber"
+        }
+      ]
+    }
   ]
 }
