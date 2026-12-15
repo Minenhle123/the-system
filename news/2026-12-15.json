@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T05:14:40+02:00",
+  "lead": "November inflation figures and a Constitutional Court ruling on the legal test for consent in rape cases both land today, as Parliament demands to see Ambassador Roelf Meyer's unsanctioned proposal to Washington. Abroad, the US-hosted G20 wraps up in Miami.",
+  "ticker": [
+    {
+      "label": "USD/ZAR (Mon a.m.)",
+      "value": "17.47"
+    },
+    {
+      "label": "SA 2035 bond yield",
+      "value": "8.52%",
+      "change": "-1.5bp"
+    },
+    {
+      "label": "Gold (spot)",
+      "value": "$3,663",
+      "change": "-1.8%"
+    },
+    {
+      "label": "Brent crude",
+      "value": "$84.78"
+    },
+    {
+      "label": "SA CPI Nov (forecast)",
+      "value": "5.4%"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sa",
+      "label": "South Africa",
+      "items": [
+        {
+          "title": "ConCourt to rule today on whether an unreasonable belief in consent can excuse rape",
+          "summary": "The apex court decides whether to confirm a High Court finding, brought by the Embrace Project, that could replace the subjective consent test in rape trials with an objective one, potentially affecting conviction rates.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/14/constitutional-court-set-to-deliver-landmark-ruling-on-consent-test-in-south-african-rape-cases",
+          "tag": "Courts"
+        },
+        {
+          "title": "Parliament wants full details of Meyer's minerals-and-gas pitch to the US",
+          "summary": "The international relations committee has asked Minister Lamola for the document. Lamola says Meyer had no mandate, while the Minerals Council says the row is for government to settle. AGOA duty-free access ends this month.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/14/international-relations-committee-full-details-needed-of-meyer-s-trade-proposal-to-us",
+          "tag": "Politics"
+        },
+        {
+          "title": "NPA head tells Madlanga commission there is no rogue unit in Idac",
+          "summary": "Andy Mothibi said any wrongdoing was confined to a few individuals, not the investigating directorate as a whole, and said he was told verbally, without seeing evidence, about the arrest of police chief Fannie Masemola.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-14-no-rogue-unit-in-idac-npa-head-tells-madlanga-commission/",
+          "tag": "Inquiry"
+        },
+        {
+          "title": "Khanyile July unrest judgment pushed to February 2027",
+          "summary": "The Durban Regional Court postponed judgment in Bonginkosi Khanyile's incitement case to 15-16 February because of a congested court roll; the lengthy ruling needs two days to deliver.",
+          "source": "IOL",
+          "url": "https://iol.co.za/mercury/news/2026-12-14-bonginkosi-khanyiles-july-unrest-judgment-postponed-to-february-2027/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Soweto derby final pumped an estimated R382m into Durban's economy",
+          "summary": "eThekwini says Saturday's Carling Knockout final at Moses Mabhida generated about R110m in direct spending and supported some 550 jobs. The city expects around 1.2 million festive-season visitors.",
+          "source": "IOL",
+          "url": "https://iol.co.za/dailynews/city-watch/2026-12-14-soweto-derby-final-generated-r382m-for-durban-says-ethekwini/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Two former eThekwini officials return to work in Mayor Phakathi's office",
+          "summary": "Thembinkosi Ngcobo has been named the MK Party mayor's political adviser, and Philip Sithole is reportedly his chief of staff. Both left the municipality under the previous administration.",
+          "source": "IOL",
+          "url": "https://iol.co.za/mercury/news/2026-12-14-former-ethekwini-officials-appointed-to-mayor-phakathis-office/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Robberies at La Lucia Mall and Phoenix Plaza raise festive security worries",
+          "summary": "Two armed robberies at Durban malls within three days follow November incidents at Gateway and Woodburn. Security experts differ on whether it is a seasonal spike and call for closer police-mall cooperation.",
+          "source": "IOL",
+          "url": "https://iol.co.za/thepost/news/2026-12-14-durban-mall-robberies-raise-festive-season-security-concerns/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Manamela: money is the biggest hurdle for the 2027 academic year",
+          "summary": "Universities expect about 232,000 first-time students, but the R52.55bn student funding allocation falls short of demand, the higher education minister said. Projected TVET enrolment drops by about 93,000.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-14-our-biggest-challenge-is-money-manamela-on-2027-academic-year/",
+          "tag": "Education"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World",
+      "items": [
+        {
+          "title": "G20 in Miami: US signs trade deals as Putin joins by video",
+          "summary": "Trump said he was signing trade agreements with India and Vietnam at the two-day summit, which ends today. Putin takes part remotely while Ukraine's Zelenskyy was not invited; South Africa was excluded.",
+          "source": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/bilateral-trade-negotiations/trump-confirms-signing-of-india-us-trade-deal-at-g20-leaders-summit-in-miami",
+          "tag": "G20"
+        },
+        {
+          "title": "Israel approves state inquiry into October 7 failures",
+          "summary": "Prime Minister Gadi Eisenkot's cabinet backed an independent commission that will examine pre-attack decisions, including under his predecessor Netanyahu, whose Likud party called it politically biased.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures"
+        },
+        {
+          "title": "Earthquake in China's Gansu province kills dozens",
+          "summary": "A quake of magnitude 5.4-5.8 struck Huining county; early state media reports put the toll at 39 with 88 injured, and later reports raised the death toll.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+        },
+        {
+          "title": "UK blames Russia's FSB for a cyberattack on its energy sector",
+          "summary": "London says the June attack had limited impact and sanctioned the FSB unit it holds responsible, which it also links to a 2025 attack on Poland's energy system.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector"
+        },
+        {
+          "title": "Former Canadian PM and G20 founder Paul Martin dies at 88",
+          "summary": "Martin led Canada from 2003 to 2006 and, as finance minister, turned deficits into surpluses. He helped create the G20 in 1999 and chaired its first meeting.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "label": "Business & Markets",
+      "items": [
+        {
+          "title": "November inflation due today, with a rise to 5.4% expected",
+          "summary": "Economists polled by Reuters expect consumer inflation to climb from October. The rand traded near R17.47/$ on Monday morning; producer inflation follows on Thursday.",
+          "source": "IUX24 / Reuters",
+          "url": "https://www.iux24.com/news/south-african-rand-edges-lower-ahead-of-key-november-inflation-data-releases-20261214/",
+          "tag": "Data"
+        },
+        {
+          "title": "Gold drops 1.8% while Brent holds near $85",
+          "summary": "Spot gold fell to about $3,663 an ounce on Monday, while Brent crude settled at $84.78 a barrel after briefly touching $85.48.",
+          "source": "Profile News",
+          "url": "https://www.profilenews.com/en/gold-and-oil-prices-today-december-14-2026/",
+          "tag": "Commodities"
+        },
+        {
+          "title": "Mining bosses say mineral rights remain secure amid Meyer row",
+          "summary": "The Minerals Council said the controversy over the ambassador's reported offer of critical minerals access and up to $31bn in US LNG purchases is for government to resolve.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/2026-12-14-mine-bosses-break-silence-on-roelf-meyers-us-proposal/",
+          "tag": "Mining"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "items": [
+        {
+          "title": "Sundowns face PSG in the Intercontinental Cup final in Doha",
+          "summary": "Masandawana reached the final after a 0-0 draw and 5-4 shootout win over Palmeiras, with Ronwen Williams saving two penalties. The final is set for Wednesday at Ahmad Bin Ali Stadium.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50763126/mamelodi-sundowns-palmeiras-intercontinental-cup-psg",
+          "tag": "Football"
+        },
+        {
+          "title": "Proteas women turn to ODIs against India after drawn Test",
+          "summary": "The one-off Test in Gqeberha ended with India on 103/6 chasing 178. The three-match ODI series starts on Wednesday at Boland Park in Paarl.",
+          "source": "Daily Maverick",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-14-proteas-fall-short-of-test-win-but-gain-valuable-experience-heading-into-odi-contest/",
+          "tag": "Cricket"
+        },
+        {
+          "title": "Premier League: Arsenal beat Bournemouth, Villa hit Coventry for six",
+          "summary": "Arsenal won 4-1 and Aston Villa thrashed Coventry 6-0 on Sunday, while Crystal Palace edged Manchester United 2-1. Liverpool were held 0-0 by Leeds on Saturday.",
+          "source": "Football Web Pages",
+          "url": "https://www.footballwebpages.co.uk/premier-league/fixtures-results",
+          "tag": "Football"
+        },
+        {
+          "title": "Sharks host Bulls in URC this Saturday",
+          "summary": "The United Rugby Championship resumes with round seven, with the Sharks meeting the Bulls and the Stormers taking on the Lions on 19 December.",
+          "source": "All.Rugby",
+          "url": "https://all.rugby/tournament/urc/fixtures-results",
+          "tag": "Rugby"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech & Science",
+      "items": [
+        {
+          "title": "Meta apps hit by outage across several regions",
+          "summary": "Users of Facebook, Instagram, WhatsApp and Messenger reported trouble logging in, loading and sending content, with over 32,000 Instagram complaints in the US alone. The cause was not immediately known.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/14/facebook-instagram-whatsapp-users-report-disruptions",
+          "tag": "Tech"
+        },
+        {
+          "title": "Australia presses AI bosses for human oversight amid cyberattack wave",
+          "summary": "Anthony Albanese met OpenAI, Anthropic and Alphabet chiefs at the G20 after hacks hit Woolworths, Australia Post and others, and sought Australian access to frontier models for defence.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate",
+          "tag": "AI"
+        }
+      ]
+    }
+  ]
+}
