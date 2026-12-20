@@ -1,11 +1,12 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T05:14:32+02:00",
-  "lead": "Former eThekwini mayor Zandile Gumede is set to return to the KZN Legislature for the MK Party, while Nersa has signed off on roughly 8.8% electricity tariff hikes for 2027. KZN is under a level 2 thunderstorm warning today.",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T05:14:35+02:00",
+  "lead": "Durban and much of KZN remain under a level 4 thunderstorm warning until late tonight after rain flooded roads on Saturday, and a search continues for a 14-year-old swept out to sea at Port Edward. In Johannesburg, the Proteas resume on 160/2 chasing 551 against England.",
   "ticker": [
     {
       "label": "USD/ZAR",
-      "value": "17.68"
+      "value": "17.68",
+      "change": "-0.1%"
     },
     {
       "label": "EUR/ZAR",
@@ -16,23 +17,24 @@
       "value": "22.61"
     },
     {
-      "label": "JSE All Share",
-      "value": "107,358",
-      "change": "-0.16%"
-    },
-    {
       "label": "Brent",
-      "value": "$87.43",
-      "change": "+3.35%"
+      "value": "$90.02",
+      "change": "+0.40%"
     },
     {
       "label": "Gold",
-      "value": "$3,714",
-      "change": "+2.06%"
+      "value": "$3,678",
+      "change": "-1.52%"
     },
     {
-      "label": "CPI (Nov)",
-      "value": "5.4%"
+      "label": "Platinum",
+      "value": "$1,321",
+      "change": "+0.10%"
+    },
+    {
+      "label": "SA 2035 bond",
+      "value": "8.49%",
+      "change": "+2bp"
     }
   ],
   "sections": [
@@ -41,60 +43,58 @@
       "label": "South Africa",
       "items": [
         {
-          "title": "Zandile Gumede tipped to return to KZN Legislature for MK Party",
-          "summary": "MK insiders say the former Durban mayor has been deployed to the provincial legislature, with some floating her as a future premier. She is still on trial over the alleged R320m Durban Solid Waste tender and denies wrongdoing.",
+          "title": "KZN level 4 storm warning runs until late Sunday; Durban roads flooded",
+          "summary": "The Weather Service warning for heavy rain, hail and damaging winds covers eThekwini and much of the province until 22:59 tonight, shifting to the north-east today. eThekwini put disaster teams on alert after flooding on Durban South roads.",
+          "source": "The Witness",
+          "url": "https://witness.co.za/news/2026/12/19/stormy-weekend-ahead-as-kzn-hit-with-level-4-weather-warning/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Teen missing after rip currents hit youth camp group at Port Edward",
+          "summary": "Lifeguards and a surfer pulled eight teenagers from the water at TO Strand Beach on Friday, but a 14-year-old is still missing. The NSRI found no sign of the teen in an air, sea and shore search; police are continuing.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/2026-12-19-teenager-missing-after-eight-people-rescued-from-rip-currents-at-port-edward-beach/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Durban motorists told to avoid flooded N3 stretches and low-lying roads",
+          "summary": "The city urged residents to stay off swollen rivers and stormwater channels, drive slowly with lights on and stay indoors where possible. Small-boat launches should be delayed and beachgoers should stay alert.",
+          "source": "Southlands Sun",
+          "url": "https://www.citizen.co.za/southlands-sun/news-headlines/2026/12/19/roads-flooded-as-ethekwini-issues-level-4-weather-warning/",
+          "tag": "KZN"
+        },
+        {
+          "title": "SARS demands R1.26bn from businessman over his company's tax debt",
+          "summary": "SARS has told Zhong Zhaung he will be held personally liable for the debt of Handy Panda IT Solution unless he pays within 10 business days. It could seize money owed to him or seek a judgment to attach his assets.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-19-sars-seeks-to-recover-r126bn-from-businessman-zhong-zhaung/"
+        },
+        {
+          "title": "Suspended intelligence inspector-general takes Ramaphosa to court",
+          "summary": "Imtiaz Fazel wants the Pretoria High Court to overturn his 2025 suspension and the withdrawal of his security clearance. He also argues that parts of the intelligence laws giving the executive power over his office are unconstitutional.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-18-suspended-intelligence-watchdog-boss-challenges-ramaphosas-powers/",
+          "tag": "Courts"
+        },
+        {
+          "title": "Ex-cop Fannie Nkosi denied bail again, will stay in custody until January",
+          "summary": "The Pretoria North Magistrate's Court turned down the former SAPS sergeant, who faces 24 charges including firearm offences and money laundering. He was arrested by the Madlanga commission's task team in April and returns to court on 28 January.",
           "source": "IOL",
-          "url": "https://iol.co.za/dailynews/news/2026-12-18-zandile-gumedes-political-comeback-former-ethekwini-mayor-tipped-for-kzn-legislature/",
-          "tag": "KZN"
+          "url": "https://iol.co.za/news/crime-and-courts/2026-12-18-fannie-nkosi-to-spend-christmas-behind-bars-after-court-denies-him-bail/",
+          "tag": "Courts"
         },
         {
-          "title": "Nersa approves average 8.8% electricity increase for 2027",
-          "summary": "Eskom's direct customers face an 8.83% rise from April 2027 and municipal customers 8.84% from July. The increases are slightly lower than this year's but still well above inflation.",
-          "source": "eNCA",
-          "url": "https://www.enca.com/business-news-top-stories/electricity-bills-set-climb-again-nersa-approves-2027-increases",
-          "tag": "Electricity"
+          "title": "Hawks arrest Mogalakwena municipal manager over R71m in legal invoices",
+          "summary": "Montengo Maluleka, already on bail over a fleet contract, faces fraud, corruption and money laundering charges linked to payments to a law firm. His bail hearing is set for Monday in Mokopane.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/crime-and-courts/2026-12-18-mogalakwena-municipal-manager-faces-second-arrest-as-hawks-probe-r71m-legal-invoice-irregularities/"
         },
         {
-          "title": "KZN on level 2 alert for severe thunderstorms today",
-          "summary": "The weather service warns of possible localised flooding of roads and bridges, hail and wind damage across KwaZulu-Natal on Saturday, with hot, humid conditions in the northeast and heatwave conditions inland.",
-          "source": "The Citizen",
-          "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-19-december-2026/",
-          "tag": "KZN"
-        },
-        {
-          "title": "Lamola says Roelf Meyer's US trade offer was never authorised",
-          "summary": "The international relations minister told MPs that the ambassador's 7 December proposal, which floated mineral access and gas purchases, was sent without approval and is not a binding offer. Meyer has apologised.",
-          "source": "eNCA",
-          "url": "https://www.enca.com/news/trade-proposal-was-sent-without-approval-lamola-roelf-meyer-non-paper",
+          "title": "MK Party's year of leadership churn under Zuma",
+          "summary": "A Sunday Times review tracks repeated changes at the top of the party in 2026, including several chief whips, eight secretaries-general to date and Duduzane Zuma's installation as first deputy president.",
+          "source": "Sunday Times",
+          "url": "https://www.timeslive.co.za/politics/2026-12-19-mk-party-revolving-door-hits-warp-speed/",
           "tag": "Politics"
-        },
-        {
-          "title": "NSFAS shortfall eases to R12.2bn but 2027 funding still tight",
-          "summary": "The bursary scheme has 1.4 million new applications for 2027 against an indicated R52.55bn allocation, and will prioritise continuing students. Provisional decisions for new applicants are due by 10 January.",
-          "source": "Mail & Guardian",
-          "url": "https://mg.co.za/news/south-africa/2026-12-17-nsfas-funding-crisis-leaves-students-and-parents-facing-uncertainty-ahead-of-2027/",
-          "tag": "Education"
-        },
-        {
-          "title": "Suspect charged after missing Umhlanga teen found dead",
-          "summary": "Police say a man confessed and led them to the body of 19-year-old Aphiwe Msani, who disappeared in Umhlanga on 13 December. He faces rape and murder charges, and police are checking whether others were involved.",
-          "source": "eNCA",
-          "url": "https://www.enca.com/news/body-aphiwe-msani-found-days-after-going-missing-umhlanga",
-          "tag": "KZN"
-        },
-        {
-          "title": "Tongaat Hulett rescue moves forward with conditional state approval",
-          "summary": "The trade department has conditionally approved the IDC's stake in the sugar producer's rescue vehicle, and the IDC added R350m in funding to pay growers. About 2,600 direct jobs are at stake.",
-          "source": "IOL",
-          "url": "https://iol.co.za/business/2026-12-14-tongaat-hulett-rescue-deal-moves-closer-to-saving-thousands-of-jobs/",
-          "tag": "KZN"
-        },
-        {
-          "title": "Five Limpopo police officers arrested over alleged roadblock bribes",
-          "summary": "The officers were detained on the N1 near Polokwane early on Friday, accused of soliciting bribes at an unauthorised roadblock. The provincial commissioner condemned the alleged conduct.",
-          "source": "The Citizen",
-          "url": "https://www.citizen.co.za/news/in-case-you-missed-it-18-december-2026/",
-          "tag": "Crime"
         }
       ]
     },
@@ -103,46 +103,41 @@
       "label": "World",
       "items": [
         {
-          "title": "Iran strikes record number of tankers in a single day",
-          "summary": "Iran hit at least eight tankers in the Gulf within 24 hours, six of them carrying crude, the most since the US-Israel war with Iran began.",
+          "title": "UN Security Council fails to choose a new secretary-general",
+          "summary": "After 11 rounds of voting, no candidate won the backing of all five permanent members, the first such deadlock since 1961. Diplomats say an interim chief may be named before Guterres leaves on 31 December.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
-          "tag": "Middle East"
+          "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
         },
         {
-          "title": "At least 15 migrants die as boat sinks off Lampedusa",
-          "summary": "A dinghy carrying 49 people from Libya struck rocks off the Italian island early on Friday; 32 were rescued and two are missing. The IOM counts over 1,200 deaths on the route this year.",
+          "title": "Trump warns South Korea he may pull US troops over trade gap",
+          "summary": "Meeting President Lee Jae Myung at Mar-a-Lago, Trump cited a $90bn trade deficit and said US forces could leave without a deal. About 28,500 US troops are based in South Korea, and Congress limits cuts.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants",
-          "tag": "Europe"
+          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
         },
         {
-          "title": "Romania says it thwarted Russian-linked sabotage plots",
-          "summary": "The defence ministry says it stopped several attempts since late November targeting a NATO airbase, arms makers and energy sites, mostly using recruits contacted on Telegram. Moscow denies waging hybrid war.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts",
-          "tag": "Europe"
+          "title": "France deploys 70,000 police as cost-of-living protests spread",
+          "summary": "Officials counted about 73,000 protesters nationwide on Saturday and around 370 temporary detentions. City-centre demonstrations were banned, and a Paris court allowed only a static rally on the city's outskirts.",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/19/france-deploys-70000-police-officers-for-nationwide-protests-amid-ban-on-city-centre-demon"
         },
         {
-          "title": "Mauritius and UK agree roadmap on Chagos Islands",
-          "summary": "Prime Minister Navin Ramgoolam says a settlement could come within two months, with a delegation heading to London early next year. Terms have not been released after the earlier deal was suspended in April.",
+          "title": "Protesters attack ruling party headquarters in Albania's capital",
+          "summary": "Police in Tirana used tear gas and water cannon after demonstrators set fire to the entrance of PM Edi Rama's Socialist Party offices. The months-long protest movement is now calling for Rama to resign.",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/19/violence-erupts-in-tirana-as-anti-government-protesters-target-ruling-party-headquarters"
+        },
+        {
+          "title": "UN renews DR Congo peacekeeping mission for another year",
+          "summary": "The Security Council voted unanimously to extend the mission to December 2027 with up to 11,500 troops. It also called on M23 to halt its offensive and on Rwanda to withdraw its forces.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm",
+          "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year",
           "tag": "Africa"
         },
         {
-          "title": "Nigeria hit by nationwide blackout after double grid collapse",
-          "summary": "The national grid failed twice in 24 hours, which the system operator blamed on a sudden loss of generation. Restoration work was under way.",
+          "title": "Sara Duterte accepts removal as Philippine vice president",
+          "summary": "Convicted by the Senate impeachment court of amassing unexplained wealth and barred from public office, Duterte asked supporters not to protest. She still says the trial was rigged and may challenge it in the Supreme Court.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours",
-          "tag": "Africa"
-        },
-        {
-          "title": "Chad's aid needs grow as Sudan refugees keep arriving",
-          "summary": "The UN says Chad now hosts about 1.4 million refugees, more than 900,000 of them from Sudan, as tens of thousands more flee the conflict.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un",
-          "tag": "Africa"
+          "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest"
         }
       ]
     },
@@ -151,25 +146,29 @@
       "label": "Business & Markets",
       "items": [
         {
-          "title": "SA inflation climbs to 5.4%, highest since early 2024",
-          "summary": "Consumer inflation rose from 5.2% in October to 5.4% in November, driven by fuel, with transport inflation at 15.6%.",
-          "source": "BusinessTech Africa",
-          "url": "https://www.businesstechafrica.co.za/article/breaking-news-today-friday-18-december-2026",
-          "tag": "Economy"
+          "title": "Rand eases to about R17.68/$ as oil climbs into year-end",
+          "summary": "The rand slipped about 0.1% on Friday as higher oil prices and thin holiday trade weighed on emerging markets. The 2035 government bond yield rose 2 basis points to 8.49%.",
+          "source": "IUX Markets",
+          "url": "https://www.iux24.com/news/south-african-rand-weakens-slightly-as-rising-oil-prices-and-year-end-trading-caution-weigh-on-emerging-markets-20261218/"
         },
         {
-          "title": "Rand near R17.68/$ as commodities rally",
-          "summary": "The JSE All Share slipped 0.16% on Thursday, while gold, platinum and Brent crude all rose sharply on Friday morning amid Gulf tensions.",
-          "source": "BusinessTech Africa",
-          "url": "https://www.businesstechafrica.co.za/article/breaking-news-today-friday-18-december-2026",
-          "tag": "Markets"
+          "title": "Brent settles near $90 while gold drops 1.5%",
+          "summary": "February Brent ended Friday at $90.02 a barrel, up 0.4%, and gold futures fell to $3,677.90 an ounce. Platinum edged up to $1,320.60.",
+          "source": "The Edge",
+          "url": "https://edgeconsultancykw.com/commodities-wrap-18-december-2026/"
         },
         {
-          "title": "Kamoa Copper told to cancel mining tender in DRC",
-          "summary": "A Congolese regulator ordered the Ivanhoe-linked mine to scrap an open-pit services tender, citing suspected front companies, which could affect expansion plans.",
-          "source": "BusinessTech Africa",
-          "url": "https://www.businesstechafrica.co.za/article/breaking-news-today-friday-18-december-2026",
-          "tag": "Mining"
+          "title": "Cosatu says Eskom's 8.83% tariff hike adds to household strain",
+          "summary": "The federation welcomed Eskom's recovery from load shedding but wants an end to above-inflation increases and urgent action on the R128bn that municipalities owe Eskom. The new tariffs apply from April 2027.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/south-africa/2026-12-18-cosatu-warns-of-electricity-price-as-883-eskom-tariff-hike-hits-consumers/",
+          "tag": "Energy"
+        },
+        {
+          "title": "National Lottery licence fight heads for appeal in the new year",
+          "summary": "Minister Parks Tau and operator Sizekhaya are seeking leave to appeal after the High Court set aside the award of the eight-year licence. Sizekhaya took over from Ithuba in June.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/business/2026-12-19-bruising-lottery-litigation-looms-in-new-year/"
         }
       ]
     },
@@ -178,31 +177,24 @@
       "label": "Sport",
       "items": [
         {
-          "title": "England take 310-run lead over Proteas at the Wanderers",
-          "summary": "South Africa were bowled out for 150 in reply to 372, with Sonny Baker taking 3-18. England closed day two on 88/2, with debutant Asa Tribe and Joe Root unbeaten.",
-          "source": "Daily Maverick",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-18-englands-bowlers-show-up-proteas-on-chastening-day-for-home-team/",
+          "title": "Proteas 160/2 chasing 551 after Ackerman century at the Wanderers",
+          "summary": "Marques Ackerman reached 100 off 87 balls and is unbeaten on 108 going into day four. England declared at tea with Joe Root on 148 not out, leaving South Africa 391 runs short.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/sport/cricket/2026-12-19-ackermans-stunning-blitz-gives-sa-the-chance-to-dream-of-a-miracle/",
           "tag": "Cricket"
         },
         {
-          "title": "Chiefs and AmaZulu in Betway Premiership action today",
-          "summary": "Kaizer Chiefs visit Marumo Gallants in Rustenburg at 15:30, and AmaZulu host Kruger United at Moses Mabhida at 18:00. Durban City face Chippa United in Chatsworth on Sunday.",
-          "source": "Soccer Bullet",
-          "url": "https://www.soccerbullet.co.za/betway-premiership-all-remaining-fixtures-in-december-2026/",
-          "tag": "Football"
+          "title": "Bulls end Sharks' 10-match home winning run at a soaked Kings Park",
+          "summary": "The Bulls won the URC derby 23-14 after kick-off was delayed about two and a half hours by rain. Tries by Coetzee and Moodie put them 17-0 up at the break before Sharks tries from Mbatha and Siyaya.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/sport/rugby/urc-result-bulls-snap-sharks-10-match-winning-streak-at-soppy-kings-park/",
+          "tag": "Rugby"
         },
         {
-          "title": "PSG beat Sundowns to keep Intercontinental Cup",
-          "summary": "Mamelodi Sundowns lost 2-0 to Paris Saint-Germain in Doha, with Ferran Torres and a late substitute on target.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar",
-          "tag": "Football"
-        },
-        {
-          "title": "CAS rejects Morocco's appeal over AFCON title",
-          "summary": "The sports court dismissed Morocco's challenge, leaving the Africa Cup of Nations title with Senegal.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/17/cas-throws-out-moroccos-appeal-over-senegal-afcon-title-decision",
+          "title": "Newcastle win 4-1 at Brentford in the Premier League",
+          "summary": "Newcastle beat Brentford 4-1 away from home on Saturday. In another of the day's early games, Bournemouth and Coventry City drew 1-1.",
+          "source": "Reuters via The Daily Guardian",
+          "url": "https://thedailyguardian.com/world/update-2-premier-league-results-785125/",
           "tag": "Football"
         }
       ]
@@ -212,24 +204,17 @@
       "label": "Tech & Science",
       "items": [
         {
-          "title": "Anthropic reportedly seeks $17bn loan for Nvidia chips",
-          "summary": "The AI company is said to be negotiating with Wall Street lenders to fund chip purchases, while OpenAI reportedly faces bank pushback on financing its own computing build-out.",
-          "source": "The Neuron",
-          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/",
-          "tag": "AI"
+          "title": "Rocket Lab completes takeover of satellite operator Iridium",
+          "summary": "The deal gives Rocket Lab Iridium's 66-satellite low-orbit network and L-band spectrum, so it now operates satellites as well as launching them. Iridium keeps its name as a Rocket Lab company.",
+          "source": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push/",
+          "tag": "Space"
         },
         {
-          "title": "Thinking Machines launches real-time AI model Inkling Interaction",
-          "summary": "The model can follow a video or screen while talking, and pass tasks to other agents without breaking the conversation.",
-          "source": "The Neuron",
-          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/",
-          "tag": "AI"
-        },
-        {
-          "title": "Newsweek sues OpenAI over model training",
-          "summary": "The magazine alleges OpenAI used its copyrighted journalism without permission to train its AI models.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models",
+          "title": "Google to pay $1bn to settle US claims over AI features for children",
+          "summary": "The FTC says Gemini and AI search features were switched on for children without proper parental consent. Parents and schools will be able to turn off Google's AI features, and Gemini stays off by default on school accounts.",
+          "source": "KATV",
+          "url": "https://katv.com/news/nation-world/google-settles-with-ftc-for-1b-allows-parents-schools-opt-out-of-ai-mode-for-children-gemini-chatbot-coppa-rrt",
           "tag": "AI"
         }
       ]

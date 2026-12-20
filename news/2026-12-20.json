@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T05:14:35+02:00",
+  "lead": "Durban and much of KZN remain under a level 4 thunderstorm warning until late tonight after rain flooded roads on Saturday, and a search continues for a 14-year-old swept out to sea at Port Edward. In Johannesburg, the Proteas resume on 160/2 chasing 551 against England.",
+  "ticker": [
+    {
+      "label": "USD/ZAR",
+      "value": "17.68",
+      "change": "-0.1%"
+    },
+    {
+      "label": "EUR/ZAR",
+      "value": "18.96"
+    },
+    {
+      "label": "GBP/ZAR",
+      "value": "22.61"
+    },
+    {
+      "label": "Brent",
+      "value": "$90.02",
+      "change": "+0.40%"
+    },
+    {
+      "label": "Gold",
+      "value": "$3,678",
+      "change": "-1.52%"
+    },
+    {
+      "label": "Platinum",
+      "value": "$1,321",
+      "change": "+0.10%"
+    },
+    {
+      "label": "SA 2035 bond",
+      "value": "8.49%",
+      "change": "+2bp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sa",
+      "label": "South Africa",
+      "items": [
+        {
+          "title": "KZN level 4 storm warning runs until late Sunday; Durban roads flooded",
+          "summary": "The Weather Service warning for heavy rain, hail and damaging winds covers eThekwini and much of the province until 22:59 tonight, shifting to the north-east today. eThekwini put disaster teams on alert after flooding on Durban South roads.",
+          "source": "The Witness",
+          "url": "https://witness.co.za/news/2026/12/19/stormy-weekend-ahead-as-kzn-hit-with-level-4-weather-warning/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Teen missing after rip currents hit youth camp group at Port Edward",
+          "summary": "Lifeguards and a surfer pulled eight teenagers from the water at TO Strand Beach on Friday, but a 14-year-old is still missing. The NSRI found no sign of the teen in an air, sea and shore search; police are continuing.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/2026-12-19-teenager-missing-after-eight-people-rescued-from-rip-currents-at-port-edward-beach/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Durban motorists told to avoid flooded N3 stretches and low-lying roads",
+          "summary": "The city urged residents to stay off swollen rivers and stormwater channels, drive slowly with lights on and stay indoors where possible. Small-boat launches should be delayed and beachgoers should stay alert.",
+          "source": "Southlands Sun",
+          "url": "https://www.citizen.co.za/southlands-sun/news-headlines/2026/12/19/roads-flooded-as-ethekwini-issues-level-4-weather-warning/",
+          "tag": "KZN"
+        },
+        {
+          "title": "SARS demands R1.26bn from businessman over his company's tax debt",
+          "summary": "SARS has told Zhong Zhaung he will be held personally liable for the debt of Handy Panda IT Solution unless he pays within 10 business days. It could seize money owed to him or seek a judgment to attach his assets.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-19-sars-seeks-to-recover-r126bn-from-businessman-zhong-zhaung/"
+        },
+        {
+          "title": "Suspended intelligence inspector-general takes Ramaphosa to court",
+          "summary": "Imtiaz Fazel wants the Pretoria High Court to overturn his 2025 suspension and the withdrawal of his security clearance. He also argues that parts of the intelligence laws giving the executive power over his office are unconstitutional.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-18-suspended-intelligence-watchdog-boss-challenges-ramaphosas-powers/",
+          "tag": "Courts"
+        },
+        {
+          "title": "Ex-cop Fannie Nkosi denied bail again, will stay in custody until January",
+          "summary": "The Pretoria North Magistrate's Court turned down the former SAPS sergeant, who faces 24 charges including firearm offences and money laundering. He was arrested by the Madlanga commission's task team in April and returns to court on 28 January.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/crime-and-courts/2026-12-18-fannie-nkosi-to-spend-christmas-behind-bars-after-court-denies-him-bail/",
+          "tag": "Courts"
+        },
+        {
+          "title": "Hawks arrest Mogalakwena municipal manager over R71m in legal invoices",
+          "summary": "Montengo Maluleka, already on bail over a fleet contract, faces fraud, corruption and money laundering charges linked to payments to a law firm. His bail hearing is set for Monday in Mokopane.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/crime-and-courts/2026-12-18-mogalakwena-municipal-manager-faces-second-arrest-as-hawks-probe-r71m-legal-invoice-irregularities/"
+        },
+        {
+          "title": "MK Party's year of leadership churn under Zuma",
+          "summary": "A Sunday Times review tracks repeated changes at the top of the party in 2026, including several chief whips, eight secretaries-general to date and Duduzane Zuma's installation as first deputy president.",
+          "source": "Sunday Times",
+          "url": "https://www.timeslive.co.za/politics/2026-12-19-mk-party-revolving-door-hits-warp-speed/",
+          "tag": "Politics"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World",
+      "items": [
+        {
+          "title": "UN Security Council fails to choose a new secretary-general",
+          "summary": "After 11 rounds of voting, no candidate won the backing of all five permanent members, the first such deadlock since 1961. Diplomats say an interim chief may be named before Guterres leaves on 31 December.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
+        },
+        {
+          "title": "Trump warns South Korea he may pull US troops over trade gap",
+          "summary": "Meeting President Lee Jae Myung at Mar-a-Lago, Trump cited a $90bn trade deficit and said US forces could leave without a deal. About 28,500 US troops are based in South Korea, and Congress limits cuts.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+        },
+        {
+          "title": "France deploys 70,000 police as cost-of-living protests spread",
+          "summary": "Officials counted about 73,000 protesters nationwide on Saturday and around 370 temporary detentions. City-centre demonstrations were banned, and a Paris court allowed only a static rally on the city's outskirts.",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/19/france-deploys-70000-police-officers-for-nationwide-protests-amid-ban-on-city-centre-demon"
+        },
+        {
+          "title": "Protesters attack ruling party headquarters in Albania's capital",
+          "summary": "Police in Tirana used tear gas and water cannon after demonstrators set fire to the entrance of PM Edi Rama's Socialist Party offices. The months-long protest movement is now calling for Rama to resign.",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/19/violence-erupts-in-tirana-as-anti-government-protesters-target-ruling-party-headquarters"
+        },
+        {
+          "title": "UN renews DR Congo peacekeeping mission for another year",
+          "summary": "The Security Council voted unanimously to extend the mission to December 2027 with up to 11,500 troops. It also called on M23 to halt its offensive and on Rwanda to withdraw its forces.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year",
+          "tag": "Africa"
+        },
+        {
+          "title": "Sara Duterte accepts removal as Philippine vice president",
+          "summary": "Convicted by the Senate impeachment court of amassing unexplained wealth and barred from public office, Duterte asked supporters not to protest. She still says the trial was rigged and may challenge it in the Supreme Court.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "label": "Business & Markets",
+      "items": [
+        {
+          "title": "Rand eases to about R17.68/$ as oil climbs into year-end",
+          "summary": "The rand slipped about 0.1% on Friday as higher oil prices and thin holiday trade weighed on emerging markets. The 2035 government bond yield rose 2 basis points to 8.49%.",
+          "source": "IUX Markets",
+          "url": "https://www.iux24.com/news/south-african-rand-weakens-slightly-as-rising-oil-prices-and-year-end-trading-caution-weigh-on-emerging-markets-20261218/"
+        },
+        {
+          "title": "Brent settles near $90 while gold drops 1.5%",
+          "summary": "February Brent ended Friday at $90.02 a barrel, up 0.4%, and gold futures fell to $3,677.90 an ounce. Platinum edged up to $1,320.60.",
+          "source": "The Edge",
+          "url": "https://edgeconsultancykw.com/commodities-wrap-18-december-2026/"
+        },
+        {
+          "title": "Cosatu says Eskom's 8.83% tariff hike adds to household strain",
+          "summary": "The federation welcomed Eskom's recovery from load shedding but wants an end to above-inflation increases and urgent action on the R128bn that municipalities owe Eskom. The new tariffs apply from April 2027.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/south-africa/2026-12-18-cosatu-warns-of-electricity-price-as-883-eskom-tariff-hike-hits-consumers/",
+          "tag": "Energy"
+        },
+        {
+          "title": "National Lottery licence fight heads for appeal in the new year",
+          "summary": "Minister Parks Tau and operator Sizekhaya are seeking leave to appeal after the High Court set aside the award of the eight-year licence. Sizekhaya took over from Ithuba in June.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/business/2026-12-19-bruising-lottery-litigation-looms-in-new-year/"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "items": [
+        {
+          "title": "Proteas 160/2 chasing 551 after Ackerman century at the Wanderers",
+          "summary": "Marques Ackerman reached 100 off 87 balls and is unbeaten on 108 going into day four. England declared at tea with Joe Root on 148 not out, leaving South Africa 391 runs short.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/sport/cricket/2026-12-19-ackermans-stunning-blitz-gives-sa-the-chance-to-dream-of-a-miracle/",
+          "tag": "Cricket"
+        },
+        {
+          "title": "Bulls end Sharks' 10-match home winning run at a soaked Kings Park",
+          "summary": "The Bulls won the URC derby 23-14 after kick-off was delayed about two and a half hours by rain. Tries by Coetzee and Moodie put them 17-0 up at the break before Sharks tries from Mbatha and Siyaya.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/sport/rugby/urc-result-bulls-snap-sharks-10-match-winning-streak-at-soppy-kings-park/",
+          "tag": "Rugby"
+        },
+        {
+          "title": "Newcastle win 4-1 at Brentford in the Premier League",
+          "summary": "Newcastle beat Brentford 4-1 away from home on Saturday. In another of the day's early games, Bournemouth and Coventry City drew 1-1.",
+          "source": "Reuters via The Daily Guardian",
+          "url": "https://thedailyguardian.com/world/update-2-premier-league-results-785125/",
+          "tag": "Football"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech & Science",
+      "items": [
+        {
+          "title": "Rocket Lab completes takeover of satellite operator Iridium",
+          "summary": "The deal gives Rocket Lab Iridium's 66-satellite low-orbit network and L-band spectrum, so it now operates satellites as well as launching them. Iridium keeps its name as a Rocket Lab company.",
+          "source": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push/",
+          "tag": "Space"
+        },
+        {
+          "title": "Google to pay $1bn to settle US claims over AI features for children",
+          "summary": "The FTC says Gemini and AI search features were switched on for children without proper parental consent. Parents and schools will be able to turn off Google's AI features, and Gemini stays off by default on school accounts.",
+          "source": "KATV",
+          "url": "https://katv.com/news/nation-world/google-settles-with-ftc-for-1b-allows-parents-schools-opt-out-of-ai-mode-for-children-gemini-chatbot-coppa-rrt",
+          "tag": "AI"
+        }
+      ]
+    }
+  ]
+}
