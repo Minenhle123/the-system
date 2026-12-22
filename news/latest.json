@@ -1,201 +1,49 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T05:14:40+02:00",
-  "lead": "KwaZulu-Natal is under an Orange Level 5 severe thunderstorm warning today after Saturday's storm flooded homes across northern and western eThekwini and the provincial death toll rose to two. Abroad, Israel saw its largest protest yet against its new government.",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T05:14:32+02:00",
+  "lead": "KwaZulu-Natal's weekend storms have now left five people dead and three missing, with hundreds of homes destroyed, while crashes on the N2 near Pongola on Sunday and the R36 near Tzaneen on Monday killed 23 people. Abroad, Israel's new prime minister Gadi Eisenkot meets Donald Trump in Florida today.",
   "ticker": [
-    {
-      "label": "USD/ZAR",
-      "value": "17.72",
-      "change": "+0.35%"
-    },
-    {
-      "label": "Gold ($/oz)",
-      "value": "3,675.89"
-    },
-    {
-      "label": "SA CPI (Nov)",
-      "value": "5.4%"
-    },
-    {
-      "label": "Petrol 95 Jan est.",
-      "value": "-81c/l"
-    }
+    { "label": "USD/ZAR", "value": "17.75", "change": "0.0%" },
+    { "label": "GBP/ZAR", "value": "22.68" },
+    { "label": "EUR/ZAR", "value": "18.96" },
+    { "label": "Brent ($/bbl)", "value": "90.93", "change": "-0.4%" },
+    { "label": "Gold ($/oz)", "value": "3,620", "change": "-1.0%" },
+    { "label": "Petrol 95 Jan est.", "value": "-28c/l" },
+    { "label": "Diesel 0.05% Jan est.", "value": "-R1.23/l" }
   ],
   "sections": [
-    {
-      "id": "sa",
-      "label": "South Africa",
-      "items": [
-        {
-          "title": "Orange Level 5 storm warning for most of KZN today",
-          "summary": "The Weather Service upgraded its alert for Monday, warning of flooded roads and bridges, large hail and wind damage across KZN except the south coast and far south. Mpumalanga, Gauteng and Limpopo also face severe thunderstorm warnings.",
-          "source": "The Citizen",
-          "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-21-december-2026/",
-          "tag": "KZN"
-        },
-        {
-          "title": "Saturday storm floods homes and rips off roofs in eThekwini",
-          "summary": "Up to 55mm of rain fell in two hours on Saturday evening, affecting about 150 households in areas including KwaMashu, Ntuzuma, Phoenix, Amaoti and Verulam. Roads were blocked by fallen trees and power lines were damaged; the city's emergency line is 031 361 0000.",
-          "source": "Daily Maverick",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-20-orange-level-5-warning-issued-for-kzn-after-fierce-storm-hits-ethekwini/",
-          "tag": "KZN"
-        },
-        {
-          "title": "KZN storm death toll rises to two",
-          "summary": "A woman was electrocuted in Kwaswayimane in the uMshwathi area during Saturday's storms. Homes, schools, hospitals and power infrastructure were damaged, and Eskom crews are working to restore supply where network outages are slowing repairs.",
-          "source": "EWN",
-          "url": "https://www.ewn.co.za/death-toll-from-severe-thunderstorms-in-kzn-has-risen-to-two",
-          "tag": "KZN"
-        },
-        {
-          "title": "Navi Pillay dedicates Nobel Peace Prize to all South Africans",
-          "summary": "The Durban-born judge, the first South African woman to win the prize, spoke at a Durban event marking 40 years of the Advice Desk for the Abused, which she co-founded, and pledged to keep fighting gender-based violence.",
-          "source": "IOL",
-          "url": "https://iol.co.za/news/south-africa/2026-12-19-navi-pillay-dedicates-nobel-peace-prize-to-south-africans-vows-to-keep-fighting-gender-based-violence/",
-          "tag": "KZN"
-        },
-        {
-          "title": "Master's court official arrested over missing community trust funds",
-          "summary": "The KZN political killings task team arrested a 52-year-old Pietermaritzburg official linked to millions missing from a trust for the Swartberg community. She and three others arrested earlier are due in court in Pietermaritzburg today.",
-          "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/news/2026-12-20-masters-court-official-arrested-over-misappropriation-of-community-trust-funds/",
-          "tag": "KZN"
-        },
-        {
-          "title": "ConCourt explains why ANC won candidate-list case against the IEC",
-          "summary": "The court's majority reasons found that the IEC's online 'submit as final' step is not a legal requirement, so the ANC's lists in six municipalities were valid. The IEC says it will now review its nomination processes.",
-          "source": "EWN",
-          "url": "https://www.ewn.co.za/2026/12/18/anc-candidates-list-battle-concourt-rules-submit-as-final-button-not-legally-required",
-          "tag": "Elections"
-        },
-        {
-          "title": "Border agency denies unrest at Beitbridge as festive traffic builds",
-          "summary": "The Border Management Authority says a viral video showed travellers queuing in an orderly way, not forcing entry. Beitbridge logged nearly 16,000 movements in a day and Lebombo over 22,000 overnight as holiday travel peaks.",
-          "source": "EWN",
-          "url": "https://www.ewn.co.za/2026/12/20/bma-refutes-social-media-claims-of-unrest-at-beitbridge-port-of-entry",
-          "tag": "Travel"
-        }
-      ]
-    },
-    {
-      "id": "world",
-      "label": "World",
-      "items": [
-        {
-          "title": "Israel sees biggest protest yet against Eisenkot government",
-          "summary": "Thousands rallied in Tel Aviv on Saturday at Benjamin Netanyahu's call, blocking a highway; police reported 43 officers hurt and 45 arrests. The new government took office less than two weeks ago.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
-        },
-        {
-          "title": "Two more tankers hit mines in Strait of Hormuz, Iran says",
-          "summary": "Iranian forces reported two tankers struck mines and caught fire on Sunday, as Foreign Minister Araghchi said Iran would not bow to US sanctions. In Beirut, one person was killed in a shooting during a Hezbollah protest.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"
-        },
-        {
-          "title": "Ukraine strikes Kerch bridge again ahead of holiday ceasefires",
-          "summary": "Russia said Ukraine attacked the Crimea bridge, halting traffic, and claimed 341 drones downed overnight. Three separate 48-hour ceasefires are planned between 24 December and 8 January.",
-          "source": "Al Jazeera",
-          "url": "https://aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
-        },
-        {
-          "title": "Cuba says it is ready for talks with the US",
-          "summary": "Cuba's UN ambassador said Havana wants to avoid military confrontation and is open to dialogue on equal terms, amid reports of a US troop build-up at Guantanamo Bay.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says"
-        },
-        {
-          "title": "Jordan executes nine, including three over church attack",
-          "summary": "Jordan hanged nine people convicted of terrorism offences over the weekend, three of them for an October attack on a Greek Orthodox church funeral that killed 10.",
-          "source": "Morning Star",
-          "url": "https://morningstaronline.co.uk/article/world-brief-monday-december-21"
-        },
-        {
-          "title": "Violence clouds run-up to Nigeria's January election",
-          "summary": "A monitoring group counted at least 34 deaths in over 200 election-related incidents this year, and the opposition says candidate Atiku Abubakar escaped an attack in Rivers state.",
-          "source": "EWN",
-          "url": "https://www.ewn.co.za/2026/12/18/opposition-condemns-election-violence-ahead-of-nigeria-polls",
-          "tag": "Africa"
-        }
-      ]
-    },
-    {
-      "id": "markets",
-      "label": "Business & Markets",
-      "items": [
-        {
-          "title": "Rand near its weakest since September 2025",
-          "summary": "The rand ended last week around R17.72 to the dollar, down about 1.3% over the month, pressured by a firm dollar after the Fed's latest hike and a narrowing rate gap.",
-          "source": "Trading Economics",
-          "url": "https://tradingeconomics.com/south-africa/currency"
-        },
-        {
-          "title": "Motorists on track for fuel price cut in January",
-          "summary": "Mid-month data point to petrol 95 falling about 81c a litre and 0.05% diesel about R1.14 on 6 January, even after the fuel levy relief ends. Figures may still shift with oil prices.",
-          "source": "Stuff",
-          "url": "https://stuff.co.za/2026/12/13/south-africas-fuel-prices-on-track-sizeable-r-1-cut-january/",
-          "tag": "Fuel"
-        },
-        {
-          "title": "Producer inflation eases while consumer inflation edges up",
-          "summary": "Stats SA data show producer inflation slowed to 7.9% in November while CPI rose to 5.4%. The JSE All Share slipped 0.16% on Thursday.",
-          "source": "Daily Investor",
-          "url": "https://dailyinvestor.com/investing/170166/south-africa-fails-energy-security-test-and-bank-of-japan-raises-rates-to-highest-since-1995/"
-        }
-      ]
-    },
-    {
-      "id": "sport",
-      "label": "Sport",
-      "items": [
-        {
-          "title": "England thrash Proteas by 218 runs in first Test",
-          "summary": "England took a 1-0 series lead at the Wanderers despite a century from Marques Ackerman and 81 from Temba Bavuma, who called for self-reflection. Lhuan-dre Pretorius needs thumb surgery.",
-          "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/sport/cricket/2026-12-20-bavuma-demands-proteas-self-reflect-after-horror-start-to-series/",
-          "tag": "Cricket"
-        },
-        {
-          "title": "Bulls beat Sharks 23-14 in storm-delayed Durban derby",
-          "summary": "Heavy weather pushed kick-off at Kings Park back nearly three hours, with former Sharks flyhalf Curwin Bosch starring for the Bulls. The Sharks sit sixth in the URC.",
-          "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/sport/rugby/2026-12-20-bulls-were-mentally-more-prepared-than-us-pietersen-on-sharks-defeat/",
-          "tag": "Rugby"
-        },
-        {
-          "title": "Chiefs end year with goalless draw against Marumo Gallants",
-          "summary": "It was a second straight draw for Kaizer Chiefs, and coach Fernando Da Cruz said some players had become too comfortable.",
-          "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/sport/2026-12-20-da-cruz-says-some-chiefs-players-are-too-comfortable/",
-          "tag": "Football"
-        },
-        {
-          "title": "Leaders Arsenal edge Man United 3-2; Brighton go third",
-          "summary": "Arsenal beat relegation-threatened United at the Emirates. Earlier on Sunday Brighton beat Ipswich 4-0, Forest beat Everton 2-1 and Sunderland drew 2-2 with Palace.",
-          "source": "Manchester United",
-          "url": "https://www.manutd.com/en/news/report-arsenal-v-united-20-dec-2026",
-          "tag": "Football"
-        }
-      ]
-    },
-    {
-      "id": "tech",
-      "label": "Tech & Science",
-      "items": [
-        {
-          "title": "Microsoft brings forward post-quantum encryption deadline",
-          "summary": "Microsoft moved its post-quantum cryptography target from 2029 to the end of 2027 after AI labs reported their models can find new attacks on current encryption.",
-          "source": "AI Weekly",
-          "url": "https://aiweekly.co/ai-news-today/edition/2026-12-20"
-        },
-        {
-          "title": "Newsweek files copyright class action against OpenAI",
-          "summary": "The suit, filed in federal court in New York, seeks up to $150,000 per work. Separately, Meta released Muse Glimmer 1.5, a 30-billion-parameter open-weight multimodal model.",
-          "source": "AI Weekly",
-          "url": "https://aiweekly.co/ai-news-today/edition/2026-12-20"
-        }
-      ]
-    }
+    { "id": "sa", "label": "South Africa", "items": [
+      { "title": "KZN storm toll rises to five dead and three missing", "summary": "MEC Thulasizwe Buthelezi says weekend storms across eight districts destroyed 639 houses, damaged 674 more and left 251 people homeless, with 13 people critically injured. Power lines, schools and roads were also hit.", "source": "The Citizen", "url": "https://www.citizen.co.za/news/kzn-storm-disaster-dead-missing-some-critical/", "tag": "KZN" },
+      { "title": "eThekwini assesses damage in six hard-hit wards", "summary": "Mayor Mxolisi Phakathi ordered a full assessment after about 150 households were affected in areas including KwaMashu, Phoenix, Inanda, Verulam and Savannah Park. Mass care centres have been authorised; the city's emergency line is 031 361 0000.", "source": "SAnews", "url": "https://www.sanews.gov.za/south-africa/ethekwini-mobilises-relief-teams-following-storms", "tag": "KZN" },
+      { "title": "Nine members of one family killed in N2 crash near Pongola", "summary": "An SUV and a truck collided head-on on Sunday evening as the family returned from a traditional ceremony. The cause is being investigated.", "source": "The Rio Times", "url": "https://riotimesonline.com/south-africa-limpopo-n2-crashes-kill-23", "tag": "KZN" },
+      { "title": "Fourteen die as bus and truck collide near Tzaneen", "summary": "The crash happened on Monday morning on the R36 near Mokgolobotho in Limpopo. The road was closed for hours and motorists were diverted via the R71.", "source": "EWN", "url": "https://www.ewn.co.za/2026/12/21/14-people-die-in-horrific-crash-near-tzaneen", "tag": "Roads" },
+      { "title": "Police close over 1,000 illegal taverns in a week, KZN leads", "summary": "SAPS says festive operations shut 1,011 illegal liquor outlets and led to 1,094 arrests over seven days. KwaZulu-Natal accounted for 545 of the closures.", "source": "EWN", "url": "https://www.ewn.co.za/2026/12/21/police-shut-down-1-011-illegal-taverns-and-arrest-1-094-in-festive-liquor-blitz", "tag": "Crime" },
+      { "title": "Eskom says it can comfortably meet festive demand", "summary": "The utility reports its plant availability at a six-year high of 67.9%, about 7,300MW of spare capacity and 581 straight days without load-shedding. Customers hit by load reduction have fallen 94%.", "source": "SAnews via allAfrica", "url": "https://allafrica.com/stories/202612210608.html", "tag": "Energy" },
+      { "title": "Public Works to withhold rent from landlords who skip municipal bills", "summary": "The department plans to demand proof of rates payments before paying rent, and may settle overdue municipal charges directly, after some councils cut services to state-occupied buildings.", "source": "EWN", "url": "https://www.ewn.co.za/2026/12/21/department-to-withhold-rent-from-landlords-over-unpaid-rates-and-levies" },
+      { "title": "Eastern Cape premier reshuffles his cabinet", "summary": "Oscar Mabuyane changed several portfolios, including Cogta, agriculture, public works and human settlements, citing persistent service delivery problems found in a mid-term review.", "source": "EWN", "url": "https://www.ewn.co.za/2026/12/21/mabuyane-shakes-up-eastern-cape-cabinet-to-tackle-persistent-service-delivery-woes" }
+    ] },
+    { "id": "world", "label": "World", "items": [
+      { "title": "Eisenkot meets Trump at Mar-a-Lago today", "summary": "Israel's new prime minister is making a short trip to rebuild US support, with Iran, the stalled Gaza ceasefire plan and Israeli forces in Syria expected on the agenda.", "source": "PBS NewsHour", "url": "https://www.pbs.org/newshour/world/israels-eisenkot-heads-to-florida-to-rebuild-u-s-support-at-high-stakes-meeting-with-trump", "tag": "Middle East" },
+      { "title": "US defence bill fails in Senate for first time in 65 years", "summary": "The annual defence policy bill fell short 56-42 after Democrats demanded limits on offensive operations against Iran. Democrats take control of both chambers when the new Congress sits on 3 January.", "source": "WLOS", "url": "https://wlos.com/news/nation-world/defense-bill-fails-in-senate-for-first-time-in-65-years", "tag": "US" },
+      { "title": "Two more ships set alight in Strait of Hormuz", "summary": "A tanker and a bulk carrier caught fire after being struck on Sunday, with no casualties reported. Iran's foreign minister vowed not to bow to pressure as the US says it is enforcing a blockade.", "source": "Yahoo News", "url": "https://www.yahoo.com/news/world/articles/two-more-ships-attacked-hormuz-083750767.html", "tag": "Iran" },
+      { "title": "Drone strikes kill dozens at Darfur displacement camp", "summary": "The UN says strikes on Saturday hit a market in a camp near Nyala, South Darfur, killing dozens of civilians including children and injuring hundreds more.", "source": "UN News", "url": "https://news.un.org/en/story/2026/12/1169043", "tag": "Africa" },
+      { "title": "WHO chief calls for truce to fight Congo's Ebola outbreak", "summary": "Tedros Adhanom Ghebreyesus wants fighting paused in affected areas of the DRC, where the deadliest Ebola outbreak in the country's history has killed more than 6,600 people.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola", "tag": "Africa" },
+      { "title": "Attacks on Zaporizhzhia kill more than 10 in three days", "summary": "UN humanitarian officials say over 70 people were also injured in Ukraine's southern city, with homes, schools and energy infrastructure damaged.", "source": "UN News", "url": "https://news.un.org/en/story/2026/12/1169043", "tag": "Ukraine" }
+    ] },
+    { "id": "markets", "label": "Business & Markets", "items": [
+      { "title": "Rand flat near R17.75 as holiday trade thins", "summary": "The currency held steady against a slightly softer dollar on Monday, with the 2035 government bond yield at about 8.49%. Analysts warned thin markets could exaggerate moves; US inflation data is due Wednesday.", "source": "CNBC Africa (Reuters)", "url": "https://www.cnbcafrica.com/2026/south-african-rand-treads-water-as-holiday-season-sets-in" },
+      { "title": "Diesel set for bigger January cut than petrol", "summary": "Latest Central Energy Fund data point to 95 petrol falling about 28c a litre and diesel by over R1.20, after the return of the fuel levy that Treasury had temporarily cut.", "source": "IOL", "url": "https://iol.co.za/news/south-africa/2026-12-21-small-january-petrol-price-cut-predicted-as-diesel-drivers-get-good-news/", "tag": "Fuel" },
+      { "title": "Brent holds above $90; gold slips", "summary": "Brent crude traded near $91 a barrel on Monday as attacks on Gulf shipping continued, while spot gold fell about 1% to around $3,620 an ounce by the US afternoon.", "source": "Fortune / VuFine", "url": "https://fortune.com/article/price-of-oil-12-21-2026/", "tag": "Commodities" }
+    ] },
+    { "id": "sport", "label": "Sport", "items": [
+      { "title": "AmaZulu join Sundowns on 32 points at the top", "summary": "An own goal gave Usuthu a 1-0 win over Kruger United, though Sundowns have a game in hand after their match at Stellenbosch was postponed. Durban City's game against Chippa did not go ahead.", "source": "DFA", "url": "https://dfa.co.za/sport/2026-12-21-sporting-weekend-delivers-with-heat-s-win-over-tuskers-amongst-the-big-results/", "tag": "Football" },
+      { "title": "Proteas regroup for Boxing Day Test in Centurion", "summary": "Trailing England 1-0 after the 218-run defeat at the Wanderers, South Africa face the second Test at SuperSport Park from 26 to 30 December.", "source": "DFA", "url": "https://dfa.co.za/sport/2026-12-21-sporting-weekend-delivers-with-heat-s-win-over-tuskers-amongst-the-big-results/", "tag": "Cricket" },
+      { "title": "Ten-man Villa beat Chelsea 2-0 at Stamford Bridge", "summary": "Alysson scored twice in the first half and Villa held on after João Gomes was sent off, moving above Chelsea into seventh and stretching their unbeaten league run to 12.", "source": "Sky Sports", "url": "https://www.skysports.com/football/chelsea-vs-aston-villa/6135949337861911232", "tag": "Football" },
+      { "title": "Stormers run in eight tries to crush Lions 57-15", "summary": "Lleyton Davids scored four tries in the URC derby in Cape Town, on the same weekend the Sharks lost 23-14 to the Bulls in Durban.", "source": "DFA", "url": "https://dfa.co.za/sport/2026-12-21-sporting-weekend-delivers-with-heat-s-win-over-tuskers-amongst-the-big-results/", "tag": "Rugby" }
+    ] },
+    { "id": "tech", "label": "Tech & Science", "items": [
+      { "title": "SpaceX catches Starship booster on Flight 16", "summary": "The Super Heavy booster returned to the tower after Monday's launch with 24 Starlink satellites, the first catch of a V3 booster. A first attempt to catch the ship itself is planned for later today.", "source": "SpacePolicyOnline", "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/", "tag": "Space" },
+      { "title": "Crypto theft hit a record $10bn in 2026, Chainalysis says", "summary": "More than double last year's losses, with suspected North Korean hackers behind about 86% of the stolen value. One October attack on Binance made up roughly two-thirds of the total.", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-thefts-topped-record-10-213602422.html", "tag": "Cyber" }
+    ] }
   ]
 }
