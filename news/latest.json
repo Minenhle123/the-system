@@ -1,48 +1,214 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T05:14:35+02:00",
-  "lead": "The KwaZulu-Natal storm toll has risen to seven, with a Level 4 severe thunderstorm warning in force for northern KZN today as Christmas traffic peaks. Abroad, Donald Trump told Israel's new PM Gadi Eisenkot there is no immediate plan for action against Iran.",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T05:14:39+02:00",
+  "lead": "Parliament's Mkhwanazi inquiry has tabled its final report, holding Senzo Mchunu accountable for disbanding the Political Killings Task Team, while Durban stays on alert for damaging winds and six-metre waves this Christmas Eve. Abroad, a US-brokered Christmas truce has begun in Ukraine after a deadly wave of Russian strikes.",
   "ticker": [
-    { "label": "USD/ZAR", "value": "17.73" },
-    { "label": "GBP/ZAR", "value": "22.65" },
-    { "label": "EUR/ZAR", "value": "18.97" },
-    { "label": "JSE All Share", "value": "109,436", "change": "+1.11%" },
-    { "label": "Brent ($/bbl)", "value": "90.61", "change": "+0.7%" },
-    { "label": "Gold ($/oz)", "value": "3,601" },
-    { "label": "Petrol 95 Jan est.", "value": "-28c/l" },
-    { "label": "Diesel 0.05% Jan est.", "value": "-R1.23/l" }
+    {
+      "label": "USD/ZAR",
+      "value": "17.81"
+    },
+    {
+      "label": "GBP/ZAR",
+      "value": "22.79"
+    },
+    {
+      "label": "EUR/ZAR",
+      "value": "19.06"
+    },
+    {
+      "label": "Brent ($/bbl)",
+      "value": "91.21",
+      "change": "-2.8%"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,318",
+      "change": "-0.4%"
+    }
   ],
   "sections": [
-    { "id": "sa", "label": "South Africa", "items": [
-      { "title": "KZN storm death toll rises to seven; Level 4 warning for the north today", "summary": "Two women killed by lightning in Vryheid take the toll to seven, with three still missing and nearly 4,000 people affected. A Level 4 thunderstorm warning covers 12 northern municipalities, including Newcastle, Ulundi and Jozini, until midnight.", "source": "eNCA", "url": "https://www.enca.com/news/kzn-storm-death-toll-rises-seven-new-level-4-warning-issued", "tag": "KZN" },
-      { "title": "Storms forecast across five provinces, with KZN coast warned of rough seas", "summary": "Weather alerts cover KZN, Gauteng, Mpumalanga, Limpopo and the North West. Most of KZN faces Level 2 storms, and damaging winds and waves may disrupt beach activity and small harbours along the coast until Thursday.", "source": "The Citizen", "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-23-december-2026/", "tag": "KZN" },
-      { "title": "Over 4,700 arrested on roads this month, many for drunk driving", "summary": "The RTMC says 4,721 motorists have been arrested since 1 December, 44% for driving under the influence. Weekend crashes on the R36 in Limpopo and the N2 near Pongola killed more than 20 people.", "source": "Daily Maverick", "url": "https://www.dailymaverick.co.za/article/2026-12-22-more-than-4700-arrested-as-drunk-driving-drives-deadly-festive-season-road-toll/" },
-      { "title": "KZN road deaths down 6% this festive season, says Duma", "summary": "Transport MEC Siboniso Duma reports an 18% fall in crashes versus last year. Drunk-driving arrests have reached about 600, with Durban recording the most at 261.", "source": "SAnews", "url": "https://www.sanews.gov.za/south-africa/kzn-records-6-drop-road-fatalities", "tag": "KZN" },
-      { "title": "Data breach reports to Information Regulator double to over 3,000", "summary": "The regulator says every breach reported in 2026 was a cyberattack, with financial services accounting for 1,627. Separately, Ramaphosa appointed Adv Lebogang Stroom as its new chairperson, replacing Pansy Tlakula.", "source": "The Citizen", "url": "https://www.citizen.co.za/news/south-africa/red-light-flashing-for-data-as-sa-breaches-top-3-000-in-2026/" },
-      { "title": "SARS seizes R56m of crystal meth bound for Nigeria at OR Tambo", "summary": "Customs officers found about 188kg of the drug in five boxes and handed the case to police. The commissioner warned syndicates that border vigilance will not ease over the holidays.", "source": "EWN", "url": "https://www.ewn.co.za/2026/12/22/sars-seizes-r56m-crystal-meth-consignment-bound-for-nigeria-at-or-tambo", "tag": "Crime" },
-      { "title": "Border queues ease at Lebombo and Beitbridge, but pressure remains", "summary": "The BMA added staff and processing points after Lebombo logged over 22,000 traveller movements overnight. Daily numbers there could average about 25,000 near Christmas.", "source": "EWN", "url": "https://www.ewn.co.za/2026/12/22/bma-eases-long-queues-at-some-of-sas-busiest-land-ports" },
-      { "title": "Wally Serote laid to rest after official funeral in Pretoria", "summary": "The poet and struggle veteran, who died aged 82, was honoured at the State Theatre with Thabo Mbeki among mourners. Mbeki said Serote's archive will be housed at a presidential library being built by his foundation.", "source": "EWN", "url": "https://www.ewn.co.za/south-africa-bids-farewell-to-wally-serote-as-tributes-celebrate-his-poetry-and-legacy" }
-    ] },
-    { "id": "world", "label": "World", "items": [
-      { "title": "Trump meets Israel's Eisenkot, says no immediate plan on Iran", "summary": "At Mar-a-Lago, Trump said he would back Israel moving against Hamas if it does not disarm, and suggested Israel no longer needs US aid. It was the pair's first meeting since Eisenkot took office on 10 December.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran", "tag": "Middle East" },
-      { "title": "Drone strike in Iraq kills three Iranians and an Iraqi commander", "summary": "Iran blamed the US for the strike in Dhi Qar province; Axios reported US officials confirmed it. Iraq's PM condemned the attack and ordered an investigation amid a push to disarm Iran-backed groups.", "source": "Al Jazeera", "url": "https://aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know", "tag": "Middle East" },
-      { "title": "Lebanon indicts more than 50 ex-officials over 2020 Beirut port blast", "summary": "Judge Tarek Bitar's 1,600-page indictment charges former PM Hassan Diab and ex-army chief Jean Kahwaji, and issues warrants including for ex-president Michel Aoun, who called it a cover-up. The blast killed over 220 people.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast" },
-      { "title": "Russian strikes kill six in Zaporizhzhia; Kerch Bridge rail disrupted", "summary": "At least 17 were wounded in Zaporizhzhia, while drone attacks on Kharkiv over a week killed five. Ukrainian strikes briefly halted rail traffic on the Kerch Bridge before Russia resumed it.", "source": "Democracy Now!", "url": "https://www.democracynow.org/2026/12/22/headlines", "tag": "Ukraine" },
-      { "title": "UN agencies warn of famine in parts of South Sudan by March", "summary": "FAO, UNICEF and WFP project famine in Nyirol, Uror and Akobo West counties, with a record 8.7 million people facing crisis-level hunger or worse by July 2027.", "source": "BusinessTech Africa", "url": "https://www.businesstechafrica.co.za/article/breaking-news-today-tuesday-22-december-2026", "tag": "Africa" }
-    ] },
-    { "id": "markets", "label": "Business & Markets", "items": [
-      { "title": "Small petrol cut, bigger diesel relief expected in January", "summary": "Mid-month Central Energy Fund data point to 95 petrol falling about 28c a litre and diesel about R1.23, even after the last fuel levy relief is reversed. Official prices are due to take effect on 6 January.", "source": "IOL", "url": "https://iol.co.za/news/south-africa/2026-12-21-small-january-petrol-price-cut-predicted-as-diesel-drivers-get-good-news/", "tag": "Fuel" },
-      { "title": "Sanlam's R58bn Santam buyout clears final conditions", "summary": "Sanlam will pay R505 a share in cash. Santam's last trading day is 5 January, with its listings ending on 12 January. The JSE All Share rose 1.11% to 109,436 in its latest close.", "source": "BusinessTech Africa", "url": "https://www.businesstechafrica.co.za/article/breaking-news-today-tuesday-22-december-2026" },
-      { "title": "Joburg's revenue drive lifts cash cover, but January bills are the test", "summary": "A R900m collection push raised the city's cash coverage from eight to nearly 14 days, and December collections ran over R400m above target. The city still owes creditors about R14bn.", "source": "Daily Maverick", "url": "https://www.dailymaverick.co.za/article/2026-12-22-real-test-of-joburgs-revenue-drive-comes-when-january-bills-arrive/" }
-    ] },
-    { "id": "sport", "label": "Sport", "items": [
-      { "title": "Durban City host Chippa United in Chatsworth tonight", "summary": "The Betway Premiership midweek match kicks off at 19:30 at Chatsworth Stadium. Orlando Pirates' game against Polokwane City was postponed because of CAF Champions League travel.", "source": "Sport News Africa", "url": "https://sportnewsafrica.com/en/news/south-africa-psl-fixtures-midweek-schedule-and-kick-off-times-22-23-december-2026/", "tag": "Football" },
-      { "title": "Bulls end Sharks' Kings Park run with 23-14 URC win", "summary": "Curwin Bosch starred as the Bulls led 17-0 at half-time in a rain-delayed derby. The Sharks hit back with tries from Fezokuhle Mbatha and Zekhethelo Siyaya, but Handre Pollard's late penalty settled it.", "source": "TimesLIVE", "url": "https://www.timeslive.co.za/sport/2026-12-19-curwin-bosch-stars-as-bulls-hold-off-resurgent-sharks-at-soggy-kings-park/", "tag": "Rugby" },
-      { "title": "India beat Proteas Women by 130 runs to clinch ODI series", "summary": "India posted 366/5 at Newlands, led by Harmanpreet Kaur's 98, and bowled South Africa out for 236 for an unbeatable 2-0 lead. The third match was set for Bloemfontein on Tuesday.", "source": "Outlook India", "url": "https://www.outlookindia.com/sports/cricket/india-vs-south-africa-womens-2nd-odi-2026-match-report", "tag": "Cricket" }
-    ] },
-    { "id": "tech", "label": "Tech & Science", "items": [
-      { "title": "US Congress passes AI chip export controls, sending bill to Trump", "summary": "The House voted 331-0 for the Export Controls Modernization Act, which bars licences for top-tier chips such as Nvidia's Blackwell to companies in China and targets cloud rentals of advanced US chips.", "source": "ABC News", "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252", "tag": "AI" },
-      { "title": "Google graduates 15 South African startups from its accelerator", "summary": "The third Google for Startups Accelerator cohort was chosen from over 1,000 applicants, and each startup can receive up to R1 million in equity-free funding.", "source": "BusinessTech Africa", "url": "https://www.businesstechafrica.co.za/article/breaking-news-today-tuesday-22-december-2026", "tag": "Startups" }
-    ] }
+    {
+      "id": "sa",
+      "label": "South Africa",
+      "items": [
+        {
+          "title": "Mkhwanazi inquiry report holds Mchunu accountable over task team closure",
+          "summary": "Parliament's ad hoc committee found the minister's order to disband the Political Killings Task Team lacked a proper basis. It recommends reviewing the SAPS Act, auditing task teams and making targeted referrals, but made no findings of criminal guilt.",
+          "source": "SNL24",
+          "url": "https://www.snl24.com/news/parly-releases-mkhwanazi-report-20261223/",
+          "tag": "Parliament"
+        },
+        {
+          "title": "Durban on alert for damaging winds and six-metre waves on Christmas Eve",
+          "summary": "Weather Service Level 2 warnings for winds gusting up to 83 km/h and waves of up to six metres run until midnight tonight. eThekwini has emergency teams on standby, and the NSRI warns of higher tides peaking with today's supermoon.",
+          "source": "The Witness",
+          "url": "https://witness.co.za/news/2026/12/23/ethekwini-prepares-for-adverse-weather-as-christmas-approaches/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Illegal N2 blockade at Pongola strands motorists",
+          "summary": "A community protest has blocked the N2 between Itshelejuba Hospital and Pongola town since Monday evening, disrupting travel between Mpumalanga and KZN. Officials say some people are allegedly demanding money from drivers before diverting them, and police are working to clear the road.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/kzn-transport-department-police-work-to-clear-illegal-n2-blockade",
+          "tag": "KZN"
+        },
+        {
+          "title": "KZN festive road operations net 794 drunk-driving arrests",
+          "summary": "Traffic operations from 1 to 22 December stopped more than 61,000 vehicles in KwaZulu-Natal. Transport MEC Siboniso Duma said preliminary figures show road deaths down 12% and crashes down 20% on last year.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/south-africa/2026-12-22-duma-orders-rti-and-shanela-teams-to-show-no-mercy-as-794-drunk-drivers-are-arrested-in-kzn/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Nine suspected illegal miners found shot dead on the West Rand",
+          "summary": "Police found the bodies in a field at Toekomsrus after a gunfight that began late on Tuesday. Acting Gauteng police commissioner Fred Kekana linked it to a suspected turf war, and residents have criticised the police response.",
+          "source": "Morning Star",
+          "url": "https://morningstaronline.co.uk/article/world-brief-december-23",
+          "tag": "Crime"
+        },
+        {
+          "title": "Brown Mogotsi to spend Christmas in custody as bail ruling is delayed",
+          "summary": "The Pretoria Magistrate's Court postponed judgment on the alleged political fixer's bail application on Wednesday because the magistrate had not finalised it, so he stays in custody over Christmas.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/news/in-case-you-missed-it-23-december-2026/",
+          "tag": "Courts"
+        },
+        {
+          "title": "Eskom expects no load shedding over the festive season",
+          "summary": "Eskom has gone 581 days without load shedding. It says Koeberg Unit 2 is back in service and plant availability is at a six-year high, giving it a surplus of more than 7,000 MW over demand.",
+          "source": "The Rio Times",
+          "url": "https://www.riotimesonline.com/eskom-no-load-shedding-christmas-2026",
+          "tag": "Energy"
+        },
+        {
+          "title": "Joburg cuts water and power to Nigerian consulate over R8.1m debt",
+          "summary": "Mayor Herman Mashaba ordered the disconnection over unpaid municipal bills, and Nigeria's Consul-General is due to meet him. Nigeria's High Commission says its Pretoria offices are not affected.",
+          "source": "allAfrica",
+          "url": "https://allafrica.com/stories/202612230110.html",
+          "tag": "Johannesburg"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World",
+      "items": [
+        {
+          "title": "Christmas truce begins in Ukraine after deadly Russian strikes",
+          "summary": "A US-brokered pause began at 21:01 GMT on Wednesday, the first of three planned for the holidays. It followed waves of missile and drone strikes that killed at least 19 people and left more than 330,000 people in Kyiv without power.",
+          "source": "Euronews",
+          "url": "https://euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building",
+          "tag": "Ukraine"
+        },
+        {
+          "title": "Trump hosts Israel's new PM Eisenkot at Mar-a-Lago",
+          "summary": "In their first meeting, Trump said Hamas must be disarmed and that there are no immediate plans for military action against Iran. Oil prices fell after his Iran remarks.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-23-2026/",
+          "tag": "Middle East"
+        },
+        {
+          "title": "Beirut Christmas tree burns as Hezbollah supporters block roads",
+          "summary": "The tree in Martyrs' Square caught fire as protesters blocked roads, including the road to the airport, during a weeks-long dispute over the state's push to disarm Hezbollah. PM Nawaf Salam ordered a firmer response to rioting.",
+          "source": "AP via KSAT",
+          "url": "https://www.ksat.com/news/world/2026/12/23/a-beirut-christmas-tree-was-torched-as-hezbollah-supporters-block-roads/",
+          "tag": "Lebanon"
+        },
+        {
+          "title": "Finnish jets shoot down suspected drone over Finland",
+          "summary": "Finland's air force brought down a suspected drone over central Finland, choosing a spot that limited the risk to civilians. Officials have not said where it came from.",
+          "source": "CTV News / AP",
+          "url": "https://www.ctvnews.ca/world/article/finnish-fighter-jets-shoot-down-suspected-drone-flying-over-finlands-airspace/",
+          "tag": "Europe"
+        },
+        {
+          "title": "Sudan displacement surges and Nigeria shuts some Niger border points",
+          "summary": "About 85,000 Sudanese were displaced in November, bringing the total internally displaced to about 8.68 million. Nigeria closed several crossings after around 21,000 people expelled by Niger arrived.",
+          "source": "allAfrica",
+          "url": "https://allafrica.com/stories/202612230110.html",
+          "tag": "Africa"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "label": "Business & Markets",
+      "items": [
+        {
+          "title": "Rand holds near R17.81 to the dollar",
+          "summary": "The rand traded at about R17.81 to the dollar, R22.79 to the pound and R19.06 to the euro. The dollar index is up roughly 8% this year.",
+          "source": "EB News Daily",
+          "url": "https://www.ebnewsdaily.co.za/2026/12/23/rand-exchange-rate-today-2026-12-23/"
+        },
+        {
+          "title": "January fuel outlook: small petrol cut, bigger diesel relief",
+          "summary": "Central Energy Fund data point to petrol falling by about 44c to 53c a litre and diesel by R1.26 to R1.57. The fuel levy relief ends on 5 January, and the official prices are due around 6 January.",
+          "source": "CAR Magazine",
+          "url": "https://www.carmag.co.za/news/industry-news/january-2027-fuel-price-forecast-south-africa-petrol-diesel/",
+          "tag": "Fuel"
+        },
+        {
+          "title": "NERSA approves 8.83% Eskom tariff increase for 2027/28",
+          "summary": "Direct Eskom customers face an average 8.83% increase from 1 April 2027. Municipalities buying from Eskom face 8.84% from 1 July 2027.",
+          "source": "BusinessTech",
+          "url": "https://businesstech.co.za/news/energy/889055/eskom-hits-south-africans-with-another-massive-electricity-price-hike-for-2027/",
+          "tag": "Energy"
+        },
+        {
+          "title": "Chip stocks drag Wall Street as AI export bill heads to Trump",
+          "summary": "The Nasdaq fell 1.1% on Tuesday. AMD, Intel and Micron dropped after Congress passed tighter AI chip export controls, S&P cut Nvidia's credit rating, and US consumer confidence slipped to 92.2.",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-23-105500626.html",
+          "tag": "Global"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "items": [
+        {
+          "title": "Proteas must win Boxing Day Test at Centurion to level England series",
+          "summary": "South Africa lost the first Test at the Wanderers by 218 runs and trail the three-match series 0-1. The second Test starts at SuperSport Park on Saturday at 10am.",
+          "source": "The National",
+          "url": "https://thenational.co.za/sport/2026-12-23-proteas-must-overcome-inner-demons-to-bounce-back-against-england-in-boxing-day-test/",
+          "tag": "Cricket"
+        },
+        {
+          "title": "Arsenal take six-point lead into Premier League Boxing Day",
+          "summary": "Arsenal lead on 37 points ahead of Manchester City (31), Brighton (30) and Liverpool (29). City visit Newcastle and Arsenal travel to Crystal Palace, while Manchester United are bottom on 11 points.",
+          "source": "Fox Sports",
+          "url": "https://www.foxsports.com/stories/soccer/premier-league-boxing-day-schedule-arsenal-man-city-man-united-relegation",
+          "tag": "Football"
+        },
+        {
+          "title": "Bulls end Sharks' 10-match home winning run in rain-soaked derby",
+          "summary": "The Bulls won 23-14 at a waterlogged Kings Park, where kick-off was delayed by about two and a half hours. A late Handré Pollard penalty denied the Sharks a losing bonus point.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/sport/rugby/urc-result-bulls-snap-sharks-10-match-winning-streak-at-soppy-kings-park/",
+          "tag": "Rugby"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech & Science",
+      "items": [
+        {
+          "title": "Trump hesitates over sweeping AI chip export bill",
+          "summary": "Congress passed the Export Controls Modernization Act without opposition, tightening chip and chipmaking-tool sales to China. Trump warned it could trigger a large trade war and has not said whether he will sign it.",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html",
+          "tag": "AI"
+        },
+        {
+          "title": "Study dates early human move out of Africa to about 110,000 years ago",
+          "summary": "Research published in Science links stone tools found in Oman and the Negev to early modern humans who spread from north-east Africa into Arabia and the Levant.",
+          "source": "allAfrica",
+          "url": "https://allafrica.com/stories/202612230110.html",
+          "tag": "Science"
+        }
+      ]
+    }
   ]
 }
