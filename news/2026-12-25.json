@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T05:14:41+02:00",
+  "lead": "Merry Christmas. Durban beachgoers are being warned of strong supermoon-driven rip currents through Sunday, while storm-displaced eThekwini families spend the day in a community hall and parts of Pinetown remain without water. Abroad, the 48-hour US-brokered Ukraine truce runs until tonight.",
+  "ticker": [
+    { "label": "USD/ZAR", "value": "17.76", "change": "-0.2%" },
+    { "label": "JSE Top 40 (early Thu)", "value": "Up", "change": "+0.3%" },
+    { "label": "R2035 bond yield", "value": "8.5%" },
+    { "label": "Gold (Thu)", "value": "Up", "change": "+1%" },
+    { "label": "95 petrol, Jan est.", "value": "-28c/l" },
+    { "label": "Diesel 50ppm, Jan est.", "value": "-R1.53/l" }
+  ],
+  "sections": [
+    {
+      "id": "sa",
+      "label": "South Africa",
+      "items": [
+        {
+          "title": "Supermoon raises rip-current danger on KZN beaches through Sunday",
+          "summary": "The NSRI says the year's closest full moon is driving stronger spring tides and rip currents along the KZN coast from 24 to 27 December. Swim only at lifeguarded beaches between the flags and keep children within reach; emergencies on 112.",
+          "source": "IOL / Sunday Tribune",
+          "url": "https://iol.co.za/sunday-tribune/news/2026-12-24-kzn-beach-warning-supermoon-set-to-fuel-dangerous-rip-currents-over-christmas-and-boxing-day",
+          "tag": "KZN"
+        },
+        {
+          "title": "Storm-displaced Durban residents spend Christmas in Waterloo hall",
+          "summary": "About 113 eThekwini residents left homeless by the 19 December storm are housed at Waterloo Community Hall, mainly from Amaoti and Verulam. Province-wide, seven people have died and more than 600 houses were destroyed.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/south-africa/2026-12-24-kzn-storm-victims-to-spend-christmas-at-waterloo-hall-after-95-homes-damaged-in-durban/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Pinetown South taps dry with no restoration date",
+          "summary": "Bulk supply cuts at Durban Heights have emptied reservoirs feeding Pinetown South, and the city says it cannot yet say when normal supply returns. Tankers are serving areas including Klaarwater, St Wendolins and Savannah Park.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/environment/2026-12-22-no-water-for-christmas-ethekwini-reservoirs-still-under-pressure-as-festive-demand-rises/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Madlanga commission: 19 people charged, final report due 25 January",
+          "summary": "A task team acting on the police-corruption inquiry's recommendations has charged 19 people in 11 cases, with no convictions yet. Hearings resume on 13 January and the final report goes to President Ramaphosa by 25 January.",
+          "source": "IOL / Daily News",
+          "url": "https://iol.co.za/dailynews/news/2026-12-22-madlanga-commission-19-people-face-criminal-charges-as-task-team-pursues-recommendations/",
+          "tag": "Courts"
+        },
+        {
+          "title": "NSFAS warns nearly 100,000 students could miss 2027 funding",
+          "summary": "The scheme's interim chair says mostly first-time applicants could be excluded without extra money, and final decisions are expected in the second week of January. Parliament's education committee says it opposes any exclusions.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/22/nsfas-still-trying-to-resolve-funding-crisis",
+          "tag": "Education"
+        },
+        {
+          "title": "Over 4,700 road users arrested as festive crashes mount",
+          "summary": "The RTMC says 4,721 people had been arrested since 1 December, 44% for drunk driving, with KZN among the provinces with the most arrests. Crashes in Limpopo and at Pongola on 21 December claimed more than 20 lives.",
+          "source": "Daily Maverick",
+          "url": "https://dailymaverick.co.za/article/2026-12-22-more-than-4700-arrested-as-drunk-driving-drives-deadly-festive-season-road-toll",
+          "tag": "Roads"
+        },
+        {
+          "title": "KZN road deaths down 6% despite nearly 600 drunk-driving arrests",
+          "summary": "Durban leads the province in drunk-driving arrests, ahead of Pietermaritzburg, Empangeni and Ladysmith. Officials say fatalities are 6% lower and crashes 18% lower than the same period last year.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/20/kzn-records-nearly-600-drunk-driving-arrests-so-far-this-festive-season",
+          "tag": "KZN"
+        },
+        {
+          "title": "eThekwini bins collected over holidays, recycling paused until 4 January",
+          "summary": "Refuse collection continues on public holidays, but orange recycling bags will not be collected from 25 December to 4 January. The city also warns residents that waste workers may not ask for festive tips.",
+          "source": "IOL / Daily News",
+          "url": "https://iol.co.za/dailynews/city-watch/2026-12-22-ethekwinis-refuse-collection-to-continue-on-public-holidays/",
+          "tag": "KZN"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World",
+      "items": [
+        {
+          "title": "Ukraine Christmas truce runs until tonight amid claims of violations",
+          "summary": "The 48-hour US-brokered pause began late on Christmas Eve and ends at 23:01 local time on Christmas Day, after Russian strikes killed 17 people hours earlier. Moscow accused Kyiv of attacks, a claim not independently verified; more pauses are planned for New Year and Orthodox Christmas.",
+          "source": "AP via KSAT",
+          "url": "https://www.ksat.com/news/world/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
+          "tag": "Ukraine"
+        },
+        {
+          "title": "UN to get first interim chief in 65 years as Guterres leaves",
+          "summary": "After 11 deadlocked votes, the Security Council recommended Guyanese official Catherine Pollard as interim secretary-general from 1 January to 28 February. Guterres steps down on 31 December, and Pollard cannot be chosen as his full successor.",
+          "source": "The National",
+          "url": "https://thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/",
+          "tag": "UN"
+        },
+        {
+          "title": "Trump says no immediate plan for new action against Iran",
+          "summary": "After meeting new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago, Trump said there was no immediate military plan but warned Tehran to behave. The remarks helped push oil prices lower this week.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+          "tag": "Middle East"
+        },
+        {
+          "title": "Gaza ceasefire under strain as deadly strikes continue",
+          "summary": "Palestinian authorities reported 11 deaths from Israeli fire on 19 December, and Hamas accused Eisenkot of ignoring the Board of Peace deal. Eisenkot says troops will stay in Gaza for a long time while Hamas remains armed.",
+          "source": "Al-Monitor",
+          "url": "https://al-monitor.com/originals/2026/12/israeli-forces-kill-11-hamas-accuses-eisenkot-blatant-disregard-gaza-ceasefire",
+          "tag": "Middle East"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "label": "Business & Markets",
+      "items": [
+        {
+          "title": "Rand edges firmer to R17.76/$ in thin holiday trade",
+          "summary": "The rand gained about 0.2% on Christmas Eve, helped by firmer gold and platinum and softer oil. The JSE Top 40 rose 0.3% early, and analysts warned that thin liquidity could exaggerate moves.",
+          "source": "CNBC Africa (Reuters)",
+          "url": "https://www.cnbcafrica.com/2026/south-african-rand-inches-up-in-thin-holiday-trade",
+          "tag": "Rand"
+        },
+        {
+          "title": "Small petrol cut and bigger diesel relief forecast for January",
+          "summary": "Central Energy Fund data point to 95 petrol about 28c a litre cheaper and diesel down by up to R1.53, even after the last fuel-levy relief is reversed. The figures are not yet official.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/south-africa/2026-12-21-small-january-petrol-price-cut-predicted-as-diesel-drivers-get-good-news/",
+          "tag": "Fuel"
+        },
+        {
+          "title": "EssilorLuxottica buys Canada's New Look Vision",
+          "summary": "The eyewear giant is acquiring the Canadian optical retailer, adding close to 500 stores to its North American network.",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store",
+          "tag": "Deals"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "items": [
+        {
+          "title": "Proteas must bounce back in Boxing Day Test at Centurion",
+          "summary": "England won the first Test at the Wanderers by 218 runs inside four days, despite a century from Marcus Ackerman and 81 from Temba Bavuma. The second Test starts at SuperSport Park on 26 December, with Newlands to follow in January.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/21/england-crush-proteas-by-218-runs-in-first-test-at-wanderers",
+          "tag": "Cricket"
+        },
+        {
+          "title": "Seven Premier League games on Boxing Day, ending with Newcastle v City",
+          "summary": "Saturday's card opens with Aston Villa against Leeds and includes Hull v Liverpool, before Newcastle host Manchester City in the late kick-off. Three more matches follow on Sunday.",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule",
+          "tag": "Football"
+        },
+        {
+          "title": "Betway Premiership on festive break until January",
+          "summary": "Matchday 14, which included AmaZulu v Kruger United and Durban City v Chippa United, was the last league round of the year. Sundowns were leading the log in early December, with Pirates and AmaZulu chasing.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/18/betway-premiership-matchday-14-marks-final-round-of-fixtures-before-january-break",
+          "tag": "Football"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech & Science",
+      "items": [
+        {
+          "title": "OpenAI paper claims proof of part of a famous maths conjecture",
+          "summary": "An 896-page paper claims to prove the rank part of the Birch and Swinnerton-Dyer conjecture. A machine check in Lean passed, but number theorists have not yet reviewed it, and the full conjecture remains unsolved.",
+          "source": "ODSC",
+          "url": "https://opendatascience.com/last-week-in-ai-december-14-to-20-2026/",
+          "tag": "AI"
+        },
+        {
+          "title": "US Senate passes bills to tighten AI chip exports to China",
+          "summary": "The package, passed by unanimous consent, restricts sales of advanced AI chips and chipmaking equipment to China and other adversaries, and now goes to the House. Separately, Google agreed to a $1 billion FTC settlement over children's access to Gemini.",
+          "source": "ODSC",
+          "url": "https://opendatascience.com/last-week-in-ai-december-14-to-20-2026/",
+          "tag": "AI"
+        }
+      ]
+    }
+  ]
+}
