@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T05:14:30+02:00",
+  "lead": "Boxing Day: the Proteas start the second Test at Centurion 1-0 down to England, as KZN's storm death toll climbs to 11 and the country mourns 200m record holder Clarence Munyai. Abroad, Russian missiles hit Kyiv within an hour of the Christmas truce ending.",
+  "ticker": [
+    {
+      "label": "USD/ZAR (24 Dec)",
+      "value": "17.76",
+      "change": "+0.2%"
+    },
+    {
+      "label": "SA 2035 bond",
+      "value": "8.5%"
+    },
+    {
+      "label": "Brent (24 Dec)",
+      "value": "$89.89",
+      "change": "-0.8%"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sa",
+      "label": "South Africa",
+      "items": [
+        {
+          "title": "KZN storm death toll rises to 11 after deaths in uMsinga and Richmond",
+          "summary": "COGTA confirmed four more deaths from a wall collapse, lightning and a swollen stream. Over 600 homes were destroyed in the storms that began on 19 December, and displaced eThekwini residents are housed in Waterloo hall.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/south-africa/2026-12-25-kzn-weather-death-toll-rises-to-11-after-additional-fatalities-in-umsinga-and-richmond/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Sprinter Clarence Munyai, SA's 200m record holder, dies at 28",
+          "summary": "His family confirmed he died on Christmas Eve and asked for privacy while funeral plans are made. Munyai set the national 200m record of 19.69 seconds; no cause of death has been given.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/25/sa-mourns-passing-of-athletic-sprinter-clarence-munyai",
+          "tag": "Athletics"
+        },
+        {
+          "title": "KZN police report over 24,000 festive-season arrests",
+          "summary": "Arrests since October range from drunk driving to murder. Acting provincial commissioner Phumelele Makoba toured Umlazi and KwaMashu hotspots and warned of a rise in gender-based violence as holiday travel peaks.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/24/over-24-000-arrested-in-kzn-festive-season-operations-as-acting-top-cop-hits-hotspots",
+          "tag": "KZN"
+        },
+        {
+          "title": "Fitness influencer Sbahle Mpisane found dead in Johannesburg",
+          "summary": "The influencer known as 'Fitness Bunnie' was found on Christmas Eve near a dumping site in the Slovo Park informal settlement. The circumstances of her death have not yet been officially confirmed.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/tshisa-live/2026-12-25-we-were-supposed-to-spend-christmas-together-leon-payn-on-sbahle-mpisanes-death/"
+        },
+        {
+          "title": "Two arrested after nine suspected illegal miners found dead in Toekomsrus",
+          "summary": "Police near Randfontein came under fire when they responded to reports of a shooting. Two suspects were arrested with illegal firearms, explosives and gold-bearing material, and a third is under guard in hospital.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/24/two-arrested-after-nine-suspected-illegal-miners-found-murdered-in-toekomsrus",
+          "tag": "Crime"
+        },
+        {
+          "title": "Mashatile's Christmas message stresses unity and jobs",
+          "summary": "The deputy president acknowledged unemployment and rising living costs, noting 0.4% third-quarter growth with around 8.6 million people out of work, and said growth must translate into jobs.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/24/mashatile-calls-for-compassion-and-unity-in-christmas-message",
+          "tag": "Politics"
+        },
+        {
+          "title": "IOL year-end report card gives the GNU Cabinet a D",
+          "summary": "The outlet's assessment gave top marks of B to De Lille and Ramokgopa, citing 574 days without national load shedding, and an F to Ramaphosa, pointing to 33.7% unemployment.",
+          "source": "IOL",
+          "url": "https://iol.co.za/mercury/news/2026-12-25-iol-cabinet-report-card-2026-ramaphosas-cabinet-struggles-to-deliver-assessment-finds/",
+          "tag": "Politics"
+        },
+        {
+          "title": "Durban gears up: 1,500 officers on beachfront duty, Summer Souk open",
+          "summary": "eThekwini has a new coastal policing unit and expects about 1.2 million visitors. The Summer Souk runs at the Durban Exhibition Centre until 3 January, and Ladysmith Black Mambazo play Shongweni on 29 December.",
+          "source": "Business Sense",
+          "url": "https://www.businesssense.co.za/post/business-sense-daily-25-december-2026",
+          "tag": "KZN"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World",
+      "items": [
+        {
+          "title": "Russian missiles strike Kyiv an hour after Christmas truce ends",
+          "summary": "The 48-hour US-brokered pause expired on Friday night with both sides alleging violations. Moscow rejected Kyiv's request to extend it; two further pauses are planned for New Year and Orthodox Christmas.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+          "tag": "Ukraine"
+        },
+        {
+          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan",
+          "summary": "In his Christmas Day Urbi et Orbi blessing, the pope lamented rising civilian casualties in Ukraine, inadequate aid in Gaza and Sudan's long war, and also warned about the challenges posed by AI.",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing"
+        },
+        {
+          "title": "Sudan says RSF fighters crossed in from Ethiopia and attacked",
+          "summary": "Sudan's army reported repelling an assault near Gallabat in Gadarif state, closed the border crossing and asked the UN Security Council for an emergency meeting, accusing Ethiopia of intervening.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+          "tag": "Africa"
+        },
+        {
+          "title": "Kinshasa floods kill at least 115",
+          "summary": "Days of heavy rain in DR Congo's capital have affected about 5,600 households, with 12 people missing and health facilities damaged. Forecasters expect heavy rains to continue until at least February.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+          "tag": "Africa"
+        },
+        {
+          "title": "Stampede at Nigerian Christmas charity event kills 19",
+          "summary": "Crowds gathered in Calabar, Cross River State, after rumours of a rice handout that police say was not taking place. Twelve people were injured and an investigation is under way.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19",
+          "tag": "Africa"
+        },
+        {
+          "title": "US winter storm snarls Christmas travel",
+          "summary": "More than 700 flights were cancelled and about 7,600 delayed on Christmas Day as wind, snow and floods hit the Northeast and Midwest. Over 200,000 customers lost power and two deaths were linked to the storm.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "label": "Business & Markets",
+      "items": [
+        {
+          "title": "Rand firms in thin holiday trade",
+          "summary": "The rand gained 0.2% to about R17.76 to the dollar early on Christmas Eve, with the JSE Top 40 up 0.3% and the 2035 bond yield steady at 8.5%.",
+          "source": "IUX",
+          "url": "https://www.iux24.com/news/south-african-rand-edges-higher-in-thin-holiday-trade-as-commodity-prices-rise-20261224/"
+        },
+        {
+          "title": "Brent slips under $90 as Iran fears ease",
+          "summary": "Oil fell after Trump said there was no immediate plan for new action against Iran, US stockpiles rose unexpectedly and a Libyan pipeline reopened. Tanker attacks near the Gulf continue to support prices.",
+          "source": "Admiral Markets",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/oil-price-today-24-december-2026"
+        },
+        {
+          "title": "Illicit alcohol cost SA R16.9bn in tax and 6,000 jobs, study says",
+          "summary": "Econometrix, writing for the Consumer Goods Council, put the illicit trade at about 7% of the market in 2024. A UCT economist disputes the industry's claim of rapid growth in illegal sales.",
+          "source": "IOL",
+          "url": "https://iol.co.za/dailynews/news/2026-12-25-illicit-alcohol-costs-sa-over-6000-jobs-and-r169bn-in-tax-report-finds/"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "items": [
+        {
+          "title": "Proteas must win at Centurion to stay alive against England",
+          "summary": "Play starts at 10am today with South Africa 1-0 down after a 218-run loss at the Wanderers. Lhuan-dre Pretorius (thumb) and Lungi Ngidi (illness) are out; Tony de Zorzi or Corbin Bosch could come in.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/sport/cricket/proteas-cards-close-chest-v-england/",
+          "tag": "Cricket"
+        },
+        {
+          "title": "Seven Premier League games on Boxing Day",
+          "summary": "Villa v Leeds kicks off at 12:30 GMT (14:30 SA), Hull host Liverpool at 17:30 GMT and Newcastle v Manchester City closes the day at 20:00 GMT (22:00 SA).",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule",
+          "tag": "Football"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech & Science",
+      "items": [
+        {
+          "title": "Altman calls for US agency to police the most powerful AI",
+          "summary": "OpenAI's chief proposed oversight of frontier labs with safety limits. Separately, South Africa withdrew its draft AI policy over suspected AI-generated sources and aims to send a revised draft to Cabinet in March 2027.",
+          "source": "IOL",
+          "url": "https://iol.co.za/technology/2026-12-25-sam-altman-calls-for-us-limits-on-ai-as-south-africa-revises-its-policy/",
+          "tag": "AI"
+        },
+        {
+          "title": "Cohere completes merger with Germany's Aleph Alpha",
+          "summary": "The combined enterprise-AI company will trade under the Cohere name after regulators signed off on the deal first announced in April.",
+          "source": "ITPro",
+          "url": "https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains",
+          "tag": "AI"
+        }
+      ]
+    }
+  ]
+}
