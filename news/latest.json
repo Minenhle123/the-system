@@ -1,21 +1,34 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T05:14:30+02:00",
-  "lead": "Boxing Day: the Proteas start the second Test at Centurion 1-0 down to England, as KZN's storm death toll climbs to 11 and the country mourns 200m record holder Clarence Munyai. Abroad, Russian missiles hit Kyiv within an hour of the Christmas truce ending.",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T05:14:46+02:00",
+  "lead": "The Proteas resume at Centurion on day two needing a fightback after being bowled out for 247, while Pretoria urges Washington to choose dialogue over force on Cuba. Abroad, Kyiv counts the cost of strikes that followed the Christmas truce.",
   "ticker": [
     {
-      "label": "USD/ZAR (24 Dec)",
-      "value": "17.76",
-      "change": "+0.2%"
+      "label": "USD/ZAR",
+      "value": "17.74"
     },
     {
-      "label": "SA 2035 bond",
-      "value": "8.5%"
+      "label": "GBP/ZAR",
+      "value": "22.69"
     },
     {
-      "label": "Brent (24 Dec)",
-      "value": "$89.89",
-      "change": "-0.8%"
+      "label": "EUR/ZAR",
+      "value": "18.99"
+    },
+    {
+      "label": "JSE Top 40",
+      "value": "103,470",
+      "change": "+0.8%"
+    },
+    {
+      "label": "Brent",
+      "value": "$88.22",
+      "change": "-2.7%"
+    },
+    {
+      "label": "Gold",
+      "value": "3,647",
+      "change": "+0.8%"
     }
   ],
   "sections": [
@@ -24,59 +37,58 @@
       "label": "South Africa",
       "items": [
         {
-          "title": "KZN storm death toll rises to 11 after deaths in uMsinga and Richmond",
-          "summary": "COGTA confirmed four more deaths from a wall collapse, lightning and a swollen stream. Over 600 homes were destroyed in the storms that began on 19 December, and displaced eThekwini residents are housed in Waterloo hall.",
+          "title": "Dirco urges US to pick dialogue over military action against Cuba",
+          "summary": "Spokesperson Phindile Kunene said South Africa is deeply concerned about Cuba's situation, warning that force without UN Security Council approval or a self-defence basis could amount to aggression, and called for de-escalation and sanctions relief.",
+          "source": "The Witness",
+          "url": "https://witness.co.za/news/2026/12/26/south-africa-warns-trump-against-military-action-as-cuba-tensions-escalate/",
+          "tag": "Diplomacy"
+        },
+        {
+          "title": "Mayor reports quiet Boxing Day on Durban beachfront",
+          "summary": "eThekwini Mayor Mxolisi Phakathi inspected the beachfront and reported no crime incidents during his visit. The NSRI warned of strong spring tides through today, and Reunion Beach was listed as closed to swimmers over water quality.",
+          "source": "MDN News",
+          "url": "https://mdntvlive.com/durban-beachfront-safety-boxing-day/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Ten Tzaneen crash victims buried; uPhongolo funeral set for Monday",
+          "summary": "Ten of the 16 people killed when a bus and truck collided on the R36 near Tzaneen were laid to rest at Nkowankowa Stadium. A mass funeral for six victims of last weekend's N2 crash is planned in uPhongolo, KZN, on Monday.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/26/families-bid-farewell-to-10-victims-of-fatal-tzaneen-collision",
+          "tag": "Roads"
+        },
+        {
+          "title": "Police question man linked to Sbahle Mpisane over separate charge",
+          "summary": "A man described as the influencer's boyfriend was questioned on Friday night on an unrelated charge, police say, with no confirmed link to her murder. Shauwn Mkhize says she will respect the family's wish and stay away from the funeral.",
           "source": "IOL",
-          "url": "https://iol.co.za/news/south-africa/2026-12-25-kzn-weather-death-toll-rises-to-11-after-additional-fatalities-in-umsinga-and-richmond/",
+          "url": "https://iol.co.za/news/crime-and-courts/2026-12-26-man-described-as-sbahle-mpisanes-boyfriend-questioned-by-police/",
           "tag": "KZN"
         },
         {
-          "title": "Sprinter Clarence Munyai, SA's 200m record holder, dies at 28",
-          "summary": "His family confirmed he died on Christmas Eve and asked for privacy while funeral plans are made. Munyai set the national 200m record of 19.69 seconds; no cause of death has been given.",
-          "source": "EWN",
-          "url": "https://www.ewn.co.za/2026/12/25/sa-mourns-passing-of-athletic-sprinter-clarence-munyai",
-          "tag": "Athletics"
-        },
-        {
-          "title": "KZN police report over 24,000 festive-season arrests",
-          "summary": "Arrests since October range from drunk driving to murder. Acting provincial commissioner Phumelele Makoba toured Umlazi and KwaMashu hotspots and warned of a rise in gender-based violence as holiday travel peaks.",
-          "source": "EWN",
-          "url": "https://www.ewn.co.za/2026/12/24/over-24-000-arrested-in-kzn-festive-season-operations-as-acting-top-cop-hits-hotspots",
+          "title": "Abandoned week-old baby found at Pinetown hospital",
+          "summary": "During a Christmas Day visit to St Mary's Hospital, Health MEC Nomagugu Simelane was told staff were caring for a seven-day-old boy allegedly left behind by his mother. KZN hospitals delivered 69 babies by 9am on Christmas morning.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/news/south-africa/weather/in-case-you-missed-it-26-december-2026/",
           "tag": "KZN"
         },
         {
-          "title": "Fitness influencer Sbahle Mpisane found dead in Johannesburg",
-          "summary": "The influencer known as 'Fitness Bunnie' was found on Christmas Eve near a dumping site in the Slovo Park informal settlement. The circumstances of her death have not yet been officially confirmed.",
+          "title": "Lebombo tops SA's ports with 24,000 Christmas Day crossings",
+          "summary": "The Border Management Authority says the Mozambique crossing handled more travellers than OR Tambo airport on Christmas Day, mostly departures, while Beitbridge processed just over 13,000 people in the same 24 hours.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/26/over-24-000-travellers-pass-through-lebombo-border-on-christmas-day",
+          "tag": "Travel"
+        },
+        {
+          "title": "Veteran journalist Russel Molefe dies at 57",
+          "summary": "The two-time SAB environmental journalism award winner, who worked at the Sowetan, City Press and IOL among others, died on Christmas Day in a Limpopo hospital. His family is awaiting confirmation of the cause.",
           "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/tshisa-live/2026-12-25-we-were-supposed-to-spend-christmas-together-leon-payn-on-sbahle-mpisanes-death/"
+          "url": "https://www.timeslive.co.za/news/2026-12-26-award-winning-journalist-russel-molefe-dies-aged-57/"
         },
         {
-          "title": "Two arrested after nine suspected illegal miners found dead in Toekomsrus",
-          "summary": "Police near Randfontein came under fire when they responded to reports of a shooting. Two suspects were arrested with illegal firearms, explosives and gold-bearing material, and a third is under guard in hospital.",
-          "source": "EWN",
-          "url": "https://www.ewn.co.za/2026/12/24/two-arrested-after-nine-suspected-illegal-miners-found-murdered-in-toekomsrus",
-          "tag": "Crime"
-        },
-        {
-          "title": "Mashatile's Christmas message stresses unity and jobs",
-          "summary": "The deputy president acknowledged unemployment and rising living costs, noting 0.4% third-quarter growth with around 8.6 million people out of work, and said growth must translate into jobs.",
-          "source": "EWN",
-          "url": "https://www.ewn.co.za/2026/12/24/mashatile-calls-for-compassion-and-unity-in-christmas-message",
-          "tag": "Politics"
-        },
-        {
-          "title": "IOL year-end report card gives the GNU Cabinet a D",
-          "summary": "The outlet's assessment gave top marks of B to De Lille and Ramokgopa, citing 574 days without national load shedding, and an F to Ramaphosa, pointing to 33.7% unemployment.",
-          "source": "IOL",
-          "url": "https://iol.co.za/mercury/news/2026-12-25-iol-cabinet-report-card-2026-ramaphosas-cabinet-struggles-to-deliver-assessment-finds/",
-          "tag": "Politics"
-        },
-        {
-          "title": "Durban gears up: 1,500 officers on beachfront duty, Summer Souk open",
-          "summary": "eThekwini has a new coastal policing unit and expects about 1.2 million visitors. The Summer Souk runs at the Durban Exhibition Centre until 3 January, and Ladysmith Black Mambazo play Shongweni on 29 December.",
-          "source": "Business Sense",
-          "url": "https://www.businesssense.co.za/post/business-sense-daily-25-december-2026",
-          "tag": "KZN"
+          "title": "Police dog finds missing Eastern Cape toddler alive after two days",
+          "summary": "Ogi, a Belgian shepherd from the Mthatha K9 unit, tracked down a three-year-old girl who had gone missing in Thafalehashe on 22 December.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/2026-12-26-k9-tracker-dog-finds-missing-three-year-old-girl-alive-after-two-day-search/"
         }
       ]
     },
@@ -85,44 +97,46 @@
       "label": "World",
       "items": [
         {
-          "title": "Russian missiles strike Kyiv an hour after Christmas truce ends",
-          "summary": "The 48-hour US-brokered pause expired on Friday night with both sides alleging violations. Moscow rejected Kyiv's request to extend it; two further pauses are planned for New Year and Orthodox Christmas.",
+          "title": "Kyiv says Russia used North Korean missiles on power plant after truce",
+          "summary": "Strikes hours after the 48-hour Christmas ceasefire ended killed one person in Kyiv and cut water to parts of the city. Zelenskyy warned of a large strike before New Year; two more short pauses are planned.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+          "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant",
           "tag": "Ukraine"
         },
         {
-          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan",
-          "summary": "In his Christmas Day Urbi et Orbi blessing, the pope lamented rising civilian casualties in Ukraine, inadequate aid in Gaza and Sudan's long war, and also warned about the challenges posed by AI.",
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing"
+          "title": "US lawmakers from both parties caution Trump on Cuba",
+          "summary": "Democrats and some Republicans say Cuba poses no imminent threat and that force without Congress would be unlawful, as Trump keeps military options open and a US warship was spotted off the island.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba",
+          "tag": "Cuba"
         },
         {
-          "title": "Sudan says RSF fighters crossed in from Ethiopia and attacked",
-          "summary": "Sudan's army reported repelling an assault near Gallabat in Gadarif state, closed the border crossing and asked the UN Security Council for an emergency meeting, accusing Ethiopia of intervening.",
+          "title": "Tel Aviv protest turns violent as PM Eisenkot warns of incitement",
+          "summary": "Thousands rallied against the new government, with some blocking a main highway and clashing with police; 13 were injured. Prime Minister Gadi Eisenkot has called a security council meeting for today.",
+          "source": "ABC7 / AP",
+          "url": "https://abc7ny.com/story/israels-latest-anti-government-protest-turns-violent-new-leader-warns-incitement/20198126/",
+          "tag": "Israel"
+        },
+        {
+          "title": "Israeli fire kills at least four in Gaza",
+          "summary": "Health officials reported deaths in Beit Lahiya and the Shati camp on Saturday. More than 1,800 people have been killed since the October 2025 ceasefire, according to local authorities.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+          "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+          "tag": "Gaza"
+        },
+        {
+          "title": "US calls for halt to cross-border RSF attacks in eastern Sudan",
+          "summary": "Washington voiced deep concern over RSF assaults into Gedaref and Blue Nile states and urged neighbouring countries to stop arming the war. Khartoum accuses Ethiopia of backing the attack; the border crossing is closed.",
+          "source": "Sudan Tribune",
+          "url": "https://sudantribune.com/article/322773",
           "tag": "Africa"
         },
         {
-          "title": "Kinshasa floods kill at least 115",
-          "summary": "Days of heavy rain in DR Congo's capital have affected about 5,600 households, with 12 people missing and health facilities damaged. Forecasters expect heavy rains to continue until at least February.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+          "title": "Uganda frees opposition leader and ex-army chief Mugisha Muntu",
+          "summary": "Muntu, detained by the military on 15 December over alleged subversion, was released without charge, his Alliance for National Transformation said. Army chief Muhoozi Kainerugaba had said the arrest was on his orders.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/africa/2026-12-26-detained-former-ugandan-military-chief-and-opposition-leader-released/",
           "tag": "Africa"
-        },
-        {
-          "title": "Stampede at Nigerian Christmas charity event kills 19",
-          "summary": "Crowds gathered in Calabar, Cross River State, after rumours of a rice handout that police say was not taking place. Twelve people were injured and an investigation is under way.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19",
-          "tag": "Africa"
-        },
-        {
-          "title": "US winter storm snarls Christmas travel",
-          "summary": "More than 700 flights were cancelled and about 7,600 delayed on Christmas Day as wind, snow and floods hit the Northeast and Midwest. Over 200,000 customers lost power and two deaths were linked to the storm.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest"
         }
       ]
     },
@@ -131,22 +145,25 @@
       "label": "Business & Markets",
       "items": [
         {
-          "title": "Rand firms in thin holiday trade",
-          "summary": "The rand gained 0.2% to about R17.76 to the dollar early on Christmas Eve, with the JSE Top 40 up 0.3% and the 2035 bond yield steady at 8.5%.",
-          "source": "IUX",
-          "url": "https://www.iux24.com/news/south-african-rand-edges-higher-in-thin-holiday-trade-as-commodity-prices-rise-20261224/"
+          "title": "Rand flat near R17.74 in holiday trade; Top 40 gains",
+          "summary": "The rand was little changed against the dollar heading into the final week of the year, while the JSE Top 40 rose about 0.8%. November trade figures are due on 31 December.",
+          "source": "The Rio Times",
+          "url": "https://www.riotimesonline.com/africa-intelligence-brief-saturday-december-26-2026",
+          "tag": "Rand"
         },
         {
-          "title": "Brent slips under $90 as Iran fears ease",
-          "summary": "Oil fell after Trump said there was no immediate plan for new action against Iran, US stockpiles rose unexpectedly and a Libyan pipeline reopened. Tanker attacks near the Gulf continue to support prices.",
-          "source": "Admiral Markets",
-          "url": "https://admiralmarkets.com/analytics/traders-blog/oil-price-today-24-december-2026"
+          "title": "January fuel projections point to lower prices at the pump",
+          "summary": "Central Energy Fund data cited by CAR put coastal 95 petrol around R25.32 a litre and diesel lower still for January, with the official adjustment expected close to 6 January.",
+          "source": "CAR Magazine",
+          "url": "https://www.carmag.co.za/news/industry-news/january-2027-fuel-price-forecast-south-africa-petrol-diesel/",
+          "tag": "Fuel"
         },
         {
-          "title": "Illicit alcohol cost SA R16.9bn in tax and 6,000 jobs, study says",
-          "summary": "Econometrix, writing for the Consumer Goods Council, put the illicit trade at about 7% of the market in 2024. A UCT economist disputes the industry's claim of rapid growth in illegal sales.",
-          "source": "IOL",
-          "url": "https://iol.co.za/dailynews/news/2026-12-25-illicit-alcohol-costs-sa-over-6000-jobs-and-r169bn-in-tax-report-finds/"
+          "title": "Economist sees no immediate food supply risk from heat",
+          "summary": "Agricultural economist Wandile Sihlobo says it is too early in the summer crop season to judge the impact of heat and uneven rain, with rainfall over coming months set to decide the outlook.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/no-immediate-threat-to-food-supply-despite-extreme-weather-economist-says",
+          "tag": "Agriculture"
         }
       ]
     },
@@ -155,17 +172,17 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Proteas must win at Centurion to stay alive against England",
-          "summary": "Play starts at 10am today with South Africa 1-0 down after a 218-run loss at the Wanderers. Lhuan-dre Pretorius (thumb) and Lungi Ngidi (illness) are out; Tony de Zorzi or Corbin Bosch could come in.",
-          "source": "The Citizen",
-          "url": "https://www.citizen.co.za/sport/cricket/proteas-cards-close-chest-v-england/",
+          "title": "Proteas all out for 247 as England take control at Centurion",
+          "summary": "Temba Bavuma's 84 and a 94-run stand with Ryan Rickelton steadied South Africa after an early collapse. England reached 8 without loss at stumps on day one and lead the series 1-0.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/sport/cricket/2026-12-26-shambolic-batting-leaves-proteas-fighting-to-stay-in-series/",
           "tag": "Cricket"
         },
         {
-          "title": "Seven Premier League games on Boxing Day",
-          "summary": "Villa v Leeds kicks off at 12:30 GMT (14:30 SA), Hull host Liverpool at 17:30 GMT and Newcastle v Manchester City closes the day at 20:00 GMT (22:00 SA).",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule",
+          "title": "Brighton thrash Fulham 4-0 on Boxing Day; City win at Newcastle",
+          "summary": "Other results: Villa 2-0 Leeds, Everton 0-2 Sunderland, Hull 1-1 Liverpool, Ipswich 0-0 Brentford and Spurs 1-0 Bournemouth. Manchester City won 2-1 at Newcastle.",
+          "source": "Fish4News",
+          "url": "https://fish4news.co.uk/boxing-day-football-results-2026-premier-league-efl-uk/",
           "tag": "Football"
         }
       ]
@@ -175,18 +192,18 @@
       "label": "Tech & Science",
       "items": [
         {
-          "title": "Altman calls for US agency to police the most powerful AI",
-          "summary": "OpenAI's chief proposed oversight of frontier labs with safety limits. Separately, South Africa withdrew its draft AI policy over suspected AI-generated sources and aims to send a revised draft to Cabinet in March 2027.",
-          "source": "IOL",
-          "url": "https://iol.co.za/technology/2026-12-25-sam-altman-calls-for-us-limits-on-ai-as-south-africa-revises-its-policy/",
+          "title": "China vows to retaliate over US AI chip export bill",
+          "summary": "Beijing says the bipartisan bill, which Trump says he will sign, would shut Chinese firms out of overseas data centres and tighten limits on chipmaking tools, warning of disruption to global supply chains.",
+          "source": "eNCA / AFP",
+          "url": "https://www.enca.com/business/china-vows-retaliate-against-us-chip-export-controls",
           "tag": "AI"
         },
         {
-          "title": "Cohere completes merger with Germany's Aleph Alpha",
-          "summary": "The combined enterprise-AI company will trade under the Cohere name after regulators signed off on the deal first announced in April.",
-          "source": "ITPro",
-          "url": "https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains",
-          "tag": "AI"
+          "title": "SpaceX catches both Starship stages for the first time",
+          "summary": "On Flight 16 the tower caught the Super Heavy booster minutes after launch and the ship about 22 hours later, a key step towards a fully reusable rocket.",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability",
+          "tag": "Space"
         }
       ]
     }

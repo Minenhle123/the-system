@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T05:14:46+02:00",
+  "lead": "The Proteas resume at Centurion on day two needing a fightback after being bowled out for 247, while Pretoria urges Washington to choose dialogue over force on Cuba. Abroad, Kyiv counts the cost of strikes that followed the Christmas truce.",
+  "ticker": [
+    {
+      "label": "USD/ZAR",
+      "value": "17.74"
+    },
+    {
+      "label": "GBP/ZAR",
+      "value": "22.69"
+    },
+    {
+      "label": "EUR/ZAR",
+      "value": "18.99"
+    },
+    {
+      "label": "JSE Top 40",
+      "value": "103,470",
+      "change": "+0.8%"
+    },
+    {
+      "label": "Brent",
+      "value": "$88.22",
+      "change": "-2.7%"
+    },
+    {
+      "label": "Gold",
+      "value": "3,647",
+      "change": "+0.8%"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sa",
+      "label": "South Africa",
+      "items": [
+        {
+          "title": "Dirco urges US to pick dialogue over military action against Cuba",
+          "summary": "Spokesperson Phindile Kunene said South Africa is deeply concerned about Cuba's situation, warning that force without UN Security Council approval or a self-defence basis could amount to aggression, and called for de-escalation and sanctions relief.",
+          "source": "The Witness",
+          "url": "https://witness.co.za/news/2026/12/26/south-africa-warns-trump-against-military-action-as-cuba-tensions-escalate/",
+          "tag": "Diplomacy"
+        },
+        {
+          "title": "Mayor reports quiet Boxing Day on Durban beachfront",
+          "summary": "eThekwini Mayor Mxolisi Phakathi inspected the beachfront and reported no crime incidents during his visit. The NSRI warned of strong spring tides through today, and Reunion Beach was listed as closed to swimmers over water quality.",
+          "source": "MDN News",
+          "url": "https://mdntvlive.com/durban-beachfront-safety-boxing-day/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Ten Tzaneen crash victims buried; uPhongolo funeral set for Monday",
+          "summary": "Ten of the 16 people killed when a bus and truck collided on the R36 near Tzaneen were laid to rest at Nkowankowa Stadium. A mass funeral for six victims of last weekend's N2 crash is planned in uPhongolo, KZN, on Monday.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/26/families-bid-farewell-to-10-victims-of-fatal-tzaneen-collision",
+          "tag": "Roads"
+        },
+        {
+          "title": "Police question man linked to Sbahle Mpisane over separate charge",
+          "summary": "A man described as the influencer's boyfriend was questioned on Friday night on an unrelated charge, police say, with no confirmed link to her murder. Shauwn Mkhize says she will respect the family's wish and stay away from the funeral.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/crime-and-courts/2026-12-26-man-described-as-sbahle-mpisanes-boyfriend-questioned-by-police/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Abandoned week-old baby found at Pinetown hospital",
+          "summary": "During a Christmas Day visit to St Mary's Hospital, Health MEC Nomagugu Simelane was told staff were caring for a seven-day-old boy allegedly left behind by his mother. KZN hospitals delivered 69 babies by 9am on Christmas morning.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/news/south-africa/weather/in-case-you-missed-it-26-december-2026/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Lebombo tops SA's ports with 24,000 Christmas Day crossings",
+          "summary": "The Border Management Authority says the Mozambique crossing handled more travellers than OR Tambo airport on Christmas Day, mostly departures, while Beitbridge processed just over 13,000 people in the same 24 hours.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/26/over-24-000-travellers-pass-through-lebombo-border-on-christmas-day",
+          "tag": "Travel"
+        },
+        {
+          "title": "Veteran journalist Russel Molefe dies at 57",
+          "summary": "The two-time SAB environmental journalism award winner, who worked at the Sowetan, City Press and IOL among others, died on Christmas Day in a Limpopo hospital. His family is awaiting confirmation of the cause.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/2026-12-26-award-winning-journalist-russel-molefe-dies-aged-57/"
+        },
+        {
+          "title": "Police dog finds missing Eastern Cape toddler alive after two days",
+          "summary": "Ogi, a Belgian shepherd from the Mthatha K9 unit, tracked down a three-year-old girl who had gone missing in Thafalehashe on 22 December.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/2026-12-26-k9-tracker-dog-finds-missing-three-year-old-girl-alive-after-two-day-search/"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World",
+      "items": [
+        {
+          "title": "Kyiv says Russia used North Korean missiles on power plant after truce",
+          "summary": "Strikes hours after the 48-hour Christmas ceasefire ended killed one person in Kyiv and cut water to parts of the city. Zelenskyy warned of a large strike before New Year; two more short pauses are planned.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant",
+          "tag": "Ukraine"
+        },
+        {
+          "title": "US lawmakers from both parties caution Trump on Cuba",
+          "summary": "Democrats and some Republicans say Cuba poses no imminent threat and that force without Congress would be unlawful, as Trump keeps military options open and a US warship was spotted off the island.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba",
+          "tag": "Cuba"
+        },
+        {
+          "title": "Tel Aviv protest turns violent as PM Eisenkot warns of incitement",
+          "summary": "Thousands rallied against the new government, with some blocking a main highway and clashing with police; 13 were injured. Prime Minister Gadi Eisenkot has called a security council meeting for today.",
+          "source": "ABC7 / AP",
+          "url": "https://abc7ny.com/story/israels-latest-anti-government-protest-turns-violent-new-leader-warns-incitement/20198126/",
+          "tag": "Israel"
+        },
+        {
+          "title": "Israeli fire kills at least four in Gaza",
+          "summary": "Health officials reported deaths in Beit Lahiya and the Shati camp on Saturday. More than 1,800 people have been killed since the October 2025 ceasefire, according to local authorities.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+          "tag": "Gaza"
+        },
+        {
+          "title": "US calls for halt to cross-border RSF attacks in eastern Sudan",
+          "summary": "Washington voiced deep concern over RSF assaults into Gedaref and Blue Nile states and urged neighbouring countries to stop arming the war. Khartoum accuses Ethiopia of backing the attack; the border crossing is closed.",
+          "source": "Sudan Tribune",
+          "url": "https://sudantribune.com/article/322773",
+          "tag": "Africa"
+        },
+        {
+          "title": "Uganda frees opposition leader and ex-army chief Mugisha Muntu",
+          "summary": "Muntu, detained by the military on 15 December over alleged subversion, was released without charge, his Alliance for National Transformation said. Army chief Muhoozi Kainerugaba had said the arrest was on his orders.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/africa/2026-12-26-detained-former-ugandan-military-chief-and-opposition-leader-released/",
+          "tag": "Africa"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "label": "Business & Markets",
+      "items": [
+        {
+          "title": "Rand flat near R17.74 in holiday trade; Top 40 gains",
+          "summary": "The rand was little changed against the dollar heading into the final week of the year, while the JSE Top 40 rose about 0.8%. November trade figures are due on 31 December.",
+          "source": "The Rio Times",
+          "url": "https://www.riotimesonline.com/africa-intelligence-brief-saturday-december-26-2026",
+          "tag": "Rand"
+        },
+        {
+          "title": "January fuel projections point to lower prices at the pump",
+          "summary": "Central Energy Fund data cited by CAR put coastal 95 petrol around R25.32 a litre and diesel lower still for January, with the official adjustment expected close to 6 January.",
+          "source": "CAR Magazine",
+          "url": "https://www.carmag.co.za/news/industry-news/january-2027-fuel-price-forecast-south-africa-petrol-diesel/",
+          "tag": "Fuel"
+        },
+        {
+          "title": "Economist sees no immediate food supply risk from heat",
+          "summary": "Agricultural economist Wandile Sihlobo says it is too early in the summer crop season to judge the impact of heat and uneven rain, with rainfall over coming months set to decide the outlook.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/no-immediate-threat-to-food-supply-despite-extreme-weather-economist-says",
+          "tag": "Agriculture"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "items": [
+        {
+          "title": "Proteas all out for 247 as England take control at Centurion",
+          "summary": "Temba Bavuma's 84 and a 94-run stand with Ryan Rickelton steadied South Africa after an early collapse. England reached 8 without loss at stumps on day one and lead the series 1-0.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/sport/cricket/2026-12-26-shambolic-batting-leaves-proteas-fighting-to-stay-in-series/",
+          "tag": "Cricket"
+        },
+        {
+          "title": "Brighton thrash Fulham 4-0 on Boxing Day; City win at Newcastle",
+          "summary": "Other results: Villa 2-0 Leeds, Everton 0-2 Sunderland, Hull 1-1 Liverpool, Ipswich 0-0 Brentford and Spurs 1-0 Bournemouth. Manchester City won 2-1 at Newcastle.",
+          "source": "Fish4News",
+          "url": "https://fish4news.co.uk/boxing-day-football-results-2026-premier-league-efl-uk/",
+          "tag": "Football"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech & Science",
+      "items": [
+        {
+          "title": "China vows to retaliate over US AI chip export bill",
+          "summary": "Beijing says the bipartisan bill, which Trump says he will sign, would shut Chinese firms out of overseas data centres and tighten limits on chipmaking tools, warning of disruption to global supply chains.",
+          "source": "eNCA / AFP",
+          "url": "https://www.enca.com/business/china-vows-retaliate-against-us-chip-export-controls",
+          "tag": "AI"
+        },
+        {
+          "title": "SpaceX catches both Starship stages for the first time",
+          "summary": "On Flight 16 the tower caught the Super Heavy booster minutes after launch and the ship about 22 hours later, a key step towards a fully reusable rocket.",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability",
+          "tag": "Space"
+        }
+      ]
+    }
+  ]
+}
