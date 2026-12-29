@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T05:14:47+02:00",
+  "lead": "South Africa has condemned the US strike on Cuba as an act of aggression and wants the UN to act, while police released a festive crackdown tally and the festive road death toll is due today. The Proteas lead England by 385 runs at Centurion.",
+  "ticker": [
+    {
+      "label": "USD/ZAR",
+      "value": "17.74"
+    },
+    {
+      "label": "EUR/ZAR",
+      "value": "18.98"
+    },
+    {
+      "label": "GBP/ZAR",
+      "value": "22.69"
+    },
+    {
+      "label": "JSE All Share (24 Dec close)",
+      "value": "111,711"
+    },
+    {
+      "label": "Brent crude",
+      "value": "$88-91"
+    },
+    {
+      "label": "Petrol 95 (Jan forecast)",
+      "value": "+2c/l"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sa",
+      "label": "South Africa",
+      "items": [
+        {
+          "title": "SA condemns US strike on Cuba, calls for UN Security Council action",
+          "summary": "DIRCO said Monday's US military strike on Havana amounts to aggression and breaches the UN Charter, and asked for the Security Council and a special General Assembly session to take up the matter, voicing solidarity with Cubans.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/2026-12-28-dirco-condemns-us-military-strike-against-cuba/",
+          "tag": "Diplomacy"
+        },
+        {
+          "title": "GBVF plan: nearly 88,000 unresolved cases, seven KZN police stations targeted",
+          "summary": "Minister Sindisiwe Chikunga reported 87,951 unresolved serious cases against women and children. Durban Central, uMlazi, iNanda, KwaDukuza, Phoenix, Empangeni and Plessislaer stations are part of a recovery drive, and R92.9m goes to KZN DNA capacity.",
+          "source": "IOL Daily News",
+          "url": "https://iol.co.za/dailynews/news/2026-12-28-seven-kzn-police-stations-identified-in-national-gbvf-case-recovery-operation/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Festive season road death toll to be released today",
+          "summary": "Transport Minister Barbara Creecy is due to announce this season's road fatality figures at the Huguenot Tunnel. Last season 1,427 people died on the roads between early December and mid-January.",
+          "source": "The Rio Times",
+          "url": "https://www.riotimesonline.com/south-africa-festive-road-toll-announcement-creecy/",
+          "tag": "Roads"
+        },
+        {
+          "title": "Police arrest over 18,000 suspects in Christmas week crackdown",
+          "summary": "SAPS said the nationwide operation also shut 638 illegal liquor outlets, including 90 in KZN, and led to 1,806 drunk-driving arrests, with KwaZulu-Natal recording the most at 442.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/crime-and-courts/2026-12-28-saps-arrests-18045-suspects-and-shuts-down-638-illegal-liquor-outlets-during-christmas-week-crackdown/",
+          "tag": "Crime"
+        },
+        {
+          "title": "39 arrested for drunk driving in Durban, including taxi drivers and police",
+          "summary": "A joint roadblock operation by provincial traffic, Durban Metro Police and SAPS netted seven taxi drivers and two police officers among others. MEC Siboniso Duma urged one suspect who escaped custody in Pinetown to hand himself over.",
+          "source": "IOL Daily News",
+          "url": "https://iol.co.za/dailynews/news/2026-12-28-taxi-drivers-police-officers-among-39-arrested-for-drunk-driving-in-durban/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Durban High Court criminal trial backlog climbs to 95%",
+          "summary": "Figures from the Office of the Chief Justice show 19 of Durban's 20 outstanding criminal trials are now backlog cases, with eight older than three years. KZN will get three of 54 new judges over two years.",
+          "source": "IOL Mercury",
+          "url": "https://iol.co.za/mercury/news/2026-12-28-durban-high-court-criminal-trial-backlog-hits-95-as-cases-drag-on-for-years/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Storm warning for parts of SA including western KZN",
+          "summary": "The Weather Service issued a yellow level 2 alert for severe thunderstorms with possible flooding, hail and wind damage across several provinces, including western KwaZulu-Natal, while the Karoo faces heatwave conditions.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-28-december-2026/",
+          "tag": "Weather"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World",
+      "items": [
+        {
+          "title": "US strikes military targets in Havana; Cuba cuts diplomatic ties",
+          "summary": "Trump said F-35 strikes on a military facility and naval shipyard were aimed at Cuba's drone and missile programme, without offering evidence. Cuba reported one injury, broke off relations with Washington and sought emergency UN sessions.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+          "tag": "Americas"
+        },
+        {
+          "title": "Russia resumes strikes on Ukraine as Christmas truce ends",
+          "summary": "Missile and drone attacks after the 48-hour ceasefire killed at least five people and hit power and water in Kyiv. Two more short truces are planned around New Year and Orthodox Christmas.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448",
+          "tag": "Europe"
+        },
+        {
+          "title": "Hezbollah confirms its military chief killed in Israeli strike near Beirut",
+          "summary": "It was Israel's first strike in the Beirut area since a June ceasefire. Lebanon's health ministry said three people died; Israel said it remains committed to the truce.",
+          "source": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/27/hezbollah-confirms-its-military-chief-was-killed-in-israeli-strike-near-beirut/",
+          "tag": "Middle East"
+        },
+        {
+          "title": "Student-backed newcomer Saicic wins Serbia's presidency in a landslide",
+          "summary": "Chemistry professor Radomir Saicic took about 85% in preliminary results from Sunday's vote, on a turnout near a third, and pledged to serve those who voted against him too.",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
+          "tag": "Europe"
+        },
+        {
+          "title": "Congo's Ebola outbreak passes 7,000 deaths",
+          "summary": "The health ministry has recorded nearly 14,000 confirmed cases of the Bundibugyo strain, which has no approved vaccine. Fighting in the east and attacks on clinics are hampering the response, though four provinces have gone 42 days without cases.",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
+          "tag": "Africa"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "label": "Business & Markets",
+      "items": [
+        {
+          "title": "Rand trades near R17.74 to the dollar as markets reopen",
+          "summary": "Reference rates put the rand at about R17.74 per dollar, R18.98 per euro and R22.69 per pound, slightly weaker than before the Christmas break.",
+          "source": "EB News Daily",
+          "url": "https://www.ebnewsdaily.co.za/2026/12/29/rand-exchange-rate-today-2026-12-29/",
+          "tag": "Rand"
+        },
+        {
+          "title": "JSE resumes near record level as Asian markets slip",
+          "summary": "The All Share restarted from Thursday's close of 111,711 points. Asian indices fell on Monday after US chip export curbs on China, with Brent around $88-91 a barrel and gold easing.",
+          "source": "Daily Investor",
+          "url": "https://dailyinvestor.com/investing/170375/trumps-world-war-iii-warning-and-coronations-bet-on-local-equities/",
+          "tag": "JSE"
+        },
+        {
+          "title": "Small petrol hike, big diesel cut projected for January",
+          "summary": "Mid-month data points to petrol 95 rising about 2c a litre and 93 about 11c, while diesel could fall by well over R1. Official changes take effect on 6 January.",
+          "source": "BusinessTech",
+          "url": "https://businesstech.co.za/news/energy/889368/bad-news-for-petrol-prices-in-south-africa-in-january/",
+          "tag": "Fuel"
+        },
+        {
+          "title": "Joburg beats December revenue target by R400m",
+          "summary": "The city says its cash reserves have grown from about eight to nearly 14 days, though it is still owed around R78bn in unpaid accounts and owes creditors about R14bn.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/politics/2026-12-22-city-of-joburg-beats-december-revenue-target-by-r400m-as-cash-coverage-improves-to-14-days/",
+          "tag": "Municipal"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "items": [
+        {
+          "title": "Bedingham's 182 puts Proteas 385 ahead of England at Centurion",
+          "summary": "South Africa closed day three on 405 for nine, with Bavuma and Jansen adding fifties. England lead the series 1-0 heading into today's fourth day, with rain forecast.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/sport/cricket/david-bedingham-ton-proteas-control-england/",
+          "tag": "Cricket"
+        },
+        {
+          "title": "Man City close in on Arsenal; Liverpool held at Hull",
+          "summary": "City beat Newcastle 2-1 on Boxing Day to sit three points behind leaders Arsenal, while Liverpool's 1-1 draw left them seven off the top.",
+          "source": "Malay Mail",
+          "url": "https://www.malaymail.com/news/sports/2026/12/27/man-city-close-gap-on-arsenal-with-newcastle-win-as-liverpool-stumble-again/248588",
+          "tag": "Football"
+        },
+        {
+          "title": "Memorial for former Bafana midfielder Thando Mngomeni today",
+          "summary": "His memorial takes place today with burial in Gugulethu on Thursday, after the Johannesburg High Court settled a family dispute over where he would be laid to rest.",
+          "source": "CrispNG",
+          "url": "https://crispng.com/south-africa-morning-wrap-december-28-2026/",
+          "tag": "Football"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech & Science",
+      "items": [
+        {
+          "title": "US AI chip export curbs on China set to become law without Trump's signature",
+          "summary": "Trump said he will neither sign nor veto the near-unanimous bill requiring licences for advanced chips such as Nvidia's Blackwell. China has promised countermeasures.",
+          "source": "The Primary",
+          "url": "https://theprimary.com/government/2026-12-28/trump-permits-china-ai-chip-ban",
+          "tag": "AI"
+        }
+      ]
+    }
+  ]
+}

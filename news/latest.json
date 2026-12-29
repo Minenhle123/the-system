@@ -1,24 +1,31 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T05:14:34+02:00",
-  "lead": "The temporary fuel levy relief ends on 5 January, so petrol is set to cost more in the new year. Eskom has now gone 587 days without load shedding, and the Proteas start day three at Centurion 63 runs ahead of England.",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T05:14:47+02:00",
+  "lead": "South Africa has condemned the US strike on Cuba as an act of aggression and wants the UN to act, while police released a festive crackdown tally and the festive road death toll is due today. The Proteas lead England by 385 runs at Centurion.",
   "ticker": [
     {
-      "label": "USD/ZAR (24 Dec)",
-      "value": "17.75"
+      "label": "USD/ZAR",
+      "value": "17.74"
     },
     {
-      "label": "JSE All Share (24 Dec)",
-      "value": "111,711",
-      "change": "+0.72%"
+      "label": "EUR/ZAR",
+      "value": "18.98"
     },
     {
-      "label": "SA CPI (Nov)",
-      "value": "5.4%"
+      "label": "GBP/ZAR",
+      "value": "22.69"
     },
     {
-      "label": "95 petrol Jan (est.)",
-      "value": "+29c/l"
+      "label": "JSE All Share (24 Dec close)",
+      "value": "111,711"
+    },
+    {
+      "label": "Brent crude",
+      "value": "$88-91"
+    },
+    {
+      "label": "Petrol 95 (Jan forecast)",
+      "value": "+2c/l"
     }
   ],
   "sections": [
@@ -27,49 +34,50 @@
       "label": "South Africa",
       "items": [
         {
-          "title": "Eskom reaches 587 days without load shedding",
-          "summary": "Eskom's plant availability is at its best level in six years, and its diesel bill has fallen by about R4.1bn year on year. The utility says it has a large surplus over the festive period and wants to end load reduction completely by March 2027.",
-          "source": "The Citizen",
-          "url": "https://www.citizen.co.za/news/eskom-hits-six-year-high-saves-r4-1bn-sa-marks-587-days-without-load-shedding/",
-          "tag": "Energy"
-        },
-        {
-          "title": "Fuel levy relief ends on 5 January, so petrol is likely to rise",
-          "summary": "The temporary cut to the general fuel levy runs out on 5 January. From 6 January the levy goes back up by R1 a litre on petrol and R1.50 on diesel, and the final pump prices will also depend on the rand and oil.",
-          "source": "The People's Register",
-          "url": "https://www.thepeoplesregister.co.za/articles/fuel-levy-relief-ends-5-january-2027-rates-guide/",
-          "tag": "Fuel"
-        },
-        {
-          "title": "Tanker fire closes the N2 near Galleria in Amanzimtoti",
-          "summary": "A tanker caught fire on Sunday evening on the N2 southbound near Galleria, and the highway was closed in both directions for a while. The northbound side has reopened. Injuries had not been confirmed, and motorists were told to use other routes.",
+          "title": "SA condemns US strike on Cuba, calls for UN Security Council action",
+          "summary": "DIRCO said Monday's US military strike on Havana amounts to aggression and breaches the UN Charter, and asked for the Security Council and a special General Assembly session to take up the matter, voicing solidarity with Cubans.",
           "source": "IOL",
-          "url": "https://iol.co.za/news/south-africa/2026-12-27-watch-tanker-fire-lights-up-amanzimtoti-sky-on-n2-near-galleria/",
+          "url": "https://iol.co.za/news/2026-12-28-dirco-condemns-us-military-strike-against-cuba/",
+          "tag": "Diplomacy"
+        },
+        {
+          "title": "GBVF plan: nearly 88,000 unresolved cases, seven KZN police stations targeted",
+          "summary": "Minister Sindisiwe Chikunga reported 87,951 unresolved serious cases against women and children. Durban Central, uMlazi, iNanda, KwaDukuza, Phoenix, Empangeni and Plessislaer stations are part of a recovery drive, and R92.9m goes to KZN DNA capacity.",
+          "source": "IOL Daily News",
+          "url": "https://iol.co.za/dailynews/news/2026-12-28-seven-kzn-police-stations-identified-in-national-gbvf-case-recovery-operation/",
           "tag": "KZN"
         },
         {
-          "title": "Durban human-trafficking case returns to court in January",
-          "summary": "A 65-year-old Durban businessman and four co-accused will be back in the Durban Regional Court in January. The case is about three Gauteng women who were allegedly lured to Durban North in 2022 with a fake job offer. The Hawks expect more arrests.",
+          "title": "Festive season road death toll to be released today",
+          "summary": "Transport Minister Barbara Creecy is due to announce this season's road fatality figures at the Huguenot Tunnel. Last season 1,427 people died on the roads between early December and mid-January.",
+          "source": "The Rio Times",
+          "url": "https://www.riotimesonline.com/south-africa-festive-road-toll-announcement-creecy/",
+          "tag": "Roads"
+        },
+        {
+          "title": "Police arrest over 18,000 suspects in Christmas week crackdown",
+          "summary": "SAPS said the nationwide operation also shut 638 illegal liquor outlets, including 90 in KZN, and led to 1,806 drunk-driving arrests, with KwaZulu-Natal recording the most at 442.",
           "source": "IOL",
-          "url": "https://iol.co.za/news/south-africa/kwazulu-natal/2026-12-27-durban-businessman-co-accused-back-in-court-in-january-for-human-trafficking-case/",
+          "url": "https://iol.co.za/news/crime-and-courts/2026-12-28-saps-arrests-18045-suspects-and-shuts-down-638-illegal-liquor-outlets-during-christmas-week-crackdown/",
+          "tag": "Crime"
+        },
+        {
+          "title": "39 arrested for drunk driving in Durban, including taxi drivers and police",
+          "summary": "A joint roadblock operation by provincial traffic, Durban Metro Police and SAPS netted seven taxi drivers and two police officers among others. MEC Siboniso Duma urged one suspect who escaped custody in Pinetown to hand himself over.",
+          "source": "IOL Daily News",
+          "url": "https://iol.co.za/dailynews/news/2026-12-28-taxi-drivers-police-officers-among-39-arrested-for-drunk-driving-in-durban/",
           "tag": "KZN"
         },
         {
-          "title": "Drunk-driving suspect escapes police custody in Pinetown",
-          "summary": "A Gauteng motorist ran from police during a joint roadblock in Pinetown and left his car behind. MEC Siboniso Duma has urged him to hand himself in. The same operation arrested 39 motorists for drunk driving.",
-          "source": "IOL",
-          "url": "https://iol.co.za/news/crime-and-courts/2026-12-27-gauteng-man-arrested-for-drunk-driving-escapes-durban-police-custody-abandons-car/",
+          "title": "Durban High Court criminal trial backlog climbs to 95%",
+          "summary": "Figures from the Office of the Chief Justice show 19 of Durban's 20 outstanding criminal trials are now backlog cases, with eight older than three years. KZN will get three of 54 new judges over two years.",
+          "source": "IOL Mercury",
+          "url": "https://iol.co.za/mercury/news/2026-12-28-durban-high-court-criminal-trial-backlog-hits-95-as-cases-drag-on-for-years/",
           "tag": "KZN"
         },
         {
-          "title": "SASSA sends help after shack fires in Cape Town and Johannesburg",
-          "summary": "Fires destroyed hundreds of homes in Langa's Joe Slovo settlement and dozens more in Turffontein and Alexandra, where one person died. SASSA is handing out meals, blankets and mattresses and has asked communities to stay alert.",
-          "source": "IOL",
-          "url": "https://iol.co.za/news/south-africa/2026-12-27-sassa-issues-festive-season-warning-after-deadly-fires-destroy-shacks/"
-        },
-        {
-          "title": "Storm warning for western KZN as Karoo heatwave continues",
-          "summary": "The Weather Service has a yellow level 2 warning for severe thunderstorms in western KwaZulu-Natal on Monday, with possible flooding, hail and wind damage. The rest of the province will be warm to hot, and the UV index is very high.",
+          "title": "Storm warning for parts of SA including western KZN",
+          "summary": "The Weather Service issued a yellow level 2 alert for severe thunderstorms with possible flooding, hail and wind damage across several provinces, including western KwaZulu-Natal, while the Karoo faces heatwave conditions.",
           "source": "The Citizen",
           "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-28-december-2026/",
           "tag": "Weather"
@@ -81,38 +89,38 @@
       "label": "World",
       "items": [
         {
-          "title": "Student-backed Saicic wins Serbia's presidential vote, early count shows",
-          "summary": "With part of the vote counted, chemistry professor Radomir Saicic had about 82%, enough to avoid a runoff. Ivica Dacic was second with about 10%. Vucic's party boycotted Sunday's vote, and final results are due within days.",
-          "source": "China Daily",
-          "url": "https://www.chinadaily.com.cn/a/202612/28/WS6b319a7ce4b03ebf851a49c6.html",
+          "title": "US strikes military targets in Havana; Cuba cuts diplomatic ties",
+          "summary": "Trump said F-35 strikes on a military facility and naval shipyard were aimed at Cuba's drone and missile programme, without offering evidence. Cuba reported one injury, broke off relations with Washington and sought emergency UN sessions.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+          "tag": "Americas"
+        },
+        {
+          "title": "Russia resumes strikes on Ukraine as Christmas truce ends",
+          "summary": "Missile and drone attacks after the 48-hour ceasefire killed at least five people and hit power and water in Kyiv. Two more short truces are planned around New Year and Orthodox Christmas.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448",
           "tag": "Europe"
         },
         {
-          "title": "Russia strikes Kyiv right after the Christmas truce ends",
-          "summary": "Missiles and drones hit Kyiv about an hour after the US-brokered 48-hour pause ended. One person was killed and 13 were taken to hospital, and some areas lost power. Two more holiday truces are planned around 30 December and 5 January.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
-          "tag": "Ukraine"
-        },
-        {
-          "title": "Israel strikes the Bekaa after killing Hezbollah's military chief",
-          "summary": "Israel killed Hezbollah commander Mohammed Ali Sharf south of Beirut, then carried out a wave of strikes in eastern Lebanon. Lebanon's president called it a dangerous escalation. It is the first major escalation since Gadi Eisenkot became prime minister.",
-          "source": "TimesLIVE / Reuters",
-          "url": "https://www.timeslive.co.za/news/world/2026-12-27-israel-launches-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander/",
+          "title": "Hezbollah confirms its military chief killed in Israeli strike near Beirut",
+          "summary": "It was Israel's first strike in the Beirut area since a June ceasefire. Lebanon's health ministry said three people died; Israel said it remains committed to the truce.",
+          "source": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/27/hezbollah-confirms-its-military-chief-was-killed-in-israeli-strike-near-beirut/",
           "tag": "Middle East"
         },
         {
-          "title": "Ebola deaths in DR Congo pass 7,000",
-          "summary": "There have been almost 14,000 confirmed cases since May in the Bundibugyo-strain outbreak, which has no approved vaccine. Most new infections are now in North Kivu. Fighting in the east is getting in the way of the response, and the WHO has called for a ceasefire.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo",
-          "tag": "Africa"
+          "title": "Student-backed newcomer Saicic wins Serbia's presidency in a landslide",
+          "summary": "Chemistry professor Radomir Saicic took about 85% in preliminary results from Sunday's vote, on a turnout near a third, and pledged to serve those who voted against him too.",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
+          "tag": "Europe"
         },
         {
-          "title": "At least 21 killed in crush outside Yaoundé stadium before a concert",
-          "summary": "Cameroon's government says at least 21 people died and 31 were injured as fans queued for a concert by rapper Tiakola. The death toll is provisional.",
-          "source": "GMA News / Reuters",
-          "url": "https://www.gmanetwork.com/news/topstories/world/1013862/at-least-21-killed-in-cameroon-stadium-crush-ahead-of-concert/story/",
+          "title": "Congo's Ebola outbreak passes 7,000 deaths",
+          "summary": "The health ministry has recorded nearly 14,000 confirmed cases of the Bundibugyo strain, which has no approved vaccine. Fighting in the east and attacks on clinics are hampering the response, though four provinces have gone 42 days without cases.",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
           "tag": "Africa"
         }
       ]
@@ -122,18 +130,32 @@
       "label": "Business & Markets",
       "items": [
         {
-          "title": "Rand ends Christmas week close to its weakest level of 2026",
-          "summary": "The rand traded around R17.75 to the dollar after its weakest close of the year, as US rate-hike bets lifted the dollar. The JSE All Share rose for a fifth day running to about 111,711. Inflation of 5.4% has some economists expecting a SARB rate hike in January.",
-          "source": "BusinessDay",
-          "url": "https://www.businessday.co.za/markets/2026-12-24-rand-heads-into-christmas-near-its-weakest-level-this-year/",
-          "tag": "Markets"
+          "title": "Rand trades near R17.74 to the dollar as markets reopen",
+          "summary": "Reference rates put the rand at about R17.74 per dollar, R18.98 per euro and R22.69 per pound, slightly weaker than before the Christmas break.",
+          "source": "EB News Daily",
+          "url": "https://www.ebnewsdaily.co.za/2026/12/29/rand-exchange-rate-today-2026-12-29/",
+          "tag": "Rand"
         },
         {
-          "title": "Early data points to higher petrol and slightly cheaper diesel in January",
-          "summary": "Early Central Energy Fund data suggests 95 petrol could go up by about 29c a litre and diesel could fall by 27c to 44c, after the levy increase. These figures are estimates, and the department will confirm the actual changes before 6 January.",
-          "source": "Cars.co.za",
-          "url": "https://www.cars.co.za/motoring-news/january-2027-fuel-price-why-petrol-may-become-more-expensive/367663/",
+          "title": "JSE resumes near record level as Asian markets slip",
+          "summary": "The All Share restarted from Thursday's close of 111,711 points. Asian indices fell on Monday after US chip export curbs on China, with Brent around $88-91 a barrel and gold easing.",
+          "source": "Daily Investor",
+          "url": "https://dailyinvestor.com/investing/170375/trumps-world-war-iii-warning-and-coronations-bet-on-local-equities/",
+          "tag": "JSE"
+        },
+        {
+          "title": "Small petrol hike, big diesel cut projected for January",
+          "summary": "Mid-month data points to petrol 95 rising about 2c a litre and 93 about 11c, while diesel could fall by well over R1. Official changes take effect on 6 January.",
+          "source": "BusinessTech",
+          "url": "https://businesstech.co.za/news/energy/889368/bad-news-for-petrol-prices-in-south-africa-in-january/",
           "tag": "Fuel"
+        },
+        {
+          "title": "Joburg beats December revenue target by R400m",
+          "summary": "The city says its cash reserves have grown from about eight to nearly 14 days, though it is still owed around R78bn in unpaid accounts and owes creditors about R14bn.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/politics/2026-12-22-city-of-joburg-beats-december-revenue-target-by-r400m-as-cash-coverage-improves-to-14-days/",
+          "tag": "Municipal"
         }
       ]
     },
@@ -142,24 +164,24 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Proteas 63 ahead of England going into day three at Centurion",
-          "summary": "South Africa closed day two on 83 for 2 in their second innings, after bowling England out for 267. Bedingham is on 41 not out and Bavuma on 11. England lead the series 1-0, and rain is forecast for Monday and Tuesday.",
-          "source": "Daily Maverick",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-27-proteas-and-england-exchange-blows-in-boxing-day-cricket-test/",
+          "title": "Bedingham's 182 puts Proteas 385 ahead of England at Centurion",
+          "summary": "South Africa closed day three on 405 for nine, with Bavuma and Jansen adding fifties. England lead the series 1-0 heading into today's fourth day, with rain forecast.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/sport/cricket/david-bedingham-ton-proteas-control-england/",
           "tag": "Cricket"
         },
         {
-          "title": "Sprinter Clarence Munyai dies at 28",
-          "summary": "Munyai, who holds the South African 200m record of 19.69 seconds, died on Christmas Eve. He went to the Rio Olympics at 17 and was part of a national 4x100m relay record team.",
-          "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/sport/2026-12-26-clarence-munyai-never-achieved-the-heights-he-seemed-destined-for-but-helped-make-relay-team-world-class/",
-          "tag": "Athletics"
+          "title": "Man City close in on Arsenal; Liverpool held at Hull",
+          "summary": "City beat Newcastle 2-1 on Boxing Day to sit three points behind leaders Arsenal, while Liverpool's 1-1 draw left them seven off the top.",
+          "source": "Malay Mail",
+          "url": "https://www.malaymail.com/news/sports/2026/12/27/man-city-close-gap-on-arsenal-with-newcastle-win-as-liverpool-stumble-again/248588",
+          "tag": "Football"
         },
         {
-          "title": "Boxing Day in the Premier League: City win at Newcastle, Liverpool held at Hull",
-          "summary": "Manchester City won 2-1 at Newcastle, and Liverpool drew 1-1 at Hull. Brighton beat Fulham 4-0 away, and Aston Villa and Spurs also won.",
-          "source": "Football Web Pages",
-          "url": "https://www.footballwebpages.co.uk/premier-league/fixtures-results",
+          "title": "Memorial for former Bafana midfielder Thando Mngomeni today",
+          "summary": "His memorial takes place today with burial in Gugulethu on Thursday, after the Johannesburg High Court settled a family dispute over where he would be laid to rest.",
+          "source": "CrispNG",
+          "url": "https://crispng.com/south-africa-morning-wrap-december-28-2026/",
           "tag": "Football"
         }
       ]
@@ -169,17 +191,10 @@
       "label": "Tech & Science",
       "items": [
         {
-          "title": "Egypt unveils sarcophagi linked to Ramses II's son at Saqqara",
-          "summary": "Archaeologists found three 19th Dynasty sarcophagi, two naming Prince Khaemwaset and one for his mother, Queen Isetnofret I. An antiquities official called it the most important find since Tutankhamun's tomb.",
-          "source": "Ahram Online",
-          "url": "https://english.ahram.org.eg/News/586488.aspx",
-          "tag": "Science"
-        },
-        {
-          "title": "OpenAI claims AI proof of a Millennium Prize maths problem",
-          "summary": "OpenAI says its model proved a stronger form of the Birch and Swinnerton-Dyer conjecture in six days. Mathematicians have not yet independently checked the claim.",
-          "source": "AI eNews digest",
-          "url": "https://aienews.org/digest/2026-12-27/",
+          "title": "US AI chip export curbs on China set to become law without Trump's signature",
+          "summary": "Trump said he will neither sign nor veto the near-unanimous bill requiring licences for advanced chips such as Nvidia's Blackwell. China has promised countermeasures.",
+          "source": "The Primary",
+          "url": "https://theprimary.com/government/2026-12-28/trump-permits-china-ai-chip-ban",
           "tag": "AI"
         }
       ]
