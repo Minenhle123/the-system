@@ -1,34 +1,16 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T05:14:35+02:00",
-  "lead": "Government says the 192 South African students in Cuba don't need to be evacuated for now, and is working to find R12.8bn so NSFAS can fund 2027 students. On Wednesday the rand weakened past R18 to the dollar, its weakest level since 2025.",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T05:14:42+02:00",
+  "lead": "South Africa's duty-free access to the US under AGOA ends today as Ramaphosa calls 2027 a year of action, while parts of Durban, including Umhlanga, start the year with water outages. The rand closed out 2026 past R18 to the dollar, its worst year since 2018.",
   "ticker": [
     {
-      "label": "USD/ZAR",
-      "value": "17.98",
-      "change": "+0.5%"
+      "label": "USD/ZAR (Thu midday)",
+      "value": "18.05"
     },
     {
-      "label": "Brent (Wed am)",
-      "value": "$88.35",
-      "change": "-1.1%"
-    },
-    {
-      "label": "WTI (Wed am)",
-      "value": "$78.08",
-      "change": "-1.1%"
-    },
-    {
-      "label": "Gold",
-      "value": "$3,554"
-    },
-    {
-      "label": "R2035 yield",
-      "value": "8.535%"
-    },
-    {
-      "label": "Repo rate",
-      "value": "7.25%"
+      "label": "JSE All Share",
+      "value": "111,014",
+      "change": "+0.22%"
     }
   ],
   "sections": [
@@ -37,57 +19,59 @@
       "label": "South Africa",
       "items": [
         {
-          "title": "No evacuation from Cuba for now, but Dirco sends an official to Havana",
-          "summary": "An evacuation committee found conditions in Cuba don't yet call for pulling out the roughly 192 South African medical students there. Dirco has sent a senior official to Havana and is strengthening contingency plans in case things get worse.",
-          "source": "TimesLIVE",
-          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-30-government-dispatches-staffer-to-check-on-192-south-african-students-in-cuba/",
-          "tag": "Cuba"
+          "title": "Ramaphosa pitches 2027 as a year of delivery, citing R1trn infrastructure plan",
+          "summary": "In his New Year message the President acknowledged a hard 2026 of joblessness and high living costs, but said government is better placed now and plans to spend up to R1 trillion on infrastructure over three years, with youth jobs a priority.",
+          "source": "SAnews",
+          "url": "https://www.sanews.gov.za/south-africa/president-ramaphosa-urges-south-africans-enter-2027-hope-and-determination",
+          "tag": "Politics"
         },
         {
-          "title": "Government seeks extra R12.8bn so NSFAS can fund 2027 students",
-          "summary": "Minister Buti Manamela says Ramaphosa and Godongwana have agreed in principle to find the money, which is due to be confirmed in February's Budget. NSFAS expects about 230,000 new students and will start telling applicants its decisions from 10 January.",
+          "title": "AGOA benefits end today, adding tariffs on some SA exports to the US",
+          "summary": "From 1 January, goods that entered the US duty-free under AGOA face standard tariffs of roughly 3.4% on top of existing US duties. Agriculture is most exposed; economists differ widely on the likely job losses.",
+          "source": "BusinessTech",
+          "url": "https://businesstech.co.za/news/business-opinion/888911/south-africa-bracing-for-disaster-this-week/",
+          "tag": "Trade"
+        },
+        {
+          "title": "Durban water outages spread as pump faults hit Wiggins waterworks",
+          "summary": "Electrical faults at the Wiggins pump station left Chesterville, Berea, Musgrave, Cato Manor and other areas dry, and eThekwini tightened water restrictions under a national order to cut use by at least 12% by mid-2027.",
           "source": "IOL",
-          "url": "https://iol.co.za/news/education/2026-12-30-money-must-be-found-government-scrambles-to-secure-r128bn-for-nsfas/",
+          "url": "https://iol.co.za/news/south-africa/2026-12-31-residents-demand-answers-as-durban-water-shortages-worsen/",
+          "tag": "KZN"
+        },
+        {
+          "title": "DA wants eThekwini to cut water to businesses owing millions",
+          "summary": "With Umhlanga and other northern suburbs hit by outages over Christmas, the DA says disconnecting large business debtors could recover R2bn-R3bn for pipe replacement. The issue has also been raised with Parliament's water committee.",
+          "source": "IOL",
+          "url": "https://iol.co.za/dailynews/news/2026-12-31-da-calls-for-water-cuts-to-businesses-owing-millions-in-durban/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Government says it will find R12.8bn so NSFAS can fund 2027 students",
+          "summary": "Higher Education Minister Buti Manamela said government has agreed in principle to find the extra money and that no qualifying student should give up a place. New applicants get funding decisions from 10 January.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/30/govt-reassures-funding-will-be-available-for-qualifying-nsfas-beneficiaries",
           "tag": "Education"
         },
         {
-          "title": "Treasury lines up criminal cases over unpaid municipal pension money",
-          "summary": "In a parliamentary reply, Finance Minister Godongwana said Treasury is preparing cases against municipal managers who don't pass staff pension deductions on to the funds. Sixteen municipalities had their equitable share withheld over this.",
-          "source": "The Citizen",
-          "url": "https://www.citizen.co.za/business/municipal-managers-face-criminal-charges-over-unpaid-pension-contributions/"
-        },
-        {
-          "title": "Fewer than one in ten murders now solved, Madlanga inquiry hears",
-          "summary": "Acting Police Minister Firoz Cachalia told the commission the murder detection rate fell to 9.5% in 2025, from 31% in 2012. A UKZN criminologist blamed too few experienced detectives and heavy caseloads.",
+          "title": "No evacuation yet for 192 SA medical students in Cuba",
+          "summary": "After the US strike on Havana, an emergency committee decided an immediate evacuation is not needed, but the Health Department is firming up contingency plans and DIRCO has sent a senior official to Cuba.",
           "source": "EWN",
-          "url": "https://www.ewn.co.za/sa-struggling-to-solve-its-murder-cases",
-          "tag": "Crime"
+          "url": "https://www.ewn.co.za/government-prepares-evacuation-plans-for-192-sa-students-as-cuba-crisis-deepens",
+          "tag": "Cuba"
         },
         {
-          "title": "Sbahle Mpisane laid to rest in Queensburgh",
-          "summary": "Family and supporters said goodbye to the 33-year-old fitness influencer at a church west of Durban. She was found dead in Johannesburg on Christmas Eve, and police had announced no arrests.",
-          "source": "The Citizen",
-          "url": "https://www.citizen.co.za/news/in-case-you-missed-it-30-december-2026/",
+          "title": "Festive road deaths down 5%, KZN toll falls to 171",
+          "summary": "Preliminary figures for 1-27 December show 970 people died in 773 fatal crashes nationally, down from 1,025 deaths a year earlier. KwaZulu-Natal recorded 171 fatalities, down from 194, and pedestrian deaths also fell.",
+          "source": "SAnews",
+          "url": "https://www.sanews.gov.za/south-africa/fatal-crashes-claim-over-900-lives",
           "tag": "KZN"
         },
         {
-          "title": "Pretoria condemns killing of 34 Christians in northern Mozambique",
-          "summary": "Dirco called the attack on a church community in Niassa province a massacre and sent condolences. It also backed Mozambique's efforts to restore stability in the north.",
-          "source": "EWN",
-          "url": "https://www.ewn.co.za/2026/12/30/sa-condemns-killing-of-34-christians-in-mozambique"
-        },
-        {
-          "title": "Durban man jailed for five years over vehicle finance fraud",
-          "summary": "A 60-year-old pleaded guilty after his identity was used to finance a Porsche Cayenne and a VW Golf R-Line worth over R1.1m. He says two men promised him extra income. The Golf has been recovered but the Porsche hasn't.",
+          "title": "All monitored Durban beaches open for New Year swimming",
+          "summary": "eThekwini's latest tests found no beach with poor E. coli readings; most rated excellent, with Addington, Brighton, Doonside and Anstey's acceptable. Swimming is allowed from 6am to 6:30pm.",
           "source": "IOL",
-          "url": "https://iol.co.za/news/south-africa/kwazulu-natal/2026-12-30-durban-man-spends-another-year-behind-bars-after-buying-porsche-and-golf-7-r-line-for-his-bosses/",
-          "tag": "KZN"
-        },
-        {
-          "title": "New Year's Eve: storms in western KZN, high fire danger in the east",
-          "summary": "There's a level 2 severe thunderstorm warning for western KwaZulu-Natal, with possible hail and localised flooding. Fire danger is extremely high in the east, and the UV index will be extreme, so take sun precautions.",
-          "source": "The Citizen",
-          "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-31-december-2026/",
+          "url": "https://iol.co.za/dailynews/news/2026-12-31-durban-beaches-open-for-swimming-as-holidaymakers-prepare-to-ring-in-the-new-year/",
           "tag": "KZN"
         }
       ]
@@ -97,38 +81,39 @@
       "label": "World",
       "items": [
         {
-          "title": "Russia and Ukraine swap prisoners ahead of New Year truce",
-          "summary": "Each side released 350 prisoners of war on Wednesday, with more expected on Thursday. That came after Russia fired about 55 missiles and 350 drones overnight, leaving more than 420,000 Ukrainian households without power, according to Zelenskyy.",
-          "source": "Scripps News (AP)",
-          "url": "https://www.scrippsnews.com/world/europe/russia-and-ukraine-swap-more-prisoners-despite-mutual-attacks-and-before-brief-ceasefire-begins",
-          "tag": "Ukraine"
-        },
-        {
-          "title": "Trump and Putin talk, and agree on new talks in the UAE",
-          "summary": "Trump said he spoke with Putin about the last phase of the prisoner exchange and the ceasefire. A Kremlin adviser said the two agreed to new three-way talks in the UAE in January.",
-          "source": "Axios",
-          "url": "https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire"
-        },
-        {
-          "title": "Tanker attacks spread from Hormuz to the Red Sea",
-          "summary": "One tanker was hit in the Strait of Hormuz and another near Saudi Arabia's Jazan refinery, and all crew were safe. An Indian seafarer died in an earlier drone strike on a ship near Hormuz. Washington warned its citizens of greater threats across the Middle East.",
-          "source": "Gulf News",
-          "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225",
-          "tag": "Middle East"
-        },
-        {
-          "title": "Guterres condemns US strikes on Cuba at the Security Council",
-          "summary": "The UN chief said the strikes broke international law, and China, Russia and France took the same line. The US ambassador defended the action, and Rubio said more strikes could follow.",
-          "source": "AND Magazine",
-          "url": "https://andmagazine.substack.com/p/morning-brief-30-december-2026",
+          "title": "Fallout continues from US strike on Havana; Cuba cuts ties with Washington",
+          "summary": "US F-35s hit a military facility and shipyard in Havana on 28 December, which Trump said targeted drone and missile programmes. Cuba denies having such weapons, severed relations and sought emergency UN sessions; the UN chief called it a breach of international law.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know",
           "tag": "Cuba"
         },
         {
-          "title": "Nigeria's ballot fight heads to the Supreme Court",
-          "summary": "An appeals court ruled against the opposition ADC's leadership, which puts Atiku Abubakar's candidacy in doubt ahead of the 16 January presidential poll. The ADC has appealed to the Supreme Court.",
-          "source": "Rio Times",
-          "url": "https://riotimesonline.com/africa-intelligence-brief-wednesday-december-30-2026",
+          "title": "Trump weighs fresh strikes on Iran as Tehran says it is ready",
+          "summary": "Trump met security aides at Mar-a-Lago on possible new strikes without reaching a decision, according to a US official. Iran's army claimed seven tankers struck mines near Hormuz, which Reuters could not verify.",
+          "source": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-31-2026/",
+          "tag": "Middle East"
+        },
+        {
+          "title": "Russia and Ukraine begin 48-hour New Year truce and swap prisoners",
+          "summary": "The ceasefire started at midnight Moscow time on 31 December, with 350 prisoners exchanged by each side in Belarus. Both sides alleged violations; another truce is planned for Orthodox Christmas and talks are due in Abu Dhabi in January.",
+          "source": "PBS NewsHour / AP",
+          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
+          "tag": "Ukraine"
+        },
+        {
+          "title": "Al Jazeera cameraman killed in drone attack in eastern Sudan",
+          "summary": "Eltayib Hassan died when a drone hit a hotel in Gedaref near the Ethiopian border. Sudanese military sources blamed the RSF paramilitary; he is the network's first journalist killed in Sudan.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues",
           "tag": "Africa"
+        },
+        {
+          "title": "World rings in 2027, with Sydney staging its biggest fireworks yet",
+          "summary": "Kiritimati, Auckland and Sydney were among the first places into the new year. Sydney launched about 9.9 tons of fireworks under heavy police presence following the 2025 Bondi Beach attack.",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations",
+          "tag": "New Year"
         }
       ]
     },
@@ -137,25 +122,25 @@
       "label": "Business & Markets",
       "items": [
         {
-          "title": "Rand breaks past R18 to the dollar, its weakest since 2025",
-          "summary": "The rand traded around R17.98 on Wednesday evening, about 0.5% weaker on the day, as the dollar stayed strong. The Top-40 slipped 0.2%, and the 2035 bond yield eased to 8.535%.",
-          "source": "Business Explainer",
-          "url": "https://businessexplainer.co.za/markets/2026/12/30/rand-slides-past-r18-despite-november-budget-surplus/",
-          "tag": "Rand"
+          "title": "Rand and JSE post their worst year since 2018",
+          "summary": "The rand crossed R18/$ on Thursday, down about 8% for 2026, while the All Share ended the year 4.2% lower at 111,014. The Iran war, US rate hikes, a gold slump and the AGOA exit weighed; Sasol shares nearly doubled.",
+          "source": "Business Day",
+          "url": "https://www.businessday.co.za/companies/2026-12-31-trumped-rand-and-jse-end-year-with-worst-losses-since-2018/",
+          "tag": "Markets"
         },
         {
-          "title": "November budget shows a surplus of R4.45bn",
-          "summary": "That compares with a deficit of nearly R15bn in November 2025. Money-supply, private credit and trade figures are due today.",
-          "source": "Business Explainer",
-          "url": "https://businessexplainer.co.za/markets/2026/12/30/rand-slides-past-r18-despite-november-budget-surplus/",
-          "tag": "Budget"
+          "title": "Small petrol cut, bigger diesel drop expected from 6 January",
+          "summary": "Mid-month Central Energy Fund data pointed to petrol falling by under 30c a litre and diesel by about R1.23-R1.53. These are estimates; official prices are still to come, and the temporary levy relief ends on 5 January.",
+          "source": "NOW in SA",
+          "url": "https://nowinsa.co.za/2026/january-2027-fuel-price-weaker-rand-dents-petrol-decrease/",
+          "tag": "Fuel"
         },
         {
-          "title": "Oil eases as US crude stockpiles rise, despite Gulf attacks",
-          "summary": "Early on Wednesday, Brent fell about 1.1% to $88.35 and WTI to $78.08. Industry data showed US crude stocks up 8.5 million barrels, which outweighed the Houthi threats against Saudi ports.",
-          "source": "Eastern Herald",
-          "url": "https://easternherald.com/market/brent-crude-oil-price-december-30-2026-us-crude-build-houthi-saudi/",
-          "tag": "Oil"
+          "title": "Medical aid premiums rise from today",
+          "summary": "New 2027 contributions take effect, including a weighted 8.2% average at Discovery Health, 8.7% at Bonitas, 7.9% at Momentum and about 7.4%-7.5% at Bestmed and Medihelp.",
+          "source": "The Swisher Post",
+          "url": "https://www.swisherpost.com/news/what-changes-on-1-january-2027-south-africa/",
+          "tag": "Consumer"
         }
       ]
     },
@@ -164,25 +149,32 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Arsenal come from behind at Fulham to go six points clear",
-          "summary": "Calvin Bassey put Fulham ahead early, but Piero Hincapie and Christos Tzolis scored before half-time to give Arsenal a 2-1 win. The result restored their six-point lead at the top.",
-          "source": "Arseblog News",
-          "url": "https://arseblog.news/2026/12/report-fulham-1-2-arsenal-inc-goals/",
+          "title": "Proteas and England head to Newlands decider from Sunday",
+          "summary": "South Africa levelled the series 1-1 with a 191-run win at Centurion, led by David Bedingham's career-best 182 and four wickets each for Rabada and Nortje. The third Test starts on 3 January in Cape Town.",
+          "source": "IOL",
+          "url": "https://iol.co.za/sport/cricket/proteas/2026-12-29-breaking-rabada-and-nortje-demolish-england-to-set-up-newlands-new-year-decider/",
+          "tag": "Cricket"
+        },
+        {
+          "title": "Bavuma climbs to No.2 in Test batting rankings",
+          "summary": "The Proteas captain reached a career-high rating and second place behind Joe Root, while Bedingham jumped 28 places to 16th. Marco Jansen still leads the all-rounder list.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/31/two-proteas-end-2026-on-a-high-with-career-best-icc-rankings",
+          "tag": "Cricket"
+        },
+        {
+          "title": "Sundowns host Pirates at Loftus on Tuesday",
+          "summary": "The Betway Premiership's big clash is on 5 January at 19:30. Over calendar 2026 Sundowns took the most league points, ahead of Pirates, AmaZulu and Chiefs.",
+          "source": "Afrik-Foot",
+          "url": "https://www.afrik-foot.com/en-za/psl-table-2026-calendar-year-sundowns-pirates-chiefs",
           "tag": "Football"
         },
         {
-          "title": "Sharks without Esterhuizen for Saturday's Lions derby in Durban",
-          "summary": "André Esterhuizen misses the URC match with calf tightness. Springbok props Ox Nché and Thomas du Toit come back into the starting front row, and Jordan Hendrikse plays flyhalf.",
-          "source": "IOL",
-          "url": "https://iol.co.za/sport/rugby/urc/2026-12-30-sharks-suffer-andr-esterhuizen-injury-setback-ahead-of-lions-urc-derby/",
-          "tag": "Rugby"
-        },
-        {
-          "title": "England recall Jack Leach for the Newlands Test decider",
-          "summary": "England have added the left-arm spinner for the third Test, which starts on 3 January in Cape Town, after illness hit their squad. The series is level at 1-1 after the Proteas' win at Centurion.",
-          "source": "IOL",
-          "url": "https://iol.co.za/sport/cricket/proteas/2026-12-28-england-recall-jack-leach-after-two-years-for-third-test-against-sa/",
-          "tag": "Cricket"
+          "title": "Arsenal go six points clear; Liverpool hit five at Villa",
+          "summary": "Arsenal won 2-1 at Fulham to lead on 41 points, while Liverpool came from 2-0 down to beat Aston Villa 5-2. Chelsea won 4-0 at Ipswich and Manchester United beat Sunderland 2-0.",
+          "source": "3News",
+          "url": "https://3news.com/sports/football/premier-league-results-30-december-2026",
+          "tag": "EPL"
         }
       ]
     },
@@ -191,18 +183,18 @@
       "label": "Tech & Science",
       "items": [
         {
-          "title": "Google says code for two Gemini 4 models was stolen",
-          "summary": "An attacker took code from a cloud testing environment over Christmas, Alphabet told the US SEC. Google says it found no sign of tampering and no access to customer or training data.",
-          "source": "AI Affairs",
-          "url": "https://www.aiaffairs.com/news/google-gemini-4-code-cloud-testing-breach/",
+          "title": "New York's frontier AI safety law takes effect today",
+          "summary": "The RAISE Act requires large developers of the most powerful AI models to publish safety frameworks and report critical incidents within 72 hours, with fines of up to $1m for a first violation.",
+          "source": "Wiley",
+          "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
           "tag": "AI"
         },
         {
-          "title": "Five tech CEOs agree to testify at a House AI safety hearing",
-          "summary": "The bosses, including Anthropic's Dario Amodei, will appear before the House Energy and Commerce Committee on 9 February. AI safety and possible new regulation are expected topics.",
-          "source": "AI Affairs",
-          "url": "https://www.aiaffairs.com/government/five-tech-ceos-house-ai-safety-hearing/",
-          "tag": "AI"
+          "title": "Dutch court orders Meta to stop selling smart glasses",
+          "summary": "An Amsterdam court found the camera glasses made covert filming too easy and barred sales and AI use of Dutch residents' recordings, with daily fines from 18 January. Meta says it will appeal.",
+          "source": "Cyprus Mail / Reuters",
+          "url": "https://cyprus-mail.com/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands",
+          "tag": "Privacy"
         }
       ]
     }

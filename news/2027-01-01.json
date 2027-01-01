@@ -1,0 +1,202 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T05:14:42+02:00",
+  "lead": "South Africa's duty-free access to the US under AGOA ends today as Ramaphosa calls 2027 a year of action, while parts of Durban, including Umhlanga, start the year with water outages. The rand closed out 2026 past R18 to the dollar, its worst year since 2018.",
+  "ticker": [
+    {
+      "label": "USD/ZAR (Thu midday)",
+      "value": "18.05"
+    },
+    {
+      "label": "JSE All Share",
+      "value": "111,014",
+      "change": "+0.22%"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sa",
+      "label": "South Africa",
+      "items": [
+        {
+          "title": "Ramaphosa pitches 2027 as a year of delivery, citing R1trn infrastructure plan",
+          "summary": "In his New Year message the President acknowledged a hard 2026 of joblessness and high living costs, but said government is better placed now and plans to spend up to R1 trillion on infrastructure over three years, with youth jobs a priority.",
+          "source": "SAnews",
+          "url": "https://www.sanews.gov.za/south-africa/president-ramaphosa-urges-south-africans-enter-2027-hope-and-determination",
+          "tag": "Politics"
+        },
+        {
+          "title": "AGOA benefits end today, adding tariffs on some SA exports to the US",
+          "summary": "From 1 January, goods that entered the US duty-free under AGOA face standard tariffs of roughly 3.4% on top of existing US duties. Agriculture is most exposed; economists differ widely on the likely job losses.",
+          "source": "BusinessTech",
+          "url": "https://businesstech.co.za/news/business-opinion/888911/south-africa-bracing-for-disaster-this-week/",
+          "tag": "Trade"
+        },
+        {
+          "title": "Durban water outages spread as pump faults hit Wiggins waterworks",
+          "summary": "Electrical faults at the Wiggins pump station left Chesterville, Berea, Musgrave, Cato Manor and other areas dry, and eThekwini tightened water restrictions under a national order to cut use by at least 12% by mid-2027.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/south-africa/2026-12-31-residents-demand-answers-as-durban-water-shortages-worsen/",
+          "tag": "KZN"
+        },
+        {
+          "title": "DA wants eThekwini to cut water to businesses owing millions",
+          "summary": "With Umhlanga and other northern suburbs hit by outages over Christmas, the DA says disconnecting large business debtors could recover R2bn-R3bn for pipe replacement. The issue has also been raised with Parliament's water committee.",
+          "source": "IOL",
+          "url": "https://iol.co.za/dailynews/news/2026-12-31-da-calls-for-water-cuts-to-businesses-owing-millions-in-durban/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Government says it will find R12.8bn so NSFAS can fund 2027 students",
+          "summary": "Higher Education Minister Buti Manamela said government has agreed in principle to find the extra money and that no qualifying student should give up a place. New applicants get funding decisions from 10 January.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/30/govt-reassures-funding-will-be-available-for-qualifying-nsfas-beneficiaries",
+          "tag": "Education"
+        },
+        {
+          "title": "No evacuation yet for 192 SA medical students in Cuba",
+          "summary": "After the US strike on Havana, an emergency committee decided an immediate evacuation is not needed, but the Health Department is firming up contingency plans and DIRCO has sent a senior official to Cuba.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/government-prepares-evacuation-plans-for-192-sa-students-as-cuba-crisis-deepens",
+          "tag": "Cuba"
+        },
+        {
+          "title": "Festive road deaths down 5%, KZN toll falls to 171",
+          "summary": "Preliminary figures for 1-27 December show 970 people died in 773 fatal crashes nationally, down from 1,025 deaths a year earlier. KwaZulu-Natal recorded 171 fatalities, down from 194, and pedestrian deaths also fell.",
+          "source": "SAnews",
+          "url": "https://www.sanews.gov.za/south-africa/fatal-crashes-claim-over-900-lives",
+          "tag": "KZN"
+        },
+        {
+          "title": "All monitored Durban beaches open for New Year swimming",
+          "summary": "eThekwini's latest tests found no beach with poor E. coli readings; most rated excellent, with Addington, Brighton, Doonside and Anstey's acceptable. Swimming is allowed from 6am to 6:30pm.",
+          "source": "IOL",
+          "url": "https://iol.co.za/dailynews/news/2026-12-31-durban-beaches-open-for-swimming-as-holidaymakers-prepare-to-ring-in-the-new-year/",
+          "tag": "KZN"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World",
+      "items": [
+        {
+          "title": "Fallout continues from US strike on Havana; Cuba cuts ties with Washington",
+          "summary": "US F-35s hit a military facility and shipyard in Havana on 28 December, which Trump said targeted drone and missile programmes. Cuba denies having such weapons, severed relations and sought emergency UN sessions; the UN chief called it a breach of international law.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know",
+          "tag": "Cuba"
+        },
+        {
+          "title": "Trump weighs fresh strikes on Iran as Tehran says it is ready",
+          "summary": "Trump met security aides at Mar-a-Lago on possible new strikes without reaching a decision, according to a US official. Iran's army claimed seven tankers struck mines near Hormuz, which Reuters could not verify.",
+          "source": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-31-2026/",
+          "tag": "Middle East"
+        },
+        {
+          "title": "Russia and Ukraine begin 48-hour New Year truce and swap prisoners",
+          "summary": "The ceasefire started at midnight Moscow time on 31 December, with 350 prisoners exchanged by each side in Belarus. Both sides alleged violations; another truce is planned for Orthodox Christmas and talks are due in Abu Dhabi in January.",
+          "source": "PBS NewsHour / AP",
+          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
+          "tag": "Ukraine"
+        },
+        {
+          "title": "Al Jazeera cameraman killed in drone attack in eastern Sudan",
+          "summary": "Eltayib Hassan died when a drone hit a hotel in Gedaref near the Ethiopian border. Sudanese military sources blamed the RSF paramilitary; he is the network's first journalist killed in Sudan.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues",
+          "tag": "Africa"
+        },
+        {
+          "title": "World rings in 2027, with Sydney staging its biggest fireworks yet",
+          "summary": "Kiritimati, Auckland and Sydney were among the first places into the new year. Sydney launched about 9.9 tons of fireworks under heavy police presence following the 2025 Bondi Beach attack.",
+          "source": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations",
+          "tag": "New Year"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "label": "Business & Markets",
+      "items": [
+        {
+          "title": "Rand and JSE post their worst year since 2018",
+          "summary": "The rand crossed R18/$ on Thursday, down about 8% for 2026, while the All Share ended the year 4.2% lower at 111,014. The Iran war, US rate hikes, a gold slump and the AGOA exit weighed; Sasol shares nearly doubled.",
+          "source": "Business Day",
+          "url": "https://www.businessday.co.za/companies/2026-12-31-trumped-rand-and-jse-end-year-with-worst-losses-since-2018/",
+          "tag": "Markets"
+        },
+        {
+          "title": "Small petrol cut, bigger diesel drop expected from 6 January",
+          "summary": "Mid-month Central Energy Fund data pointed to petrol falling by under 30c a litre and diesel by about R1.23-R1.53. These are estimates; official prices are still to come, and the temporary levy relief ends on 5 January.",
+          "source": "NOW in SA",
+          "url": "https://nowinsa.co.za/2026/january-2027-fuel-price-weaker-rand-dents-petrol-decrease/",
+          "tag": "Fuel"
+        },
+        {
+          "title": "Medical aid premiums rise from today",
+          "summary": "New 2027 contributions take effect, including a weighted 8.2% average at Discovery Health, 8.7% at Bonitas, 7.9% at Momentum and about 7.4%-7.5% at Bestmed and Medihelp.",
+          "source": "The Swisher Post",
+          "url": "https://www.swisherpost.com/news/what-changes-on-1-january-2027-south-africa/",
+          "tag": "Consumer"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "items": [
+        {
+          "title": "Proteas and England head to Newlands decider from Sunday",
+          "summary": "South Africa levelled the series 1-1 with a 191-run win at Centurion, led by David Bedingham's career-best 182 and four wickets each for Rabada and Nortje. The third Test starts on 3 January in Cape Town.",
+          "source": "IOL",
+          "url": "https://iol.co.za/sport/cricket/proteas/2026-12-29-breaking-rabada-and-nortje-demolish-england-to-set-up-newlands-new-year-decider/",
+          "tag": "Cricket"
+        },
+        {
+          "title": "Bavuma climbs to No.2 in Test batting rankings",
+          "summary": "The Proteas captain reached a career-high rating and second place behind Joe Root, while Bedingham jumped 28 places to 16th. Marco Jansen still leads the all-rounder list.",
+          "source": "EWN",
+          "url": "https://www.ewn.co.za/2026/12/31/two-proteas-end-2026-on-a-high-with-career-best-icc-rankings",
+          "tag": "Cricket"
+        },
+        {
+          "title": "Sundowns host Pirates at Loftus on Tuesday",
+          "summary": "The Betway Premiership's big clash is on 5 January at 19:30. Over calendar 2026 Sundowns took the most league points, ahead of Pirates, AmaZulu and Chiefs.",
+          "source": "Afrik-Foot",
+          "url": "https://www.afrik-foot.com/en-za/psl-table-2026-calendar-year-sundowns-pirates-chiefs",
+          "tag": "Football"
+        },
+        {
+          "title": "Arsenal go six points clear; Liverpool hit five at Villa",
+          "summary": "Arsenal won 2-1 at Fulham to lead on 41 points, while Liverpool came from 2-0 down to beat Aston Villa 5-2. Chelsea won 4-0 at Ipswich and Manchester United beat Sunderland 2-0.",
+          "source": "3News",
+          "url": "https://3news.com/sports/football/premier-league-results-30-december-2026",
+          "tag": "EPL"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech & Science",
+      "items": [
+        {
+          "title": "New York's frontier AI safety law takes effect today",
+          "summary": "The RAISE Act requires large developers of the most powerful AI models to publish safety frameworks and report critical incidents within 72 hours, with fines of up to $1m for a first violation.",
+          "source": "Wiley",
+          "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
+          "tag": "AI"
+        },
+        {
+          "title": "Dutch court orders Meta to stop selling smart glasses",
+          "summary": "An Amsterdam court found the camera glasses made covert filming too easy and barred sales and AI use of Dutch residents' recordings, with daily fines from 18 January. Meta says it will appeal.",
+          "source": "Cyprus Mail / Reuters",
+          "url": "https://cyprus-mail.com/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands",
+          "tag": "Privacy"
+        }
+      ]
+    }
+  ]
+}
