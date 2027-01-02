@@ -1,0 +1,221 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T05:14:31+02:00",
+  "lead": "KwaZulu-Natal is mourning Queen Ntokozo kaMayisela, King Misuzulu's first wife, and Sundowns have confirmed the death of striker Arthur Sales, 24. Abroad, the US and Israel resumed large-scale strikes on Iran on New Year's Day, and Tehran answered with missiles at Israel.",
+  "ticker": [
+    {
+      "label": "USD/ZAR",
+      "value": "18.02"
+    },
+    {
+      "label": "GBP/ZAR",
+      "value": "22.89"
+    },
+    {
+      "label": "EUR/ZAR",
+      "value": "19.07"
+    },
+    {
+      "label": "Brent (2026)",
+      "value": "+48%",
+      "change": "+48%"
+    },
+    {
+      "label": "Diesel 6 Jan (est.)",
+      "value": "-117c/l",
+      "change": "-117c"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sa",
+      "label": "South Africa",
+      "items": [
+        {
+          "title": "Zulu royal family mourns Queen Ntokozo kaMayisela",
+          "summary": "King Misuzulu's first wife died on New Year's Eve after a short illness, the royal council confirmed. Her death follows that of the King's younger brother, Prince Lungelo, in an eSwatini hospital days earlier; funeral plans are still to be announced.",
+          "source": "East Coast Radio",
+          "url": "https://www.ecr.co.za/news/news/king-misuzulus-first-wife-queen-ntokozo-dies/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Durban water cuts drag on as Wiggins pump faults hit high-lying suburbs",
+          "summary": "Electrical faults at the Wiggins high-lift pump station have left Chesterville, Sherwood and surrounding areas dry, prompting protests. The city says supply should stabilise 48 to 72 hours after pumping resumes, with tankers deployed meanwhile.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-31-ethekwini-residents-usher-in-new-year-with-water-crisis-protest/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Ramaphosa urges South Africans to enter 2027 with confidence",
+          "summary": "In his New Year message the President acknowledged job losses and living-cost pressure, but said reforms are starting to pay off. He called for investment pledges to become jobs and for councils to deliver water and refuse services.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/2027-01-01-ramaphosa-urges-south-africans-to-enter-2027-with-confidence/",
+          "tag": "Politics"
+        },
+        {
+          "title": "SARS seizes R50m in unregistered medicines at OR Tambo",
+          "summary": "Customs intercepted about 11.7 tonnes of unregistered tablets for diabetes, hypertension and infections in three consignments from India and China on 29 December. The goods were handed to SAHPRA for further action.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/crime-and-courts/2026-12-31-sars-seizes-r50m-worth-of-unregistered-medicines-at-or-tambo-airport/"
+        },
+        {
+          "title": "Level 5 storm warning for western KZN as stormy 2027 begins",
+          "summary": "The Weather Service issued an orange Level 5 severe-thunderstorm warning for western KZN on New Year's Day, with a lower alert for eastern KZN including Durban. Rain is expected to clear from parts of the interior from today.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/weather/2027-01-01-stormy-start-to-2027-level-5-warning-issued-as-severe-thunderstorms-threaten-sa/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Soweto blast: Lesufi wants suspects denied bail",
+          "summary": "An explosion blamed on suspected stored explosives in Dobsonville killed two people and injured six. Gauteng Premier Panyaza Lesufi visited the area and called for bail to be opposed and for a bigger army deployment.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/news/in-case-you-missed-it-2-january-2027/",
+          "tag": "Gauteng"
+        },
+        {
+          "title": "Former Durban councillor starts the year in custody over R1.5m fraud case",
+          "summary": "Ex-eThekwini councillor Ismail Cassimjee, accused with a co-accused of theft and fraud linked to an alleged property-sale scheme, remains at Westville prison. The Durban Regional Court case was postponed to March.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/south-africa/kwazulu-natal/2027-01-01-former-durban-councillor-spends-new-years-behind-bars/",
+          "tag": "KZN"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World",
+      "items": [
+        {
+          "title": "US and Israel resume major strikes on Iran; Tehran fires missiles back",
+          "summary": "Explosions were reported in Tehran, Mashhad, Qom and other cities as the two countries restarted the war on New Year's Day. Iran launched missiles toward Israel, with blasts heard over Tel Aviv and Jerusalem.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+          "tag": "Middle East"
+        },
+        {
+          "title": "Iran conflict spreads across the region",
+          "summary": "Kuwait reported intercepting Iranian missiles, Dubai told residents to shelter after blasts, and sites in Iraq were hit. Iran has largely cut internet access, and Trump warned its infrastructure would be targeted if Gulf energy sites are attacked.",
+          "source": "The New Arab",
+          "url": "https://www.newarab.com/news/iran-vows-crushing-response-us-israel-strike-cities",
+          "tag": "Middle East"
+        },
+        {
+          "title": "Strikes came days before a Democratic Congress takes office",
+          "summary": "Axios reports Trump decided on Thursday to resume fighting despite appeals from Saudi and UK leaders to hold off. Democratic leaders, who take control of Congress on 3 January, say they will push to end the war.",
+          "source": "Axios",
+          "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+          "tag": "US"
+        },
+        {
+          "title": "Russia-Ukraine New Year truce ends amid violation claims",
+          "summary": "The 48-hour ceasefire expired on Friday night after largely holding, though each side accused the other of thousands of breaches. The two sides swapped prisoners, and another truce is planned for Orthodox Christmas, 6 to 8 January.",
+          "source": "Yahoo News / AFP",
+          "url": "https://uk.news.yahoo.com/russia-ukraine-accuse-other-violations-215901271.html",
+          "tag": "Europe"
+        },
+        {
+          "title": "Cuba signals openness to talks after US strike on Havana",
+          "summary": "A Cuban deputy foreign minister said dialogue with Washington remains possible, despite Havana cutting diplomatic ties after this week's strike on a naval shipyard. A detained opposition activist was released to house arrest.",
+          "source": "WHAV / AP",
+          "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/",
+          "tag": "Americas"
+        },
+        {
+          "title": "Burundi struggles to feed refugees fleeing fighting in eastern DRC",
+          "summary": "About 7,000 people reached a transit centre near Bujumbura in December as fighting intensified in South Kivu. The World Food Programme warns its food stocks could run out by early February without new funding.",
+          "source": "Africanews",
+          "url": "https://www.africanews.com/2027/01/01/aid-agencies-in-burundi-struggle-to-provide-for-new-wave-of-refugees-from-south-kivu/",
+          "tag": "Africa"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "label": "Business & Markets",
+      "items": [
+        {
+          "title": "Oil finishes 2026 sharply higher as Iran war resumes",
+          "summary": "Brent ended the year up 48% and WTI up 41%, with prices climbing in the final session as strikes on Iran restarted. Markets were shut for New Year's Day, so the first reaction comes when trading resumes.",
+          "source": "El Fondo",
+          "url": "https://www.el-fondo.com/en/news/oil-ends-year-up-48-as-us-and-israel-launch-strikes-on-iran",
+          "tag": "Oil"
+        },
+        {
+          "title": "Fuel changes due 6 January: petrol roughly flat, diesel cheaper",
+          "summary": "Central Energy Fund data point to small petrol increases once the temporary relief is reversed, and a diesel cut of over R1 a litre. The energy department confirms the official figures, effective Wednesday 6 January.",
+          "source": "BusinessTech",
+          "url": "https://businesstech.co.za/news/energy/889368/bad-news-for-petrol-prices-in-south-africa-in-january/",
+          "tag": "Fuel"
+        },
+        {
+          "title": "Rand starts 2027 just above R18 to the dollar",
+          "summary": "Reference rates for Saturday put the rand at about R18.02 to the US dollar, R22.89 to the pound and R19.07 to the euro, with local markets closed until Monday.",
+          "source": "EB News Daily",
+          "url": "https://www.ebnewsdaily.co.za/2027/01/02/rand-exchange-rate-today-2027-01-02/",
+          "tag": "Rand"
+        },
+        {
+          "title": "Debt counsellors warn of tighter household budgets in 2027",
+          "summary": "Debt Rescue says spending cuts many households made in 2026 did not bring real recovery, leaving indebted consumers with less of a buffer heading into the new year.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/news/in-case-you-missed-it-2-january-2027/",
+          "tag": "Consumer"
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
+      "items": [
+        {
+          "title": "Sundowns striker Arthur Sales dies aged 24",
+          "summary": "The Brazilian forward died after a serious head injury suffered in a training collision on 19 December, which led to two operations. Sundowns asked for privacy for his family and said more details will follow.",
+          "source": "Vanguard",
+          "url": "https://www.vanguardngr.com/2027/01/mamelodi-sundowns-forward-arthur-sales-dies-after-training-ground-collision/",
+          "tag": "Football"
+        },
+        {
+          "title": "Proteas and England meet in Newlands decider from Sunday",
+          "summary": "With the series level at 1-1 after South Africa's 191-run win in the second Test, the third and final Test starts in Cape Town tomorrow.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series",
+          "tag": "Cricket"
+        },
+        {
+          "title": "Sundowns v Pirates and Chiefs v Durban City on Tuesday",
+          "summary": "The Betway Premiership resumes on 5 January with both games at 19:30 SA time. AmaZulu host TS Galaxy next Sunday, and Golden Arrows face Richards Bay on Saturday.",
+          "source": "VAVEL",
+          "url": "https://www.vavel.com/en-us/data/betway-premiership/fixtures/",
+          "tag": "Football"
+        },
+        {
+          "title": "Leeds beat Everton 3-1 to climb to fourth in the Premier League",
+          "summary": "Goals from Okafor, Longstaff and Calvert-Lewin had Leeds three up by half-time at Elland Road on New Year's Day, lifting them to 33 points from 19 games.",
+          "source": "Pollar",
+          "url": "https://pollar.news/en/event/leeds-sink-everton-3-1",
+          "tag": "EPL"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech & Science",
+      "items": [
+        {
+          "title": "China Telecom releases a large open-weights AI model",
+          "summary": "Its AI unit published Xing4.1-Flash, a 285-billion-parameter model aimed at coding and agent tasks, under the Apache 2.0 licence. It was trained on Huawei Ascend chips.",
+          "source": "AI.info",
+          "url": "https://ai.info/daily/2027-01-01",
+          "tag": "AI"
+        },
+        {
+          "title": "China's top court rules an AI cannot be a patent inventor",
+          "summary": "The Supreme People's Court upheld the rejection of a patent naming the DABUS AI system, finding that only a natural person can be an inventor under Chinese law.",
+          "source": "AI.info",
+          "url": "https://ai.info/daily/2027-01-01",
+          "tag": "AI"
+        }
+      ]
+    }
+  ]
+}

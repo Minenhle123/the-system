@@ -1,16 +1,29 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T05:14:42+02:00",
-  "lead": "South Africa's duty-free access to the US under AGOA ends today as Ramaphosa calls 2027 a year of action, while parts of Durban, including Umhlanga, start the year with water outages. The rand closed out 2026 past R18 to the dollar, its worst year since 2018.",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T05:14:31+02:00",
+  "lead": "KwaZulu-Natal is mourning Queen Ntokozo kaMayisela, King Misuzulu's first wife, and Sundowns have confirmed the death of striker Arthur Sales, 24. Abroad, the US and Israel resumed large-scale strikes on Iran on New Year's Day, and Tehran answered with missiles at Israel.",
   "ticker": [
     {
-      "label": "USD/ZAR (Thu midday)",
-      "value": "18.05"
+      "label": "USD/ZAR",
+      "value": "18.02"
     },
     {
-      "label": "JSE All Share",
-      "value": "111,014",
-      "change": "+0.22%"
+      "label": "GBP/ZAR",
+      "value": "22.89"
+    },
+    {
+      "label": "EUR/ZAR",
+      "value": "19.07"
+    },
+    {
+      "label": "Brent (2026)",
+      "value": "+48%",
+      "change": "+48%"
+    },
+    {
+      "label": "Diesel 6 Jan (est.)",
+      "value": "-117c/l",
+      "change": "-117c"
     }
   ],
   "sections": [
@@ -19,59 +32,51 @@
       "label": "South Africa",
       "items": [
         {
-          "title": "Ramaphosa pitches 2027 as a year of delivery, citing R1trn infrastructure plan",
-          "summary": "In his New Year message the President acknowledged a hard 2026 of joblessness and high living costs, but said government is better placed now and plans to spend up to R1 trillion on infrastructure over three years, with youth jobs a priority.",
-          "source": "SAnews",
-          "url": "https://www.sanews.gov.za/south-africa/president-ramaphosa-urges-south-africans-enter-2027-hope-and-determination",
+          "title": "Zulu royal family mourns Queen Ntokozo kaMayisela",
+          "summary": "King Misuzulu's first wife died on New Year's Eve after a short illness, the royal council confirmed. Her death follows that of the King's younger brother, Prince Lungelo, in an eSwatini hospital days earlier; funeral plans are still to be announced.",
+          "source": "East Coast Radio",
+          "url": "https://www.ecr.co.za/news/news/king-misuzulus-first-wife-queen-ntokozo-dies/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Durban water cuts drag on as Wiggins pump faults hit high-lying suburbs",
+          "summary": "Electrical faults at the Wiggins high-lift pump station have left Chesterville, Sherwood and surrounding areas dry, prompting protests. The city says supply should stabilise 48 to 72 hours after pumping resumes, with tankers deployed meanwhile.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-31-ethekwini-residents-usher-in-new-year-with-water-crisis-protest/",
+          "tag": "KZN"
+        },
+        {
+          "title": "Ramaphosa urges South Africans to enter 2027 with confidence",
+          "summary": "In his New Year message the President acknowledged job losses and living-cost pressure, but said reforms are starting to pay off. He called for investment pledges to become jobs and for councils to deliver water and refuse services.",
+          "source": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/2027-01-01-ramaphosa-urges-south-africans-to-enter-2027-with-confidence/",
           "tag": "Politics"
         },
         {
-          "title": "AGOA benefits end today, adding tariffs on some SA exports to the US",
-          "summary": "From 1 January, goods that entered the US duty-free under AGOA face standard tariffs of roughly 3.4% on top of existing US duties. Agriculture is most exposed; economists differ widely on the likely job losses.",
-          "source": "BusinessTech",
-          "url": "https://businesstech.co.za/news/business-opinion/888911/south-africa-bracing-for-disaster-this-week/",
-          "tag": "Trade"
+          "title": "SARS seizes R50m in unregistered medicines at OR Tambo",
+          "summary": "Customs intercepted about 11.7 tonnes of unregistered tablets for diabetes, hypertension and infections in three consignments from India and China on 29 December. The goods were handed to SAHPRA for further action.",
+          "source": "IOL",
+          "url": "https://iol.co.za/news/crime-and-courts/2026-12-31-sars-seizes-r50m-worth-of-unregistered-medicines-at-or-tambo-airport/"
         },
         {
-          "title": "Durban water outages spread as pump faults hit Wiggins waterworks",
-          "summary": "Electrical faults at the Wiggins pump station left Chesterville, Berea, Musgrave, Cato Manor and other areas dry, and eThekwini tightened water restrictions under a national order to cut use by at least 12% by mid-2027.",
+          "title": "Level 5 storm warning for western KZN as stormy 2027 begins",
+          "summary": "The Weather Service issued an orange Level 5 severe-thunderstorm warning for western KZN on New Year's Day, with a lower alert for eastern KZN including Durban. Rain is expected to clear from parts of the interior from today.",
           "source": "IOL",
-          "url": "https://iol.co.za/news/south-africa/2026-12-31-residents-demand-answers-as-durban-water-shortages-worsen/",
+          "url": "https://iol.co.za/news/weather/2027-01-01-stormy-start-to-2027-level-5-warning-issued-as-severe-thunderstorms-threaten-sa/",
           "tag": "KZN"
         },
         {
-          "title": "DA wants eThekwini to cut water to businesses owing millions",
-          "summary": "With Umhlanga and other northern suburbs hit by outages over Christmas, the DA says disconnecting large business debtors could recover R2bn-R3bn for pipe replacement. The issue has also been raised with Parliament's water committee.",
+          "title": "Soweto blast: Lesufi wants suspects denied bail",
+          "summary": "An explosion blamed on suspected stored explosives in Dobsonville killed two people and injured six. Gauteng Premier Panyaza Lesufi visited the area and called for bail to be opposed and for a bigger army deployment.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/news/in-case-you-missed-it-2-january-2027/",
+          "tag": "Gauteng"
+        },
+        {
+          "title": "Former Durban councillor starts the year in custody over R1.5m fraud case",
+          "summary": "Ex-eThekwini councillor Ismail Cassimjee, accused with a co-accused of theft and fraud linked to an alleged property-sale scheme, remains at Westville prison. The Durban Regional Court case was postponed to March.",
           "source": "IOL",
-          "url": "https://iol.co.za/dailynews/news/2026-12-31-da-calls-for-water-cuts-to-businesses-owing-millions-in-durban/",
-          "tag": "KZN"
-        },
-        {
-          "title": "Government says it will find R12.8bn so NSFAS can fund 2027 students",
-          "summary": "Higher Education Minister Buti Manamela said government has agreed in principle to find the extra money and that no qualifying student should give up a place. New applicants get funding decisions from 10 January.",
-          "source": "EWN",
-          "url": "https://www.ewn.co.za/2026/12/30/govt-reassures-funding-will-be-available-for-qualifying-nsfas-beneficiaries",
-          "tag": "Education"
-        },
-        {
-          "title": "No evacuation yet for 192 SA medical students in Cuba",
-          "summary": "After the US strike on Havana, an emergency committee decided an immediate evacuation is not needed, but the Health Department is firming up contingency plans and DIRCO has sent a senior official to Cuba.",
-          "source": "EWN",
-          "url": "https://www.ewn.co.za/government-prepares-evacuation-plans-for-192-sa-students-as-cuba-crisis-deepens",
-          "tag": "Cuba"
-        },
-        {
-          "title": "Festive road deaths down 5%, KZN toll falls to 171",
-          "summary": "Preliminary figures for 1-27 December show 970 people died in 773 fatal crashes nationally, down from 1,025 deaths a year earlier. KwaZulu-Natal recorded 171 fatalities, down from 194, and pedestrian deaths also fell.",
-          "source": "SAnews",
-          "url": "https://www.sanews.gov.za/south-africa/fatal-crashes-claim-over-900-lives",
-          "tag": "KZN"
-        },
-        {
-          "title": "All monitored Durban beaches open for New Year swimming",
-          "summary": "eThekwini's latest tests found no beach with poor E. coli readings; most rated excellent, with Addington, Brighton, Doonside and Anstey's acceptable. Swimming is allowed from 6am to 6:30pm.",
-          "source": "IOL",
-          "url": "https://iol.co.za/dailynews/news/2026-12-31-durban-beaches-open-for-swimming-as-holidaymakers-prepare-to-ring-in-the-new-year/",
+          "url": "https://iol.co.za/news/south-africa/kwazulu-natal/2027-01-01-former-durban-councillor-spends-new-years-behind-bars/",
           "tag": "KZN"
         }
       ]
@@ -81,39 +86,46 @@
       "label": "World",
       "items": [
         {
-          "title": "Fallout continues from US strike on Havana; Cuba cuts ties with Washington",
-          "summary": "US F-35s hit a military facility and shipyard in Havana on 28 December, which Trump said targeted drone and missile programmes. Cuba denies having such weapons, severed relations and sought emergency UN sessions; the UN chief called it a breach of international law.",
+          "title": "US and Israel resume major strikes on Iran; Tehran fires missiles back",
+          "summary": "Explosions were reported in Tehran, Mashhad, Qom and other cities as the two countries restarted the war on New Year's Day. Iran launched missiles toward Israel, with blasts heard over Tel Aviv and Jerusalem.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know",
-          "tag": "Cuba"
-        },
-        {
-          "title": "Trump weighs fresh strikes on Iran as Tehran says it is ready",
-          "summary": "Trump met security aides at Mar-a-Lago on possible new strikes without reaching a decision, according to a US official. Iran's army claimed seven tankers struck mines near Hormuz, which Reuters could not verify.",
-          "source": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/liveblog-december-31-2026/",
+          "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
           "tag": "Middle East"
         },
         {
-          "title": "Russia and Ukraine begin 48-hour New Year truce and swap prisoners",
-          "summary": "The ceasefire started at midnight Moscow time on 31 December, with 350 prisoners exchanged by each side in Belarus. Both sides alleged violations; another truce is planned for Orthodox Christmas and talks are due in Abu Dhabi in January.",
-          "source": "PBS NewsHour / AP",
-          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
-          "tag": "Ukraine"
+          "title": "Iran conflict spreads across the region",
+          "summary": "Kuwait reported intercepting Iranian missiles, Dubai told residents to shelter after blasts, and sites in Iraq were hit. Iran has largely cut internet access, and Trump warned its infrastructure would be targeted if Gulf energy sites are attacked.",
+          "source": "The New Arab",
+          "url": "https://www.newarab.com/news/iran-vows-crushing-response-us-israel-strike-cities",
+          "tag": "Middle East"
         },
         {
-          "title": "Al Jazeera cameraman killed in drone attack in eastern Sudan",
-          "summary": "Eltayib Hassan died when a drone hit a hotel in Gedaref near the Ethiopian border. Sudanese military sources blamed the RSF paramilitary; he is the network's first journalist killed in Sudan.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues",
+          "title": "Strikes came days before a Democratic Congress takes office",
+          "summary": "Axios reports Trump decided on Thursday to resume fighting despite appeals from Saudi and UK leaders to hold off. Democratic leaders, who take control of Congress on 3 January, say they will push to end the war.",
+          "source": "Axios",
+          "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+          "tag": "US"
+        },
+        {
+          "title": "Russia-Ukraine New Year truce ends amid violation claims",
+          "summary": "The 48-hour ceasefire expired on Friday night after largely holding, though each side accused the other of thousands of breaches. The two sides swapped prisoners, and another truce is planned for Orthodox Christmas, 6 to 8 January.",
+          "source": "Yahoo News / AFP",
+          "url": "https://uk.news.yahoo.com/russia-ukraine-accuse-other-violations-215901271.html",
+          "tag": "Europe"
+        },
+        {
+          "title": "Cuba signals openness to talks after US strike on Havana",
+          "summary": "A Cuban deputy foreign minister said dialogue with Washington remains possible, despite Havana cutting diplomatic ties after this week's strike on a naval shipyard. A detained opposition activist was released to house arrest.",
+          "source": "WHAV / AP",
+          "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/",
+          "tag": "Americas"
+        },
+        {
+          "title": "Burundi struggles to feed refugees fleeing fighting in eastern DRC",
+          "summary": "About 7,000 people reached a transit centre near Bujumbura in December as fighting intensified in South Kivu. The World Food Programme warns its food stocks could run out by early February without new funding.",
+          "source": "Africanews",
+          "url": "https://www.africanews.com/2027/01/01/aid-agencies-in-burundi-struggle-to-provide-for-new-wave-of-refugees-from-south-kivu/",
           "tag": "Africa"
-        },
-        {
-          "title": "World rings in 2027, with Sydney staging its biggest fireworks yet",
-          "summary": "Kiritimati, Auckland and Sydney were among the first places into the new year. Sydney launched about 9.9 tons of fireworks under heavy police presence following the 2025 Bondi Beach attack.",
-          "source": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations",
-          "tag": "New Year"
         }
       ]
     },
@@ -122,24 +134,31 @@
       "label": "Business & Markets",
       "items": [
         {
-          "title": "Rand and JSE post their worst year since 2018",
-          "summary": "The rand crossed R18/$ on Thursday, down about 8% for 2026, while the All Share ended the year 4.2% lower at 111,014. The Iran war, US rate hikes, a gold slump and the AGOA exit weighed; Sasol shares nearly doubled.",
-          "source": "Business Day",
-          "url": "https://www.businessday.co.za/companies/2026-12-31-trumped-rand-and-jse-end-year-with-worst-losses-since-2018/",
-          "tag": "Markets"
+          "title": "Oil finishes 2026 sharply higher as Iran war resumes",
+          "summary": "Brent ended the year up 48% and WTI up 41%, with prices climbing in the final session as strikes on Iran restarted. Markets were shut for New Year's Day, so the first reaction comes when trading resumes.",
+          "source": "El Fondo",
+          "url": "https://www.el-fondo.com/en/news/oil-ends-year-up-48-as-us-and-israel-launch-strikes-on-iran",
+          "tag": "Oil"
         },
         {
-          "title": "Small petrol cut, bigger diesel drop expected from 6 January",
-          "summary": "Mid-month Central Energy Fund data pointed to petrol falling by under 30c a litre and diesel by about R1.23-R1.53. These are estimates; official prices are still to come, and the temporary levy relief ends on 5 January.",
-          "source": "NOW in SA",
-          "url": "https://nowinsa.co.za/2026/january-2027-fuel-price-weaker-rand-dents-petrol-decrease/",
+          "title": "Fuel changes due 6 January: petrol roughly flat, diesel cheaper",
+          "summary": "Central Energy Fund data point to small petrol increases once the temporary relief is reversed, and a diesel cut of over R1 a litre. The energy department confirms the official figures, effective Wednesday 6 January.",
+          "source": "BusinessTech",
+          "url": "https://businesstech.co.za/news/energy/889368/bad-news-for-petrol-prices-in-south-africa-in-january/",
           "tag": "Fuel"
         },
         {
-          "title": "Medical aid premiums rise from today",
-          "summary": "New 2027 contributions take effect, including a weighted 8.2% average at Discovery Health, 8.7% at Bonitas, 7.9% at Momentum and about 7.4%-7.5% at Bestmed and Medihelp.",
-          "source": "The Swisher Post",
-          "url": "https://www.swisherpost.com/news/what-changes-on-1-january-2027-south-africa/",
+          "title": "Rand starts 2027 just above R18 to the dollar",
+          "summary": "Reference rates for Saturday put the rand at about R18.02 to the US dollar, R22.89 to the pound and R19.07 to the euro, with local markets closed until Monday.",
+          "source": "EB News Daily",
+          "url": "https://www.ebnewsdaily.co.za/2027/01/02/rand-exchange-rate-today-2027-01-02/",
+          "tag": "Rand"
+        },
+        {
+          "title": "Debt counsellors warn of tighter household budgets in 2027",
+          "summary": "Debt Rescue says spending cuts many households made in 2026 did not bring real recovery, leaving indebted consumers with less of a buffer heading into the new year.",
+          "source": "The Citizen",
+          "url": "https://www.citizen.co.za/news/in-case-you-missed-it-2-january-2027/",
           "tag": "Consumer"
         }
       ]
@@ -149,31 +168,31 @@
       "label": "Sport",
       "items": [
         {
-          "title": "Proteas and England head to Newlands decider from Sunday",
-          "summary": "South Africa levelled the series 1-1 with a 191-run win at Centurion, led by David Bedingham's career-best 182 and four wickets each for Rabada and Nortje. The third Test starts on 3 January in Cape Town.",
-          "source": "IOL",
-          "url": "https://iol.co.za/sport/cricket/proteas/2026-12-29-breaking-rabada-and-nortje-demolish-england-to-set-up-newlands-new-year-decider/",
-          "tag": "Cricket"
-        },
-        {
-          "title": "Bavuma climbs to No.2 in Test batting rankings",
-          "summary": "The Proteas captain reached a career-high rating and second place behind Joe Root, while Bedingham jumped 28 places to 16th. Marco Jansen still leads the all-rounder list.",
-          "source": "EWN",
-          "url": "https://www.ewn.co.za/2026/12/31/two-proteas-end-2026-on-a-high-with-career-best-icc-rankings",
-          "tag": "Cricket"
-        },
-        {
-          "title": "Sundowns host Pirates at Loftus on Tuesday",
-          "summary": "The Betway Premiership's big clash is on 5 January at 19:30. Over calendar 2026 Sundowns took the most league points, ahead of Pirates, AmaZulu and Chiefs.",
-          "source": "Afrik-Foot",
-          "url": "https://www.afrik-foot.com/en-za/psl-table-2026-calendar-year-sundowns-pirates-chiefs",
+          "title": "Sundowns striker Arthur Sales dies aged 24",
+          "summary": "The Brazilian forward died after a serious head injury suffered in a training collision on 19 December, which led to two operations. Sundowns asked for privacy for his family and said more details will follow.",
+          "source": "Vanguard",
+          "url": "https://www.vanguardngr.com/2027/01/mamelodi-sundowns-forward-arthur-sales-dies-after-training-ground-collision/",
           "tag": "Football"
         },
         {
-          "title": "Arsenal go six points clear; Liverpool hit five at Villa",
-          "summary": "Arsenal won 2-1 at Fulham to lead on 41 points, while Liverpool came from 2-0 down to beat Aston Villa 5-2. Chelsea won 4-0 at Ipswich and Manchester United beat Sunderland 2-0.",
-          "source": "3News",
-          "url": "https://3news.com/sports/football/premier-league-results-30-december-2026",
+          "title": "Proteas and England meet in Newlands decider from Sunday",
+          "summary": "With the series level at 1-1 after South Africa's 191-run win in the second Test, the third and final Test starts in Cape Town tomorrow.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series",
+          "tag": "Cricket"
+        },
+        {
+          "title": "Sundowns v Pirates and Chiefs v Durban City on Tuesday",
+          "summary": "The Betway Premiership resumes on 5 January with both games at 19:30 SA time. AmaZulu host TS Galaxy next Sunday, and Golden Arrows face Richards Bay on Saturday.",
+          "source": "VAVEL",
+          "url": "https://www.vavel.com/en-us/data/betway-premiership/fixtures/",
+          "tag": "Football"
+        },
+        {
+          "title": "Leeds beat Everton 3-1 to climb to fourth in the Premier League",
+          "summary": "Goals from Okafor, Longstaff and Calvert-Lewin had Leeds three up by half-time at Elland Road on New Year's Day, lifting them to 33 points from 19 games.",
+          "source": "Pollar",
+          "url": "https://pollar.news/en/event/leeds-sink-everton-3-1",
           "tag": "EPL"
         }
       ]
@@ -183,18 +202,18 @@
       "label": "Tech & Science",
       "items": [
         {
-          "title": "New York's frontier AI safety law takes effect today",
-          "summary": "The RAISE Act requires large developers of the most powerful AI models to publish safety frameworks and report critical incidents within 72 hours, with fines of up to $1m for a first violation.",
-          "source": "Wiley",
-          "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
+          "title": "China Telecom releases a large open-weights AI model",
+          "summary": "Its AI unit published Xing4.1-Flash, a 285-billion-parameter model aimed at coding and agent tasks, under the Apache 2.0 licence. It was trained on Huawei Ascend chips.",
+          "source": "AI.info",
+          "url": "https://ai.info/daily/2027-01-01",
           "tag": "AI"
         },
         {
-          "title": "Dutch court orders Meta to stop selling smart glasses",
-          "summary": "An Amsterdam court found the camera glasses made covert filming too easy and barred sales and AI use of Dutch residents' recordings, with daily fines from 18 January. Meta says it will appeal.",
-          "source": "Cyprus Mail / Reuters",
-          "url": "https://cyprus-mail.com/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands",
-          "tag": "Privacy"
+          "title": "China's top court rules an AI cannot be a patent inventor",
+          "summary": "The Supreme People's Court upheld the rejection of a patent naming the DABUS AI system, finding that only a natural person can be an inventor under Chinese law.",
+          "source": "AI.info",
+          "url": "https://ai.info/daily/2027-01-01",
+          "tag": "AI"
         }
       ]
     }
